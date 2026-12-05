@@ -1,0 +1,46 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Working well together · Sound Maps | Duets · Dyski</title>
+<meta name="description" content="Notes on making a piece of music with someone you have never met.">
+<link rel="stylesheet" href="css/style.css?v=51">
+<style>.ways.together{max-width:760px}.note-text{max-width:50ch}.note-text p{margin:0 0 14px}
+</style>
+{% include dyski-assets.html %}
+<link rel="canonical" href="https://soundmaps.dyski.co/notes.html">
+</head>
+<body>
+{% include dyski-head.html sm=true %}
+<header class="wrap top">
+  <a class="brand" href="./">Sound Maps</a>
+  <nav aria-label="Sound Maps"><span class="parts"><a href="{{ site.dyski_url }}/Sound-Maps-Residency">Residency</a><a href="./" aria-current="page">Duets</a></span><span class="g more"><a href="albums.html">Albums</a><a href="archive.html">Graphic scores archive</a></span></nav>
+</header>
+
+<main class="wrap">
+  <h1>Working well together</h1>
+    <div class="note-text">
+      <p class="lede">You'll be making something with a stranger, maybe in another language or time zone. A few things tend to help.</p>
+      <p>Say hello early. Reply within a day or two of getting your score, even if it's only to say hi and when you're free. Agree how you'll talk, whether that's email, messages or a call, and say roughly when you're likely to reply, so nobody is left waiting. It helps to say what you bring too: your instruments, your setup, how much time you have, and anything you can't do.</p>
+      <p>Before anyone records, talk about the score. Share what you each see in it. There's no wrong reading, only different ones. When you start making, leave room for each other. Send something unfinished and see what comes back, rather than a finished track for the other person to decorate. Be generous with each other. Say what you like in what the other person sends, and build on it. There's no wrong way to do this. The aim isn't for either of you to get the piece you'd have made alone, but to find something neither of you would have made without the other.</p>
+      <p>Share the decisions. Take turns choosing, or each take half of the score, and agree the title and how your names appear before you send it in. Keep the practical side simple: one file format (WAV at 44.1 kHz), one place to share files, and clear file names.</p>
+      <p>And if life gets in the way, say so. A short message is better than silence. If you need to drop out, tell your partner and us, and we'll find them someone new.</p>
+    </div>
+  <h2 style="margin-top:36px">Lines to take with you</h2>
+  <p class="muted" style="max-width:50ch">A few words to get you started, from people who have made music this way.</p>
+  <ul class="lines" id="quotes"></ul>
+  <p class="muted small">More in the <a href="archive.html#reading">reading list</a>.</p>
+  <p><a href="./">Back to Sound Maps | Duets</a></p>
+</main>
+{% include dyski-foot.html %}
+<script src="js/archive-data.js?v=63"></script>
+<script>
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pair='<span class="pair" aria-hidden="true"><svg viewBox="0 0 22 100" preserveAspectRatio="none"><defs><linearGradient id="ab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2433d6"/><stop offset="1" stop-color="#e8650a"/></linearGradient></defs><path d="M11 0C2 30 20 70 11 100" fill="none" stroke="url(#ab)" stroke-width="1" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/></svg><i class="a"></i><i class="b"></i></span>';
+document.getElementById("quotes").innerHTML=QUOTES.map((x,i)=>`<li style="--ang:${-50+(i%4)*30+Math.floor(i/4)*12}deg">\u201c${esc(x.q)}\u201d<cite>${esc(x.who)}, <a href="${x.link}" target="_blank" rel="noopener">${esc(x.src)}</a></cite></li>`).join("");
+</script>
+</body>
+</html>

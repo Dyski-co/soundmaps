@@ -1,0 +1,7345 @@
+[
+ {
+  "name": "Anglia Ruskin University",
+  "city": "Cambridge",
+  "lat": 52.203,
+  "lon": 0.134,
+  "slug": "anglia-ruskin-university"
+ },
+ {
+  "name": "Bath Spa University",
+  "city": "Bath",
+  "lat": 51.373,
+  "lon": -2.439,
+  "slug": "bath-spa-university"
+ },
+ {
+  "name": "Berlin University of the Arts (UdK)",
+  "city": "Berlin",
+  "lat": 52.509,
+  "lon": 13.326,
+  "slug": "berlin-university-of-the-arts-udk"
+ },
+ {
+  "name": "Birmingham City University (Royal Birmingham Conservatoire)",
+  "city": "Birmingham",
+  "lat": 52.483,
+  "lon": -1.896,
+  "slug": "birmingham-city-university-royal-birmingham-conservatoire"
+ },
+ {
+  "name": "Bournemouth University",
+  "city": "Poole",
+  "lat": 50.743,
+  "lon": -1.897,
+  "slug": "bournemouth-university"
+ },
+ {
+  "name": "Buckinghamshire New University",
+  "city": "High Wycombe",
+  "lat": 51.629,
+  "lon": -0.748,
+  "slug": "buckinghamshire-new-university"
+ },
+ {
+  "name": "CUNY Graduate Center",
+  "city": "New York",
+  "lat": 40.7486,
+  "lon": -73.984,
+  "slug": "cuny-graduate-center"
+ },
+ {
+  "name": "De Montfort University",
+  "city": "Leicester",
+  "lat": 52.629,
+  "lon": -1.139,
+  "slug": "de-montfort-university"
+ },
+ {
+  "name": "Durham University",
+  "city": "Durham",
+  "lat": 54.768,
+  "lon": -1.572,
+  "slug": "durham-university"
+ },
+ {
+  "name": "Edinburgh Napier University",
+  "city": "Edinburgh",
+  "lat": 55.933,
+  "lon": -3.213,
+  "slug": "edinburgh-napier-university"
+ },
+ {
+  "name": "Falmouth University",
+  "city": "Penryn",
+  "lat": 50.17,
+  "lon": -5.124,
+  "slug": "falmouth-university"
+ },
+ {
+  "name": "Glasgow School of Art",
+  "city": "Glasgow",
+  "lat": 55.866,
+  "lon": -4.264,
+  "slug": "glasgow-school-of-art"
+ },
+ {
+  "name": "Goldsmiths, University of London",
+  "city": "London",
+  "lat": 51.4743,
+  "lon": -0.0354,
+  "slug": "goldsmiths-university-of-london"
+ },
+ {
+  "name": "Guildhall School of Music & Drama",
+  "city": "London",
+  "lat": 51.52,
+  "lon": -0.094,
+  "slug": "guildhall-school-of-music-and-drama"
+ },
+ {
+  "name": "Keele University",
+  "city": "Keele",
+  "lat": 53.003,
+  "lon": -2.273,
+  "slug": "keele-university"
+ },
+ {
+  "name": "London College of Communication (UAL)",
+  "city": "London",
+  "lat": 51.4946,
+  "lon": -0.1009,
+  "slug": "london-college-of-communication-ual"
+ },
+ {
+  "name": "London Metropolitan University",
+  "city": "London",
+  "lat": 51.551,
+  "lon": -0.11,
+  "slug": "london-metropolitan-university"
+ },
+ {
+  "name": "London South Bank University",
+  "city": "London",
+  "lat": 51.498,
+  "lon": -0.102,
+  "slug": "london-south-bank-university"
+ },
+ {
+  "name": "Maynooth University",
+  "city": "Maynooth",
+  "lat": 53.381,
+  "lon": -6.599,
+  "slug": "maynooth-university"
+ },
+ {
+  "name": "Newcastle University",
+  "city": "Newcastle",
+  "lat": 54.979,
+  "lon": -1.615,
+  "slug": "newcastle-university"
+ },
+ {
+  "name": "Nottingham Trent University",
+  "city": "Nottingham",
+  "lat": 52.958,
+  "lon": -1.154,
+  "slug": "nottingham-trent-university"
+ },
+ {
+  "name": "Oxford Brookes University",
+  "city": "Oxford",
+  "lat": 51.755,
+  "lon": -1.224,
+  "slug": "oxford-brookes-university"
+ },
+ {
+  "name": "Queen Mary University of London",
+  "city": "London",
+  "lat": 51.524,
+  "lon": -0.04,
+  "slug": "queen-mary-university-of-london"
+ },
+ {
+  "name": "Queen's University Belfast (SARC)",
+  "city": "Belfast",
+  "lat": 54.584,
+  "lon": -5.934,
+  "slug": "queen-s-university-belfast-sarc"
+ },
+ {
+  "name": "Royal Holloway, University of London",
+  "city": "Egham",
+  "lat": 51.425,
+  "lon": -0.563,
+  "slug": "royal-holloway-university-of-london"
+ },
+ {
+  "name": "Sheffield Hallam University",
+  "city": "Sheffield",
+  "lat": 53.379,
+  "lon": -1.465,
+  "slug": "sheffield-hallam-university"
+ },
+ {
+  "name": "Sound Art Brighton",
+  "city": "Brighton",
+  "lat": 50.8225,
+  "lon": -0.1372,
+  "slug": "sound-art-brighton"
+ },
+ {
+  "name": "Sound Studies and Sonic Arts, UdK Berlin",
+  "city": "Berlin",
+  "lat": 52.509,
+  "lon": 13.326,
+  "slug": "sound-studies-and-sonic-arts-udk-berlin"
+ },
+ {
+  "name": "Staffordshire University",
+  "city": "Stoke-on-Trent",
+  "lat": 53.009,
+  "lon": -2.174,
+  "slug": "staffordshire-university"
+ },
+ {
+  "name": "The Margate School",
+  "city": "Margate",
+  "lat": 51.389,
+  "lon": 1.383,
+  "slug": "the-margate-school"
+ },
+ {
+  "name": "Universitat Pompeu Fabra",
+  "city": "Barcelona",
+  "lat": 41.404,
+  "lon": 2.194,
+  "slug": "universitat-pompeu-fabra"
+ },
+ {
+  "name": "University College Cork",
+  "city": "Cork",
+  "lat": 51.893,
+  "lon": -8.492,
+  "slug": "university-college-cork"
+ },
+ {
+  "name": "University of Aberdeen",
+  "city": "Aberdeen",
+  "lat": 57.165,
+  "lon": -2.101,
+  "slug": "university-of-aberdeen"
+ },
+ {
+  "name": "University of Bedfordshire",
+  "city": "Luton",
+  "lat": 51.878,
+  "lon": -0.41,
+  "slug": "university-of-bedfordshire"
+ },
+ {
+  "name": "University of Birmingham",
+  "city": "Birmingham",
+  "lat": 52.4508,
+  "lon": -1.9305,
+  "slug": "university-of-birmingham"
+ },
+ {
+  "name": "University of Brighton",
+  "city": "Brighton",
+  "lat": 50.842,
+  "lon": -0.12,
+  "slug": "university-of-brighton"
+ },
+ {
+  "name": "University of Bristol",
+  "city": "Bristol",
+  "lat": 51.4584,
+  "lon": -2.603,
+  "slug": "university-of-bristol"
+ },
+ {
+  "name": "University of Cambridge",
+  "city": "Cambridge",
+  "lat": 52.2043,
+  "lon": 0.1149,
+  "slug": "university-of-cambridge"
+ },
+ {
+  "name": "University of Chester",
+  "city": "Chester",
+  "lat": 53.2,
+  "lon": -2.9,
+  "slug": "university-of-chester"
+ },
+ {
+  "name": "University of Chichester",
+  "city": "Chichester",
+  "lat": 50.842,
+  "lon": -0.784,
+  "slug": "university-of-chichester"
+ },
+ {
+  "name": "University of Cumbria",
+  "city": "Carlisle",
+  "lat": 54.892,
+  "lon": -2.932,
+  "slug": "university-of-cumbria"
+ },
+ {
+  "name": "University of Derby",
+  "city": "Derby",
+  "lat": 52.938,
+  "lon": -1.496,
+  "slug": "university-of-derby"
+ },
+ {
+  "name": "University of Dundee",
+  "city": "Dundee",
+  "lat": 56.458,
+  "lon": -2.982,
+  "slug": "university-of-dundee"
+ },
+ {
+  "name": "University of Edinburgh",
+  "city": "Edinburgh",
+  "lat": 55.9445,
+  "lon": -3.1892,
+  "slug": "university-of-edinburgh"
+ },
+ {
+  "name": "University of Essex",
+  "city": "Colchester",
+  "lat": 51.877,
+  "lon": 0.945,
+  "slug": "university-of-essex"
+ },
+ {
+  "name": "University of Glasgow",
+  "city": "Glasgow",
+  "lat": 55.872,
+  "lon": -4.289,
+  "slug": "university-of-glasgow"
+ },
+ {
+  "name": "University of Gloucestershire",
+  "city": "Cheltenham",
+  "lat": 51.887,
+  "lon": -2.088,
+  "slug": "university-of-gloucestershire"
+ },
+ {
+  "name": "University of Greenwich",
+  "city": "London",
+  "lat": 51.483,
+  "lon": -0.006,
+  "slug": "university-of-greenwich"
+ },
+ {
+  "name": "University of Hertfordshire",
+  "city": "Hatfield",
+  "lat": 51.752,
+  "lon": -0.24,
+  "slug": "university-of-hertfordshire"
+ },
+ {
+  "name": "University of Huddersfield",
+  "city": "Huddersfield",
+  "lat": 53.643,
+  "lon": -1.778,
+  "slug": "university-of-huddersfield"
+ },
+ {
+  "name": "University of Hull",
+  "city": "Hull",
+  "lat": 53.771,
+  "lon": -0.367,
+  "slug": "university-of-hull"
+ },
+ {
+  "name": "University of Kent",
+  "city": "Canterbury",
+  "lat": 51.298,
+  "lon": 1.07,
+  "slug": "university-of-kent"
+ },
+ {
+  "name": "University of Leeds",
+  "city": "Leeds",
+  "lat": 53.807,
+  "lon": -1.555,
+  "slug": "university-of-leeds"
+ },
+ {
+  "name": "University of Limerick",
+  "city": "Limerick",
+  "lat": 52.673,
+  "lon": -8.572,
+  "slug": "university-of-limerick"
+ },
+ {
+  "name": "University of Lincoln",
+  "city": "Lincoln",
+  "lat": 53.228,
+  "lon": -0.548,
+  "slug": "university-of-lincoln"
+ },
+ {
+  "name": "University of Liverpool",
+  "city": "Liverpool",
+  "lat": 53.406,
+  "lon": -2.966,
+  "slug": "university-of-liverpool"
+ },
+ {
+  "name": "University of Manchester",
+  "city": "Manchester",
+  "lat": 53.4668,
+  "lon": -2.2339,
+  "slug": "university-of-manchester"
+ },
+ {
+  "name": "University of Northampton",
+  "city": "Northampton",
+  "lat": 52.237,
+  "lon": -0.887,
+  "slug": "university-of-northampton"
+ },
+ {
+  "name": "University of Nottingham",
+  "city": "Nottingham",
+  "lat": 52.938,
+  "lon": -1.195,
+  "slug": "university-of-nottingham"
+ },
+ {
+  "name": "University of Oxford, Faculty of Music",
+  "city": "Oxford",
+  "lat": 51.748,
+  "lon": -1.261,
+  "slug": "university-of-oxford-faculty-of-music"
+ },
+ {
+  "name": "University of Plymouth",
+  "city": "Plymouth",
+  "lat": 50.3755,
+  "lon": -4.1393,
+  "slug": "university-of-plymouth"
+ },
+ {
+  "name": "University of Portsmouth",
+  "city": "Portsmouth",
+  "lat": 50.795,
+  "lon": -1.093,
+  "slug": "university-of-portsmouth"
+ },
+ {
+  "name": "University of Rome Tor Vergata",
+  "city": "Rome",
+  "lat": 41.853,
+  "lon": 12.604,
+  "slug": "university-of-rome-tor-vergata"
+ },
+ {
+  "name": "University of Rome Tor Vergata (Master Sonic Arts)",
+  "city": "Rome",
+  "lat": 41.853,
+  "lon": 12.604,
+  "slug": "university-of-rome-tor-vergata-master-sonic-arts"
+ },
+ {
+  "name": "University of Salford",
+  "city": "Salford",
+  "lat": 53.485,
+  "lon": -2.273,
+  "slug": "university-of-salford"
+ },
+ {
+  "name": "University of Sheffield",
+  "city": "Sheffield",
+  "lat": 53.381,
+  "lon": -1.488,
+  "slug": "university-of-sheffield"
+ },
+ {
+  "name": "University of Southampton",
+  "city": "Southampton",
+  "lat": 50.935,
+  "lon": -1.396,
+  "slug": "university-of-southampton"
+ },
+ {
+  "name": "University of Sunderland",
+  "city": "Sunderland",
+  "lat": 54.904,
+  "lon": -1.392,
+  "slug": "university-of-sunderland"
+ },
+ {
+  "name": "University of Surrey",
+  "city": "Guildford",
+  "lat": 51.243,
+  "lon": -0.59,
+  "slug": "university-of-surrey"
+ },
+ {
+  "name": "University of Sussex",
+  "city": "Brighton",
+  "lat": 50.867,
+  "lon": -0.0877,
+  "slug": "university-of-sussex"
+ },
+ {
+  "name": "University of Wales Trinity Saint David",
+  "city": "Swansea",
+  "lat": 51.62,
+  "lon": -3.943,
+  "slug": "university-of-wales-trinity-saint-david"
+ },
+ {
+  "name": "University of West London",
+  "city": "London",
+  "lat": 51.507,
+  "lon": -0.303,
+  "slug": "university-of-west-london"
+ },
+ {
+  "name": "University of Westminster",
+  "city": "London",
+  "lat": 51.517,
+  "lon": -0.143,
+  "slug": "university-of-westminster"
+ },
+ {
+  "name": "University of York",
+  "city": "York",
+  "lat": 53.946,
+  "lon": -1.053,
+  "slug": "university-of-york"
+ },
+ {
+  "name": "University of the Arts London",
+  "city": "London",
+  "lat": 51.5355,
+  "lon": -0.125,
+  "slug": "university-of-the-arts-london"
+ },
+ {
+  "name": "York St John University",
+  "city": "York",
+  "lat": 53.965,
+  "lon": -1.079,
+  "slug": "york-st-john-university"
+ },
+ {
+  "name": "Royal College of Music",
+  "city": "London",
+  "lat": 51.4995,
+  "lon": -0.1774,
+  "slug": "royal-college-of-music"
+ },
+ {
+  "name": "Royal Northern College of Music",
+  "city": "Manchester",
+  "lat": 53.4685,
+  "lon": -2.2366,
+  "slug": "royal-northern-college-of-music"
+ },
+ {
+  "name": "Trinity Laban Conservatoire",
+  "city": "London",
+  "lat": 51.4833,
+  "lon": -0.0068,
+  "slug": "trinity-laban-conservatoire"
+ },
+ {
+  "name": "Leeds Conservatoire",
+  "city": "Leeds",
+  "lat": 53.7967,
+  "lon": -1.5331,
+  "slug": "leeds-conservatoire"
+ },
+ {
+  "name": "ICMP (Institute of Contemporary Music Performance)",
+  "city": "London",
+  "lat": 51.5465,
+  "lon": -0.1945,
+  "slug": "icmp-institute-of-contemporary-music-performance"
+ },
+ {
+  "name": "pointblank Music School",
+  "city": "London",
+  "lat": 51.53,
+  "lon": -0.079,
+  "slug": "pointblank-music-school"
+ },
+ {
+  "name": "Dartington Arts School",
+  "city": "Totnes",
+  "lat": 50.451,
+  "lon": -3.709,
+  "slug": "dartington-arts-school"
+ },
+ {
+  "name": "Zurich University of the Arts (ZHdK), ICST",
+  "city": "Zurich",
+  "lat": 47.3901,
+  "lon": 8.5115,
+  "slug": "zurich-university-of-the-arts-zhdk-icst"
+ },
+ {
+  "name": "Royal Conservatoire The Hague, Institute of Sonology",
+  "city": "The Hague",
+  "lat": 52.0786,
+  "lon": 4.3237,
+  "slug": "royal-conservatoire-the-hague-institute-of-sonology"
+ },
+ {
+  "name": "CalArts, Herb Alpert School of Music",
+  "city": "Valencia",
+  "lat": 34.3925,
+  "lon": -118.5683,
+  "slug": "calarts-herb-alpert-school-of-music"
+ },
+ {
+  "name": "School of the Art Institute of Chicago",
+  "city": "Chicago",
+  "lat": 41.8796,
+  "lon": -87.6237,
+  "slug": "school-of-the-art-institute-of-chicago"
+ },
+ {
+  "name": "Concordia University",
+  "city": "Montreal",
+  "lat": 45.4972,
+  "lon": -73.579,
+  "slug": "concordia-university"
+ },
+ {
+  "name": "Oberlin Conservatory",
+  "city": "Oberlin",
+  "lat": 41.2939,
+  "lon": -82.2174,
+  "slug": "oberlin-conservatory"
+ },
+ {
+  "name": "Wesleyan University",
+  "city": "Middletown",
+  "lat": 41.5556,
+  "lon": -72.6566,
+  "slug": "wesleyan-university"
+ },
+ {
+  "name": "Brown University",
+  "city": "Providence",
+  "lat": 41.8268,
+  "lon": -71.4025,
+  "slug": "brown-university"
+ },
+ {
+  "name": "Dartmouth College",
+  "city": "Hanover",
+  "lat": 43.7044,
+  "lon": -72.2887,
+  "slug": "dartmouth-college"
+ },
+ {
+  "name": "Simon Fraser University",
+  "city": "Vancouver",
+  "lat": 49.2846,
+  "lon": -123.1086,
+  "slug": "simon-fraser-university"
+ },
+ {
+  "name": "Stanford University",
+  "city": "Stanford",
+  "lat": 37.4275,
+  "lon": -122.1697,
+  "slug": "stanford-university"
+ },
+ {
+  "name": "Columbia University",
+  "city": "New York",
+  "lat": 40.8075,
+  "lon": -73.9626,
+  "slug": "columbia-university"
+ },
+ {
+  "name": "McGill University, Schulich School of Music",
+  "city": "Montreal",
+  "lat": 45.5048,
+  "lon": -73.5772,
+  "slug": "mcgill-university-schulich-school-of-music"
+ },
+ {
+  "name": "UC San Diego",
+  "city": "San Diego",
+  "lat": 32.8801,
+  "lon": -117.234,
+  "slug": "uc-san-diego"
+ },
+ {
+  "name": "Princeton University",
+  "city": "Princeton",
+  "lat": 40.3431,
+  "lon": -74.6551,
+  "slug": "princeton-university"
+ },
+ {
+  "name": "Universidad Nacional de Quilmes",
+  "city": "Bernal",
+  "lat": -34.7069,
+  "lon": -58.278,
+  "slug": "universidad-nacional-de-quilmes"
+ },
+ {
+  "name": "Universidade de São Paulo (ECA)",
+  "city": "São Paulo",
+  "lat": -23.5614,
+  "lon": -46.7308,
+  "slug": "universidade-de-sao-paulo-eca"
+ },
+ {
+  "name": "University of Cape Town, South African College of Music",
+  "city": "Cape Town",
+  "lat": -33.9579,
+  "lon": 18.4612,
+  "slug": "university-of-cape-town-south-african-college-of-music"
+ },
+ {
+  "name": "University of the Witwatersrand",
+  "city": "Johannesburg",
+  "lat": -26.1929,
+  "lon": 28.0305,
+  "slug": "university-of-the-witwatersrand"
+ },
+ {
+  "name": "University of KwaZulu-Natal",
+  "city": "Pietermaritzburg",
+  "lat": -29.6261,
+  "lon": 30.4036,
+  "slug": "university-of-kwazulu-natal"
+ },
+ {
+  "name": "Monash University, Sir Zelman Cowen School of Music and Performance",
+  "city": "Melbourne",
+  "lat": -37.9105,
+  "lon": 145.1362,
+  "slug": "monash-university-sir-zelman-cowen-school-of-music-and-performance"
+ },
+ {
+  "name": "RMIT University",
+  "city": "Melbourne",
+  "lat": -37.8083,
+  "lon": 144.9632,
+  "slug": "rmit-university"
+ },
+ {
+  "name": "Te Kōkī New Zealand School of Music, Victoria University of Wellington",
+  "city": "Wellington",
+  "lat": -41.29,
+  "lon": 174.768,
+  "slug": "te-koki-new-zealand-school-of-music-victoria-university-of-wellington"
+ },
+ {
+  "name": "LASALLE College of the Arts",
+  "city": "Singapore",
+  "lat": 1.303,
+  "lon": 103.851,
+  "slug": "lasalle-college-of-the-arts"
+ },
+ {
+  "name": "City University of Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.3363,
+  "lon": 114.1722,
+  "slug": "city-university-of-hong-kong"
+ },
+ {
+  "name": "Hong Kong Baptist University",
+  "city": "Hong Kong",
+  "lat": 22.3387,
+  "lon": 114.1816,
+  "slug": "hong-kong-baptist-university"
+ },
+ {
+  "name": "Kyung Hee University",
+  "city": "Yongin",
+  "lat": 37.241,
+  "lon": 127.0798,
+  "slug": "kyung-hee-university"
+ },
+ {
+  "name": "Sogang University",
+  "city": "Seoul",
+  "lat": 37.5509,
+  "lon": 126.941,
+  "slug": "sogang-university"
+ },
+ {
+  "name": "Tokyo University of the Arts",
+  "city": "Tokyo",
+  "lat": 35.7493,
+  "lon": 139.8045,
+  "slug": "tokyo-university-of-the-arts"
+ },
+ {
+  "name": "Taipei National University of the Arts",
+  "city": "Taipei",
+  "lat": 25.1335,
+  "lon": 121.47,
+  "slug": "taipei-national-university-of-the-arts"
+ },
+ {
+  "name": "Mahidol University",
+  "city": "Salaya",
+  "lat": 13.794,
+  "lon": 100.3228,
+  "slug": "mahidol-university"
+ },
+ {
+  "name": "New York University, Steinhardt",
+  "city": "New York",
+  "lat": 40.7295,
+  "lon": -73.9965,
+  "slug": "new-york-university-steinhardt"
+ },
+ {
+  "name": "Massachusetts Institute of Technology",
+  "city": "Cambridge",
+  "lat": 42.3601,
+  "lon": -71.0942,
+  "slug": "massachusetts-institute-of-technology"
+ },
+ {
+  "name": "Georgia Institute of Technology",
+  "city": "Atlanta",
+  "lat": 33.7756,
+  "lon": -84.3963,
+  "slug": "georgia-institute-of-technology"
+ },
+ {
+  "name": "Indiana University",
+  "city": "Bloomington",
+  "lat": 39.1682,
+  "lon": -86.523,
+  "slug": "indiana-university"
+ },
+ {
+  "name": "Seoul Institute of the Arts",
+  "city": "Ansan",
+  "lat": 37.311,
+  "lon": 126.84,
+  "slug": "seoul-institute-of-the-arts"
+ },
+ {
+  "name": "Yong Siew Toh Conservatory of Music (NUS)",
+  "city": "Singapore",
+  "lat": 1.3023,
+  "lon": 103.7737,
+  "slug": "yong-siew-toh-conservatory-of-music-nus"
+ },
+ {
+  "name": "The True School of Music",
+  "city": "Mumbai",
+  "lat": 19.0,
+  "lon": 72.83,
+  "slug": "the-true-school-of-music"
+ },
+ {
+  "name": "Berklee College of Music",
+  "city": "Boston",
+  "lat": 42.3467,
+  "lon": -71.087,
+  "slug": "berklee-college-of-music"
+ },
+ {
+  "name": "Sydney Conservatorium of Music",
+  "city": "Sydney",
+  "lat": -33.8628,
+  "lon": 151.214,
+  "slug": "sydney-conservatorium-of-music"
+ },
+ {
+  "name": "Stony Brook University",
+  "city": "Stony Brook",
+  "lat": 40.9124,
+  "lon": -73.1234,
+  "slug": "stony-brook-university"
+ },
+ {
+  "name": "Imperial College London, Instruments Lab",
+  "city": "London",
+  "lat": 51.4988,
+  "lon": -0.1749,
+  "slug": "imperial-college-london-instruments-lab"
+ },
+ {
+  "name": "Northwestern University, Bienen School of Music",
+  "city": "Evanston",
+  "lat": 42.0565,
+  "lon": -87.6753,
+  "slug": "northwestern-university-bienen-school-of-music"
+ },
+ {
+  "name": "Luleå University of Technology",
+  "city": "Piteå",
+  "lat": 65.3172,
+  "lon": 21.4794,
+  "slug": "lulea-university-of-technology"
+ },
+ {
+  "name": "IRCAM",
+  "city": "Paris",
+  "lat": 48.8597,
+  "lon": 2.3517,
+  "slug": "ircam"
+ },
+ {
+  "name": "Conservatoire de Lyon",
+  "city": "Lyon",
+  "lat": 45.7597,
+  "lon": 4.8268,
+  "slug": "conservatoire-de-lyon"
+ },
+ {
+  "name": "HEAR, Académie supérieure de musique de Strasbourg",
+  "city": "Strasbourg",
+  "lat": 48.5734,
+  "lon": 7.7521,
+  "slug": "hear-academie-superieure-de-musique-de-strasbourg"
+ },
+ {
+  "name": "INA GRM (Groupe de Recherches Musicales)",
+  "city": "Paris",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "slug": "ina-grm-groupe-de-recherches-musicales"
+ },
+ {
+  "name": "GMEM, Centre national de création musicale",
+  "city": "Marseille",
+  "lat": 43.2965,
+  "lon": 5.3698,
+  "slug": "gmem-centre-national-de-creation-musicale"
+ },
+ {
+  "name": "Université Paris 8, Département musique",
+  "city": "Saint-Denis",
+  "lat": 48.9362,
+  "lon": 2.3574,
+  "slug": "universite-paris-8-departement-musique"
+ },
+ {
+  "name": "Conservatoire à rayonnement régional de Paris (CRR Ida Rubinstein)",
+  "city": "Paris",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "slug": "conservatoire-a-rayonnement-regional-de-paris-crr-ida-rubinstein"
+ },
+ {
+  "name": "NTNU, Department of Music",
+  "city": "Trondheim",
+  "lat": 63.4305,
+  "lon": 10.3951,
+  "slug": "ntnu-department-of-music"
+ },
+ {
+  "name": "Norwegian Academy of Music (NMH)",
+  "city": "Oslo",
+  "lat": 59.9295,
+  "lon": 10.7264,
+  "slug": "norwegian-academy-of-music-nmh"
+ },
+ {
+  "name": "Notam",
+  "city": "Oslo",
+  "lat": 59.9375,
+  "lon": 10.7598,
+  "slug": "notam"
+ },
+ {
+  "name": "BEK, Bergen Centre for Electronic Arts",
+  "city": "Bergen",
+  "lat": 60.3913,
+  "lon": 5.3221,
+  "slug": "bek-bergen-centre-for-electronic-arts"
+ },
+ {
+  "name": "Elektronmusikstudion EMS",
+  "city": "Stockholm",
+  "lat": 59.3189,
+  "lon": 18.0587,
+  "slug": "elektronmusikstudion-ems"
+ },
+ {
+  "name": "Royal College of Music in Stockholm (KMH)",
+  "city": "Stockholm",
+  "lat": 59.345,
+  "lon": 18.0744,
+  "slug": "royal-college-of-music-in-stockholm-kmh"
+ },
+ {
+  "name": "Royal Academy of Music Aarhus (DIEM)",
+  "city": "Aarhus",
+  "lat": 56.1529,
+  "lon": 10.1965,
+  "slug": "royal-academy-of-music-aarhus-diem"
+ },
+ {
+  "name": "Royal Academy of Music, Aalborg",
+  "city": "Aalborg",
+  "lat": 57.0488,
+  "lon": 9.9217,
+  "slug": "royal-academy-of-music-aalborg"
+ },
+ {
+  "name": "Sibelius Academy, Uniarts Helsinki",
+  "city": "Helsinki",
+  "lat": 60.1699,
+  "lon": 24.9384,
+  "slug": "sibelius-academy-uniarts-helsinki"
+ },
+ {
+  "name": "Academy of Music and Drama, University of Gothenburg",
+  "city": "Gothenburg",
+  "lat": 57.7089,
+  "lon": 11.9746,
+  "slug": "academy-of-music-and-drama-university-of-gothenburg"
+ },
+ {
+  "name": "Rhythmic Music Conservatory (RMC)",
+  "city": "Copenhagen",
+  "lat": 55.6826,
+  "lon": 12.6107,
+  "slug": "rhythmic-music-conservatory-rmc"
+ },
+ {
+  "name": "iii, Instrument Inventors Initiative",
+  "city": "The Hague",
+  "lat": 52.0705,
+  "lon": 4.3007,
+  "slug": "iii-instrument-inventors-initiative"
+ },
+ {
+  "name": "WORM",
+  "city": "Rotterdam",
+  "lat": 51.9244,
+  "lon": 4.4777,
+  "slug": "worm"
+ },
+ {
+  "name": "HKU Music and Technology",
+  "city": "Utrecht",
+  "lat": 52.0907,
+  "lon": 5.1214,
+  "slug": "hku-music-and-technology"
+ },
+ {
+  "name": "ArtEZ Academy of Music Enschede",
+  "city": "Enschede",
+  "lat": 52.2215,
+  "lon": 6.8937,
+  "slug": "artez-academy-of-music-enschede"
+ },
+ {
+  "name": "Q-O2",
+  "city": "Brussels",
+  "lat": 50.8556,
+  "lon": 4.3401,
+  "slug": "q-o2"
+ },
+ {
+  "name": "Overtoon",
+  "city": "Brussels",
+  "lat": 50.8503,
+  "lon": 4.3517,
+  "slug": "overtoon"
+ },
+ {
+  "name": "KASK & Conservatorium, School of Arts Ghent",
+  "city": "Ghent",
+  "lat": 51.0543,
+  "lon": 3.7174,
+  "slug": "kask-and-conservatorium-school-of-arts-ghent"
+ },
+ {
+  "name": "IEM, Institute of Electronic Music and Acoustics, KUG Graz",
+  "city": "Graz",
+  "lat": 47.0707,
+  "lon": 15.4395,
+  "slug": "iem-institute-of-electronic-music-and-acoustics-kug-graz"
+ },
+ {
+  "name": "mdw, University of Music and Performing Arts Vienna",
+  "city": "Vienna",
+  "lat": 48.2082,
+  "lon": 16.3738,
+  "slug": "mdw-university-of-music-and-performing-arts-vienna"
+ },
+ {
+  "name": "Tangible Music Lab, University of Arts Linz",
+  "city": "Linz",
+  "lat": 48.3069,
+  "lon": 14.2858,
+  "slug": "tangible-music-lab-university-of-arts-linz"
+ },
+ {
+  "name": "Hochschule für Musik Basel FHNW, Elektronisches Studio Basel",
+  "city": "Basel",
+  "lat": 47.5596,
+  "lon": 7.5886,
+  "slug": "hochschule-fur-musik-basel-fhnw-elektronisches-studio-basel"
+ },
+ {
+  "name": "Bern Academy of the Arts (HKB), Music",
+  "city": "Bern",
+  "lat": 46.948,
+  "lon": 7.4474,
+  "slug": "bern-academy-of-the-arts-hkb-music"
+ },
+ {
+  "name": "HfMT Köln",
+  "city": "Cologne",
+  "lat": 50.9375,
+  "lon": 6.9603,
+  "slug": "hfmt-koln"
+ },
+ {
+  "name": "ZKM Hertzlab, Center for Art and Media Karlsruhe",
+  "city": "Karlsruhe",
+  "lat": 49.0069,
+  "lon": 8.3837,
+  "slug": "zkm-hertzlab-center-for-art-and-media-karlsruhe"
+ },
+ {
+  "name": "HfM Franz Liszt Weimar, Studio for Electro Acoustic Music (SeaM)",
+  "city": "Weimar",
+  "lat": 50.9795,
+  "lon": 11.3235,
+  "slug": "hfm-franz-liszt-weimar-studio-for-electro-acoustic-music-seam"
+ },
+ {
+  "name": "HfMT Hamburg, Multimedia Composition",
+  "city": "Hamburg",
+  "lat": 53.5511,
+  "lon": 9.9937,
+  "slug": "hfmt-hamburg-multimedia-composition"
+ },
+ {
+  "name": "Ionian University, Department of Music Studies",
+  "city": "Corfu",
+  "lat": 39.6243,
+  "lon": 19.9217,
+  "slug": "ionian-university-department-of-music-studies"
+ },
+ {
+  "name": "Tempo Reale",
+  "city": "Florence",
+  "lat": 43.7696,
+  "lon": 11.2558,
+  "slug": "tempo-reale"
+ },
+ {
+  "name": "Conservatorio di Bologna G. B. Martini",
+  "city": "Bologna",
+  "lat": 44.4949,
+  "lon": 11.3426,
+  "slug": "conservatorio-di-bologna-g-b-martini"
+ },
+ {
+  "name": "Estonian Academy of Music and Theatre",
+  "city": "Tallinn",
+  "lat": 59.437,
+  "lon": 24.7536,
+  "slug": "estonian-academy-of-music-and-theatre"
+ },
+ {
+  "name": "HAMU, Academy of Performing Arts in Prague",
+  "city": "Prague",
+  "lat": 50.088,
+  "lon": 14.4036,
+  "slug": "hamu-academy-of-performing-arts-in-prague"
+ },
+ {
+  "name": "Akademie der Künste, Studio for Electroacoustic Music",
+  "city": "Berlin",
+  "lat": 52.5167,
+  "lon": 13.353,
+  "slug": "akademie-der-kunste-studio-for-electroacoustic-music"
+ },
+ {
+  "name": "Liszt Academy of Music",
+  "city": "Budapest",
+  "lat": 47.4979,
+  "lon": 19.0402,
+  "slug": "liszt-academy-of-music"
+ },
+ {
+  "name": "Trinity College Dublin, Music and Media Technologies",
+  "city": "Dublin",
+  "lat": 53.3437,
+  "lon": -6.2544,
+  "slug": "trinity-college-dublin-music-and-media-technologies"
+ },
+ {
+  "name": "TU Dublin Conservatoire",
+  "city": "Dublin",
+  "lat": 53.3562,
+  "lon": -6.2822,
+  "slug": "tu-dublin-conservatoire"
+ },
+ {
+  "name": "Bangor University, School of Music",
+  "city": "Bangor",
+  "lat": 53.2274,
+  "lon": -4.1293,
+  "slug": "bangor-university-school-of-music"
+ },
+ {
+  "name": "Cardiff University, School of Music",
+  "city": "Cardiff",
+  "lat": 51.4816,
+  "lon": -3.1791,
+  "slug": "cardiff-university-school-of-music"
+ },
+ {
+  "name": "ESMUC, Escola Superior de Música de Catalunya",
+  "city": "Barcelona",
+  "lat": 41.3982,
+  "lon": 2.1859,
+  "slug": "esmuc-escola-superior-de-musica-de-catalunya"
+ },
+ {
+  "name": "Penderecki Academy of Music in Kraków, Electroacoustic Music Studio",
+  "city": "Kraków",
+  "lat": 50.0614,
+  "lon": 19.9366,
+  "slug": "penderecki-academy-of-music-in-krakow-electroacoustic-music-studio"
+ },
+ {
+  "name": "University of Arts in Belgrade, Faculty of Music",
+  "city": "Belgrade",
+  "lat": 44.807,
+  "lon": 20.464,
+  "slug": "university-of-arts-in-belgrade-faculty-of-music"
+ },
+ {
+  "name": "Kingston University",
+  "city": "Kingston upon Thames",
+  "lat": 51.43,
+  "lon": -0.264,
+  "slug": "kingston-university"
+ },
+ {
+  "name": "Middlesex University",
+  "city": "London",
+  "lat": 51.589,
+  "lon": -0.229,
+  "slug": "middlesex-university"
+ },
+ {
+  "name": "Brunel University London",
+  "city": "Uxbridge",
+  "lat": 51.533,
+  "lon": -0.473,
+  "slug": "brunel-university-london"
+ },
+ {
+  "name": "UWE Bristol",
+  "city": "Bristol",
+  "lat": 51.5,
+  "lon": -2.548,
+  "slug": "uwe-bristol"
+ },
+ {
+  "name": "Ulster University",
+  "city": "Derry~Londonderry",
+  "lat": 55.006,
+  "lon": -7.323,
+  "slug": "ulster-university"
+ },
+ {
+  "name": "City St George's, University of London, Short Courses",
+  "city": "London",
+  "lat": 51.5279,
+  "lon": -0.1025,
+  "slug": "city-st-george-s-university-of-london-short-courses"
+ },
+ {
+  "name": "UAL Short Courses",
+  "city": "London",
+  "lat": 51.517,
+  "lon": -0.119,
+  "slug": "ual-short-courses"
+ },
+ {
+  "name": "Imperial College London, after:hours evening classes",
+  "city": "London",
+  "lat": 51.4988,
+  "lon": -0.1749,
+  "slug": "imperial-college-london-after-hours-evening-classes"
+ },
+ {
+  "name": "Royal College of Art",
+  "city": "London",
+  "lat": 51.501,
+  "lon": -0.179,
+  "slug": "royal-college-of-art"
+ },
+ {
+  "name": "SYNTHETIS International Summer Course for Composers",
+  "city": "Radziejowice",
+  "lat": 52.027,
+  "lon": 20.559,
+  "slug": "synthetis-international-summer-course-for-composers"
+ },
+ {
+  "name": "Ohm International Summer School, TH Nürnberg",
+  "city": "Nuremberg",
+  "lat": 49.4521,
+  "lon": 11.0767,
+  "slug": "ohm-international-summer-school-th-nurnberg"
+ },
+ {
+  "name": "BIMM University Berlin",
+  "city": "Berlin",
+  "lat": 52.507,
+  "lon": 13.453,
+  "slug": "bimm-university-berlin"
+ },
+ {
+  "name": "Malmö Academy of Music, Lund University",
+  "city": "Malmö",
+  "lat": 55.5966,
+  "lon": 13.0012,
+  "slug": "malmo-academy-of-music-lund-university"
+ },
+ {
+  "name": "Grieg Academy, University of Bergen",
+  "city": "Bergen",
+  "lat": 60.3893,
+  "lon": 5.3237,
+  "slug": "grieg-academy-university-of-bergen"
+ },
+ {
+  "name": "Leiden University, Academy of Creative and Performing Arts",
+  "city": "Leiden",
+  "lat": 52.1601,
+  "lon": 4.497,
+  "slug": "leiden-university-academy-of-creative-and-performing-arts"
+ },
+ {
+  "name": "Harvard University",
+  "city": "Cambridge, Massachusetts",
+  "lat": 42.377,
+  "lon": -71.1167,
+  "slug": "harvard-university"
+ },
+ {
+  "name": "Yale University",
+  "city": "New Haven, Connecticut",
+  "lat": 41.3163,
+  "lon": -72.9223,
+  "slug": "yale-university"
+ },
+ {
+  "name": "University of Washington",
+  "city": "Seattle",
+  "lat": 47.6553,
+  "lon": -122.3035,
+  "slug": "university-of-washington"
+ },
+ {
+  "name": "University of Oregon",
+  "city": "Eugene, Oregon",
+  "lat": 44.0448,
+  "lon": -123.0726,
+  "slug": "university-of-oregon"
+ },
+ {
+  "name": "Louisiana State University",
+  "city": "Baton Rouge, Louisiana",
+  "lat": 30.4133,
+  "lon": -91.18,
+  "slug": "louisiana-state-university"
+ },
+ {
+  "name": "University of Melbourne, Melbourne Conservatorium of Music",
+  "city": "Melbourne",
+  "lat": -37.8226,
+  "lon": 144.9689,
+  "slug": "university-of-melbourne-melbourne-conservatorium-of-music"
+ },
+ {
+  "name": "University of New England",
+  "city": "Armidale, New South Wales",
+  "lat": -30.4869,
+  "lon": 151.6406,
+  "slug": "university-of-new-england"
+ },
+ {
+  "name": "University of Auckland, School of Music",
+  "city": "Auckland",
+  "lat": -36.8523,
+  "lon": 174.7691,
+  "slug": "university-of-auckland-school-of-music"
+ },
+ {
+  "name": "Queensland Conservatorium Griffith University",
+  "city": "Brisbane",
+  "lat": -27.4785,
+  "lon": 153.0222,
+  "slug": "queensland-conservatorium-griffith-university"
+ },
+ {
+  "name": "NYU Abu Dhabi",
+  "city": "Abu Dhabi",
+  "lat": 24.5238,
+  "lon": 54.4347,
+  "slug": "nyu-abu-dhabi"
+ },
+ {
+  "name": "York University",
+  "city": "Toronto",
+  "lat": 43.7735,
+  "lon": -79.5019,
+  "slug": "york-university"
+ },
+ {
+  "name": "Université de Montréal",
+  "city": "Montreal",
+  "lat": 45.5017,
+  "lon": -73.6153,
+  "slug": "universite-de-montreal"
+ },
+ {
+  "name": "UNAM, Facultad de Música",
+  "city": "Mexico City",
+  "lat": 19.3496,
+  "lon": -99.1631,
+  "slug": "unam-facultad-de-musica"
+ },
+ {
+  "name": "UNAM, ENES Morelia",
+  "city": "Morelia",
+  "lat": 19.6493,
+  "lon": -101.2314,
+  "slug": "unam-enes-morelia"
+ },
+ {
+  "name": "Universidad de Chile",
+  "city": "Santiago",
+  "lat": -33.4372,
+  "lon": -70.658,
+  "slug": "universidad-de-chile"
+ },
+ {
+  "name": "Universidad Austral de Chile",
+  "city": "Valdivia",
+  "lat": -39.805,
+  "lon": -73.251,
+  "slug": "universidad-austral-de-chile"
+ },
+ {
+  "name": "UNICAMP",
+  "city": "Campinas, São Paulo",
+  "lat": -22.8184,
+  "lon": -47.0647,
+  "slug": "unicamp"
+ },
+ {
+  "name": "Australian Institute of Music (AIM)",
+  "city": "Sydney",
+  "lat": -33.8826,
+  "lon": 151.2052,
+  "slug": "australian-institute-of-music-aim"
+ },
+ {
+  "name": "Australian National University, School of Music",
+  "city": "Canberra",
+  "lat": -35.2777,
+  "lon": 149.1185,
+  "slug": "australian-national-university-school-of-music"
+ },
+ {
+  "name": "North-West University",
+  "city": "Potchefstroom",
+  "lat": -26.6886,
+  "lon": 27.0948,
+  "slug": "north-west-university"
+ },
+ {
+  "name": "University of Tsukuba",
+  "city": "Tsukuba",
+  "lat": 36.1025,
+  "lon": 140.1032,
+  "slug": "university-of-tsukuba"
+ },
+ {
+  "name": "KAIST",
+  "city": "Daejeon",
+  "lat": 36.3721,
+  "lon": 127.3604,
+  "slug": "kaist"
+ },
+ {
+  "name": "Columbia College Chicago",
+  "city": "Chicago",
+  "lat": 41.8742,
+  "lon": -87.6255,
+  "slug": "columbia-college-chicago"
+ },
+ {
+  "name": "University of Ghana",
+  "city": "Accra (Legon)",
+  "lat": 5.6508,
+  "lon": -0.1869,
+  "slug": "university-of-ghana"
+ },
+ {
+  "name": "Makerere University",
+  "city": "Kampala",
+  "lat": 0.3349,
+  "lon": 32.5679,
+  "slug": "makerere-university"
+ },
+ {
+  "name": "Universidad Nacional de Tres de Febrero (UNTREF)",
+  "city": "Buenos Aires",
+  "lat": -34.6052,
+  "lon": -58.5643,
+  "slug": "universidad-nacional-de-tres-de-febrero-untref"
+ },
+ {
+  "name": "Universidade Federal de Minas Gerais (UFMG)",
+  "city": "Belo Horizonte",
+  "lat": -19.8696,
+  "lon": -43.9637,
+  "slug": "universidade-federal-de-minas-gerais-ufmg"
+ },
+ {
+  "name": "The Chinese University of Hong Kong, Shenzhen, School of Music",
+  "city": "Shenzhen",
+  "lat": 22.6866,
+  "lon": 114.2216,
+  "slug": "the-chinese-university-of-hong-kong-shenzhen-school-of-music"
+ },
+ {
+  "name": "University of Texas at Austin, Butler School of Music",
+  "city": "Austin, Texas",
+  "lat": 30.2862,
+  "lon": -97.7394,
+  "slug": "university-of-texas-at-austin-butler-school-of-music"
+ },
+ {
+  "name": "University of Victoria",
+  "city": "Victoria, British Columbia",
+  "lat": 48.4634,
+  "lon": -123.3117,
+  "slug": "university-of-victoria"
+ },
+ {
+  "name": "University of the Philippines Diliman, College of Music",
+  "city": "Quezon City",
+  "lat": 14.6561,
+  "lon": 121.0689,
+  "slug": "university-of-the-philippines-diliman-college-of-music"
+ },
+ {
+  "name": "Bar-Ilan University",
+  "city": "Ramat Gan",
+  "lat": 32.0686,
+  "lon": 34.8433,
+  "slug": "bar-ilan-university"
+ },
+ {
+  "name": "Adelaide University, Elder Conservatorium of Music",
+  "city": "Adelaide",
+  "lat": -34.9205,
+  "lon": 138.6043,
+  "slug": "adelaide-university-elder-conservatorium-of-music"
+ },
+ {
+  "name": "Northeastern University",
+  "city": "Boston",
+  "lat": 42.3398,
+  "lon": -71.0892,
+  "slug": "northeastern-university"
+ },
+ {
+  "name": "National Yang Ming Chiao Tung University, Institute of Music",
+  "city": "Hsinchu",
+  "lat": 24.787,
+  "lon": 120.997,
+  "slug": "national-yang-ming-chiao-tung-university-institute-of-music"
+ },
+ {
+  "name": "National Taipei University of Technology",
+  "city": "Taipei",
+  "lat": 25.0421,
+  "lon": 121.5354,
+  "slug": "national-taipei-university-of-technology"
+ },
+ {
+  "name": "Kyushu University",
+  "city": "Fukuoka",
+  "lat": 33.5561,
+  "lon": 130.4284,
+  "slug": "kyushu-university"
+ },
+ {
+  "name": "UNSW Sydney",
+  "city": "Sydney",
+  "lat": -33.9173,
+  "lon": 151.2313,
+  "slug": "unsw-sydney"
+ },
+ {
+  "name": "University of Sydney, Sydney College of the Arts",
+  "city": "Sydney",
+  "lat": -33.8885,
+  "lon": 151.1873,
+  "slug": "university-of-sydney-sydney-college-of-the-arts"
+ },
+ {
+  "name": "Universidad de los Andes",
+  "city": "Bogotá",
+  "lat": 4.6017,
+  "lon": -74.0661,
+  "slug": "universidad-de-los-andes"
+ },
+ {
+  "name": "IAMAS, Institute of Advanced Media Arts and Sciences",
+  "city": "Ogaki",
+  "lat": 35.3859,
+  "lon": 136.6211,
+  "slug": "iamas-institute-of-advanced-media-arts-and-sciences"
+ },
+ {
+  "name": "Central Conservatory of Music (CCOM)",
+  "city": "Beijing",
+  "lat": 39.8996,
+  "lon": 116.36,
+  "slug": "central-conservatory-of-music-ccom"
+ },
+ {
+  "name": "Shanghai Conservatory of Music",
+  "city": "Shanghai",
+  "lat": 31.2075,
+  "lon": 121.4436,
+  "slug": "shanghai-conservatory-of-music"
+ },
+ {
+  "name": "Shanghai Jiao Tong University, USC SJTU Institute of Cultural and Creative Industry (ICCI)",
+  "city": "Shanghai",
+  "lat": 31.0252,
+  "lon": 121.4337,
+  "slug": "shanghai-jiao-tong-university-usc-sjtu-institute-of-cultural-and-creative-industry-icci"
+ },
+ {
+  "name": "Istanbul Technical University, MIAM Centre for Advanced Studies in Music",
+  "city": "Istanbul",
+  "lat": 41.0441,
+  "lon": 28.9946,
+  "slug": "istanbul-technical-university-miam-centre-for-advanced-studies-in-music"
+ },
+ {
+  "name": "Global Music Institute (GMI)",
+  "city": "Greater Noida",
+  "lat": 28.4744,
+  "lon": 77.504,
+  "slug": "global-music-institute-gmi"
+ },
+ {
+  "name": "Universiti Teknologi MARA (UiTM), Faculty of Music",
+  "city": "Shah Alam",
+  "lat": 3.0733,
+  "lon": 101.5185,
+  "slug": "universiti-teknologi-mara-uitm-faculty-of-music"
+ },
+ {
+  "name": "Rhodes University, Department of Music and Musicology",
+  "city": "Makhanda",
+  "lat": -33.3108,
+  "lon": 26.5258,
+  "slug": "rhodes-university-department-of-music-and-musicology"
+ },
+ {
+  "name": "Universidad de Costa Rica",
+  "city": "San José",
+  "lat": 9.9372,
+  "lon": -84.051,
+  "slug": "universidad-de-costa-rica"
+ },
+ {
+  "name": "Pontificia Universidad Católica del Perú (PUCP) and Universidad Nacional de Música",
+  "city": "Lima",
+  "lat": -12.0464,
+  "lon": -77.0428,
+  "slug": "pontificia-universidad-catolica-del-peru-pucp-and-universidad-nacional-de-musica"
+ },
+ {
+  "name": "Universidad de la República, CIAMEN, CENUR",
+  "city": "Salto",
+  "lat": -31.3833,
+  "lon": -57.9667,
+  "slug": "universidad-de-la-republica-ciamen-cenur"
+ },
+ {
+  "name": "Pontificia Universidad Católica de Chile",
+  "city": "Santiago",
+  "lat": -33.4986,
+  "lon": -70.6146,
+  "slug": "pontificia-universidad-catolica-de-chile"
+ },
+ {
+  "name": "Universidad de Valparaíso",
+  "city": "Valparaíso",
+  "lat": -33.0472,
+  "lon": -71.6127,
+  "slug": "universidad-de-valparaiso"
+ },
+ {
+  "name": "Universidade Federal de Pernambuco",
+  "city": "Recife",
+  "lat": -8.0476,
+  "lon": -34.877,
+  "slug": "universidade-federal-de-pernambuco"
+ },
+ {
+  "name": "Universidad de Antioquia",
+  "city": "Medellín",
+  "lat": 6.268,
+  "lon": -75.5688,
+  "slug": "universidad-de-antioquia"
+ },
+ {
+  "name": "Universidad San Buenaventura Medellín",
+  "city": "Medellín",
+  "lat": 6.2546,
+  "lon": -75.573,
+  "slug": "universidad-san-buenaventura-medellin"
+ },
+ {
+  "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+  "city": "Guangzhou",
+  "lat": 23.0433,
+  "lon": 113.4967,
+  "slug": "the-hong-kong-university-of-science-and-technology-guangzhou"
+ },
+ {
+  "name": "Hong Kong Metropolitan University",
+  "city": "Hong Kong",
+  "lat": 22.3167,
+  "lon": 114.1797,
+  "slug": "hong-kong-metropolitan-university"
+ },
+ {
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "city": "Abu Dhabi",
+  "lat": 24.4339,
+  "lon": 54.6156,
+  "slug": "mohamed-bin-zayed-university-of-artificial-intelligence"
+ },
+ {
+  "name": "Tokyo Polytechnic University",
+  "city": "Tokyo",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "slug": "tokyo-polytechnic-university"
+ },
+ {
+  "name": "Kyoto Seika University",
+  "city": "Kyoto",
+  "lat": 35.0116,
+  "lon": 135.7681,
+  "slug": "kyoto-seika-university"
+ },
+ {
+  "name": "University of Aizu",
+  "city": "Aizuwakamatsu",
+  "lat": 37.5222,
+  "lon": 139.9375,
+  "slug": "university-of-aizu"
+ },
+ {
+  "name": "J. F. Oberlin University",
+  "city": "Machida, Tokyo",
+  "lat": 35.5466,
+  "lon": 139.4467,
+  "slug": "j-f-oberlin-university"
+ },
+ {
+  "name": "Keio University, Shonan Fujisawa Campus",
+  "city": "Fujisawa",
+  "lat": 35.3884,
+  "lon": 139.4272,
+  "slug": "keio-university-shonan-fujisawa-campus"
+ },
+ {
+  "name": "The University of Tokyo",
+  "city": "Tokyo",
+  "lat": 35.7126,
+  "lon": 139.762,
+  "slug": "the-university-of-tokyo"
+ },
+ {
+  "name": "Komazawa University",
+  "city": "Tokyo",
+  "lat": 35.6297,
+  "lon": 139.6595,
+  "slug": "komazawa-university"
+ },
+ {
+  "name": "Dongguk University",
+  "city": "Seoul",
+  "lat": 37.5582,
+  "lon": 126.9988,
+  "slug": "dongguk-university"
+ },
+ {
+  "name": "Indian Institute of Technology Kanpur",
+  "city": "Kanpur",
+  "lat": 26.5123,
+  "lon": 80.2329,
+  "slug": "indian-institute-of-technology-kanpur"
+ },
+ {
+  "name": "RMIT University Vietnam",
+  "city": "Ho Chi Minh City",
+  "lat": 10.7299,
+  "lon": 106.6937,
+  "slug": "rmit-university-vietnam"
+ },
+ {
+  "name": "American University in Cairo",
+  "city": "Cairo",
+  "lat": 30.0199,
+  "lon": 31.4999,
+  "slug": "american-university-in-cairo"
+ },
+ {
+  "name": "Kenyatta University",
+  "city": "Nairobi",
+  "lat": -1.1803,
+  "lon": 36.9353,
+  "slug": "kenyatta-university"
+ },
+ {
+  "name": "Institut Seni Indonesia Yogyakarta",
+  "city": "Yogyakarta",
+  "lat": -7.8606,
+  "lon": 110.3539,
+  "slug": "institut-seni-indonesia-yogyakarta"
+ },
+ {
+  "name": "UC Santa Barbara",
+  "city": "Santa Barbara",
+  "lat": 34.414,
+  "lon": -119.8489,
+  "slug": "uc-santa-barbara"
+ },
+ {
+  "name": "University of Michigan",
+  "city": "Ann Arbor",
+  "lat": 42.278,
+  "lon": -83.7382,
+  "slug": "university-of-michigan"
+ },
+ {
+  "name": "University of Illinois Urbana-Champaign",
+  "city": "Urbana",
+  "lat": 40.102,
+  "lon": -88.2272,
+  "slug": "university-of-illinois-urbana-champaign"
+ },
+ {
+  "name": "Universidad Nacional de Córdoba",
+  "city": "Córdoba",
+  "lat": -31.437,
+  "lon": -64.187,
+  "slug": "universidad-nacional-de-cordoba"
+ },
+ {
+  "name": "Universidad Nacional de las Artes",
+  "city": "Buenos Aires",
+  "lat": -34.5948,
+  "lon": -58.3996,
+  "slug": "universidad-nacional-de-las-artes"
+ },
+ {
+  "name": "Princess Galyani Vadhana Institute of Music",
+  "city": "Bangkok",
+  "lat": 13.7623,
+  "lon": 100.4936,
+  "slug": "princess-galyani-vadhana-institute-of-music"
+ },
+ {
+  "name": "Kathmandu University",
+  "city": "Kathmandu",
+  "lat": 27.671,
+  "lon": 85.4298,
+  "slug": "kathmandu-university"
+ },
+ {
+  "name": "University of Alberta",
+  "city": "Edmonton",
+  "lat": 53.5232,
+  "lon": -113.5263,
+  "slug": "university-of-alberta"
+ },
+ {
+  "name": "Universidade Federal da Bahia",
+  "city": "Salvador",
+  "lat": -13.0019,
+  "lon": -38.5089,
+  "slug": "universidade-federal-da-bahia"
+ },
+ {
+  "name": "Universidade de Brasília",
+  "city": "Brasília",
+  "lat": -15.7631,
+  "lon": -47.8706,
+  "slug": "universidade-de-brasilia"
+ },
+ {
+  "name": "Edna Manley College of the Visual and Performing Arts",
+  "city": "Kingston",
+  "lat": 17.9982,
+  "lon": -76.7814,
+  "slug": "edna-manley-college-of-the-visual-and-performing-arts"
+ },
+ {
+  "name": "Universidad Nacional de La Plata, Facultad de Artes",
+  "city": "La Plata",
+  "lat": -34.9214,
+  "lon": -57.9545,
+  "slug": "universidad-nacional-de-la-plata-facultad-de-artes"
+ },
+ {
+  "name": "American University of Beirut",
+  "city": "Beirut",
+  "lat": 33.9006,
+  "lon": 35.48,
+  "slug": "american-university-of-beirut"
+ },
+ {
+  "name": "New Adventures in Sound Art (NAISA)",
+  "city": "South River",
+  "lat": 45.8414,
+  "lon": -79.38,
+  "slug": "new-adventures-in-sound-art-naisa"
+ },
+ {
+  "name": "Melbourne Electronic Sound Studio (MESS)",
+  "city": "Melbourne",
+  "lat": -37.818,
+  "lon": 144.9691,
+  "slug": "melbourne-electronic-sound-studio-mess"
+ },
+ {
+  "name": "Yamaguchi Center for Arts and Media (YCAM)",
+  "city": "Yamaguchi",
+  "lat": 34.1785,
+  "lon": 131.4737,
+  "slug": "yamaguchi-center-for-arts-and-media-ycam"
+ },
+ {
+  "name": "The Indian Sonic Research Organisation",
+  "city": "Bangalore",
+  "lat": 12.9716,
+  "lon": 77.5946,
+  "slug": "the-indian-sonic-research-organisation"
+ },
+ {
+  "name": "Param Foundation",
+  "city": "Bengaluru",
+  "lat": 12.9299,
+  "lon": 77.5826,
+  "slug": "param-foundation"
+ },
+ {
+  "name": "Chronogenica Arts and Technologies",
+  "city": "Kuala Lumpur",
+  "lat": 3.139,
+  "lon": 101.6869,
+  "slug": "chronogenica-arts-and-technologies"
+ },
+ {
+  "name": "CMMAS, Centro Mexicano para la Música y las Artes Sonoras",
+  "city": "Morelia",
+  "lat": 19.7024,
+  "lon": -101.1923,
+  "slug": "cmmas-centro-mexicano-para-la-musica-y-las-artes-sonoras"
+ },
+ {
+  "name": "Harvestworks",
+  "city": "New York",
+  "lat": 40.7245,
+  "lon": -73.997,
+  "slug": "harvestworks"
+ },
+ {
+  "name": "Experimental Sound Studio",
+  "city": "Chicago",
+  "lat": 41.9893,
+  "lon": -87.6747,
+  "slug": "experimental-sound-studio"
+ },
+ {
+  "name": "Audio Foundation",
+  "city": "Auckland",
+  "lat": -36.8574,
+  "lon": 174.7609,
+  "slug": "audio-foundation"
+ },
+ {
+  "name": "soundpocket",
+  "city": "Hong Kong",
+  "lat": 22.3193,
+  "lon": 114.1694,
+  "slug": "soundpocket"
+ },
+ {
+  "name": "Western Front",
+  "city": "Vancouver",
+  "lat": 49.2635,
+  "lon": -123.0997,
+  "slug": "western-front"
+ },
+ {
+  "name": "Ex Teresa Arte Actual",
+  "city": "Mexico City",
+  "lat": 19.4348,
+  "lon": -99.1312,
+  "slug": "ex-teresa-arte-actual"
+ },
+ {
+  "name": "send + receive: a festival of sound",
+  "city": "Winnipeg",
+  "lat": 49.8988,
+  "lon": -97.1385,
+  "slug": "send-receive-a-festival-of-sound"
+ },
+ {
+  "name": "Nyege Nyege",
+  "city": "Kampala",
+  "lat": 0.3476,
+  "lon": 32.5825,
+  "slug": "nyege-nyege"
+ },
+ {
+  "name": "100COPIES",
+  "city": "Cairo",
+  "lat": 30.0478,
+  "lon": 31.24,
+  "slug": "100copies"
+ },
+ {
+  "name": "The Observatory (Playfreely)",
+  "city": "Singapore",
+  "lat": 1.2903,
+  "lon": 103.852,
+  "slug": "the-observatory-playfreely"
+ },
+ {
+  "name": "Lampo",
+  "city": "Chicago",
+  "lat": 41.91,
+  "lon": -87.6295,
+  "slug": "lampo"
+ },
+ {
+  "name": "Novas Frequências",
+  "city": "Rio de Janeiro",
+  "lat": -22.9068,
+  "lon": -43.1729,
+  "slug": "novas-frequencias"
+ },
+ {
+  "name": "Santuri East Africa",
+  "city": "Nairobi",
+  "lat": -1.2921,
+  "lon": 36.8219,
+  "slug": "santuri-east-africa"
+ },
+ {
+  "name": "Belém",
+  "city": "Belém",
+  "lat": -1.4558,
+  "lon": -48.4902,
+  "slug": "belem"
+ },
+ {
+  "name": "Drake Music",
+  "city": "London",
+  "lat": 51.5246,
+  "lon": -0.0714,
+  "slug": "drake-music"
+ },
+ {
+  "name": "Sound and Music",
+  "city": "London",
+  "lat": 51.5272,
+  "lon": -0.0614,
+  "slug": "sound-and-music"
+ },
+ {
+  "name": "Music Hackspace (hosted at Goldsmiths)",
+  "city": "London",
+  "lat": 51.4743,
+  "lon": -0.0354,
+  "slug": "music-hackspace-hosted-at-goldsmiths"
+ },
+ {
+  "name": "Cafe OTO",
+  "city": "London",
+  "lat": 51.5469,
+  "lon": -0.0747,
+  "slug": "cafe-oto"
+ },
+ {
+  "name": "IKLECTIK",
+  "city": "London",
+  "lat": 51.47,
+  "lon": -0.069,
+  "slug": "iklectik"
+ },
+ {
+  "name": "Resonance FM",
+  "city": "London",
+  "lat": 51.504,
+  "lon": -0.092,
+  "slug": "resonance-fm"
+ },
+ {
+  "name": "Huddersfield Contemporary Music Festival (hcmf//)",
+  "city": "Huddersfield",
+  "lat": 53.644,
+  "lon": -1.778,
+  "slug": "huddersfield-contemporary-music-festival-hcmf"
+ },
+ {
+  "name": "Counterflows (AC Projects)",
+  "city": "Glasgow",
+  "lat": 55.8642,
+  "lon": -4.2518,
+  "slug": "counterflows-ac-projects"
+ },
+ {
+  "name": "Cryptic (Sonica Glasgow)",
+  "city": "Glasgow",
+  "lat": 55.8652,
+  "lon": -4.265,
+  "slug": "cryptic-sonica-glasgow"
+ },
+ {
+  "name": "Capsule (Supersonic Festival)",
+  "city": "Birmingham",
+  "lat": 52.476,
+  "lon": -1.884,
+  "slug": "capsule-supersonic-festival"
+ },
+ {
+  "name": "SUPERBOOTH",
+  "city": "Berlin",
+  "lat": 52.487,
+  "lon": 13.432,
+  "slug": "superbooth"
+ },
+ {
+  "name": "CTM Festival",
+  "city": "Berlin",
+  "lat": 52.5,
+  "lon": 13.42,
+  "slug": "ctm-festival"
+ },
+ {
+  "name": "Unsound Festival (Fundacja Tone)",
+  "city": "Kraków",
+  "lat": 50.0614,
+  "lon": 19.9366,
+  "slug": "unsound-festival-fundacja-tone"
+ },
+ {
+  "name": "Sonic Acts",
+  "city": "Amsterdam",
+  "lat": 52.36,
+  "lon": 4.884,
+  "slug": "sonic-acts"
+ },
+ {
+  "name": "Centre Henri Pousseur",
+  "city": "Liège",
+  "lat": 50.626,
+  "lon": 5.574,
+  "slug": "centre-henri-pousseur"
+ },
+ {
+  "name": "Kapelica Gallery (Kersnikova Institute)",
+  "city": "Ljubljana",
+  "lat": 46.0569,
+  "lon": 14.5058,
+  "slug": "kapelica-gallery-kersnikova-institute"
+ },
+ {
+  "name": "MoTA Museum of Transitory Art (Sonica Festival)",
+  "city": "Ljubljana",
+  "lat": 46.0569,
+  "lon": 14.5058,
+  "slug": "mota-museum-of-transitory-art-sonica-festival"
+ },
+ {
+  "name": "female:pressure",
+  "city": "Vienna",
+  "lat": 48.2082,
+  "lon": 16.3738,
+  "slug": "female-pressure"
+ },
+ {
+  "name": "Elevator Sound",
+  "city": "Bristol",
+  "lat": 51.46,
+  "lon": -2.589,
+  "slug": "elevator-sound"
+ },
+ {
+  "name": "The Synth Shed",
+  "city": "London",
+  "lat": 51.543,
+  "lon": -0.026,
+  "slug": "the-synth-shed"
+ },
+ {
+  "name": "Brighter Sound",
+  "city": "Manchester",
+  "lat": 53.484,
+  "lon": -2.235,
+  "slug": "brighter-sound"
+ },
+ {
+  "name": "Delia Derbyshire Day",
+  "city": "Manchester",
+  "lat": 53.4668,
+  "lon": -2.2339,
+  "slug": "delia-derbyshire-day"
+ },
+ {
+  "name": "Roundhouse",
+  "city": "London",
+  "lat": 51.5432,
+  "lon": -0.1519,
+  "slug": "roundhouse"
+ },
+ {
+  "name": "Higher Rhythm",
+  "city": "Doncaster",
+  "lat": 53.5228,
+  "lon": -1.1285,
+  "slug": "higher-rhythm"
+ },
+ {
+  "name": "Youth Music",
+  "city": "London",
+  "lat": 51.504,
+  "lon": -0.1,
+  "slug": "youth-music"
+ },
+ {
+  "name": "World Heart Beat Music Academy",
+  "city": "London",
+  "lat": 51.481,
+  "lon": -0.129,
+  "slug": "world-heart-beat-music-academy"
+ },
+ {
+  "name": "Saffron",
+  "city": "Bristol",
+  "lat": 51.4545,
+  "lon": -2.5879,
+  "slug": "saffron"
+ },
+ {
+  "name": "University of Greenwich (Sound/Image Research Centre)",
+  "city": "London",
+  "lat": 51.483,
+  "lon": -0.006,
+  "slug": "university-of-greenwich-sound-image-research-centre"
+ },
+ {
+  "name": "University of Greenwich (SHIFTLAB)",
+  "city": "London",
+  "lat": 51.483,
+  "lon": -0.006,
+  "slug": "university-of-greenwich-shiftlab"
+ },
+ {
+  "name": "South East Technological University",
+  "city": "Waterford",
+  "lat": 52.259,
+  "lon": -7.11,
+  "slug": "south-east-technological-university"
+ },
+ {
+  "name": "University of Galway",
+  "city": "Galway",
+  "lat": 53.271,
+  "lon": -9.057,
+  "slug": "university-of-galway"
+ },
+ {
+  "name": "Hochschule für Musik Würzburg",
+  "city": "Würzburg",
+  "lat": 49.791,
+  "lon": 9.953,
+  "slug": "hochschule-fur-musik-wurzburg"
+ },
+ {
+  "name": "Mozarteum University Salzburg",
+  "city": "Salzburg",
+  "lat": 47.81,
+  "lon": 13.055,
+  "slug": "mozarteum-university-salzburg"
+ },
+ {
+  "name": "HMT Leipzig (Felix Mendelssohn Bartholdy)",
+  "city": "Leipzig",
+  "lat": 51.34,
+  "lon": 12.375,
+  "slug": "hmt-leipzig-felix-mendelssohn-bartholdy"
+ },
+ {
+  "name": "Janáček Academy of Performing Arts (JAMU), Faculty of Music",
+  "city": "Brno",
+  "lat": 49.195,
+  "lon": 16.608,
+  "slug": "janacek-academy-of-performing-arts-jamu-faculty-of-music"
+ },
+ {
+  "name": "University of Malta",
+  "city": "Msida",
+  "lat": 35.902,
+  "lon": 14.484,
+  "slug": "university-of-malta"
+ },
+ {
+  "name": "Karol Lipiński Academy of Music in Wrocław",
+  "city": "Wrocław",
+  "lat": 51.11,
+  "lon": 17.032,
+  "slug": "karol-lipinski-academy-of-music-in-wroc-aw"
+ },
+ {
+  "name": "Lithuanian Academy of Music and Theatre (LMTA)",
+  "city": "Vilnius",
+  "lat": 54.687,
+  "lon": 25.28,
+  "slug": "lithuanian-academy-of-music-and-theatre-lmta"
+ },
+ {
+  "name": "Codarts Rotterdam",
+  "city": "Rotterdam",
+  "lat": 51.924,
+  "lon": 4.478,
+  "slug": "codarts-rotterdam"
+ },
+ {
+  "name": "Conservatorium van Amsterdam",
+  "city": "Amsterdam",
+  "lat": 52.37,
+  "lon": 4.895,
+  "slug": "conservatorium-van-amsterdam"
+ },
+ {
+  "name": "Conservatorium van Amsterdam, Amsterdam Electronic Music Academy (AEMA)",
+  "city": "Amsterdam",
+  "lat": 52.37,
+  "lon": 4.895,
+  "slug": "conservatorium-van-amsterdam-amsterdam-electronic-music-academy-aema"
+ },
+ {
+  "name": "Haute école de musique de Genève (HEM)",
+  "city": "Geneva",
+  "lat": 46.204,
+  "lon": 6.143,
+  "slug": "haute-ecole-de-musique-de-geneve-hem"
+ },
+ {
+  "name": "Hochschule für Musik Basel FHNW",
+  "city": "Basel",
+  "lat": 47.56,
+  "lon": 7.589,
+  "slug": "hochschule-fur-musik-basel-fhnw"
+ },
+ {
+  "name": "Hochschule Luzern (HSLU) Musik",
+  "city": "Lucerne",
+  "lat": 47.05,
+  "lon": 8.309,
+  "slug": "hochschule-luzern-hslu-musik"
+ },
+ {
+  "name": "Technische Universität Berlin, Audio Communication Group",
+  "city": "Berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "slug": "technische-universitat-berlin-audio-communication-group"
+ },
+ {
+  "name": "Aarhus University",
+  "city": "Aarhus",
+  "lat": 56.163,
+  "lon": 10.204,
+  "slug": "aarhus-university"
+ },
+ {
+  "name": "Royal Danish Academy of Music",
+  "city": "Copenhagen",
+  "lat": 55.676,
+  "lon": 12.568,
+  "slug": "royal-danish-academy-of-music"
+ },
+ {
+  "name": "Aalto University",
+  "city": "Espoo",
+  "lat": 60.205,
+  "lon": 24.656,
+  "slug": "aalto-university"
+ },
+ {
+  "name": "Iceland University of the Arts",
+  "city": "Reykjavík",
+  "lat": 64.147,
+  "lon": -21.942,
+  "slug": "iceland-university-of-the-arts"
+ },
+ {
+  "name": "Konstfack University of Arts, Crafts and Design",
+  "city": "Stockholm",
+  "lat": 59.329,
+  "lon": 18.069,
+  "slug": "konstfack-university-of-arts-crafts-and-design"
+ },
+ {
+  "name": "University of Agder",
+  "city": "Kristiansand",
+  "lat": 58.146,
+  "lon": 7.996,
+  "slug": "university-of-agder"
+ },
+ {
+  "name": "Haute École de Musique de Lausanne (HEMU)",
+  "city": "Lausanne",
+  "lat": 46.52,
+  "lon": 6.633,
+  "slug": "haute-ecole-de-musique-de-lausanne-hemu"
+ },
+ {
+  "name": "Conservatorio della Svizzera italiana",
+  "city": "Lugano",
+  "lat": 46.004,
+  "lon": 8.951,
+  "slug": "conservatorio-della-svizzera-italiana"
+ },
+ {
+  "name": "Academy of Media Arts Cologne (KHM)",
+  "city": "Cologne",
+  "lat": 50.938,
+  "lon": 6.96,
+  "slug": "academy-of-media-arts-cologne-khm"
+ },
+ {
+  "name": "Hochschule für Musik Karlsruhe",
+  "city": "Karlsruhe",
+  "lat": 49.007,
+  "lon": 8.404,
+  "slug": "hochschule-fur-musik-karlsruhe"
+ },
+ {
+  "name": "Staatliche Hochschule für Musik Trossingen",
+  "city": "Trossingen",
+  "lat": 48.075,
+  "lon": 8.635,
+  "slug": "staatliche-hochschule-fur-musik-trossingen"
+ },
+ {
+  "name": "Hochschule für Musik Detmold",
+  "city": "Detmold",
+  "lat": 51.938,
+  "lon": 8.88,
+  "slug": "hochschule-fur-musik-detmold"
+ },
+ {
+  "name": "Anton Bruckner Private University Linz",
+  "city": "Linz",
+  "lat": 48.306,
+  "lon": 14.286,
+  "slug": "anton-bruckner-private-university-linz"
+ },
+ {
+  "name": "Hochschule für Künste Bremen",
+  "city": "Bremen",
+  "lat": 53.079,
+  "lon": 8.802,
+  "slug": "hochschule-fur-kunste-bremen"
+ },
+ {
+  "name": "Hochschule für Musik Nürnberg",
+  "city": "Nuremberg",
+  "lat": 49.452,
+  "lon": 11.077,
+  "slug": "hochschule-fur-musik-nurnberg"
+ },
+ {
+  "name": "University of Music and Performing Arts Graz (KUG)",
+  "city": "Graz",
+  "lat": 47.071,
+  "lon": 15.439,
+  "slug": "university-of-music-and-performing-arts-graz-kug"
+ },
+ {
+  "name": "Conservatoire de Strasbourg and HEAR",
+  "city": "Strasbourg",
+  "lat": 48.573,
+  "lon": 7.752,
+  "slug": "conservatoire-de-strasbourg-and-hear"
+ },
+ {
+  "name": "Université Paris 8",
+  "city": "Saint-Denis",
+  "lat": 48.936,
+  "lon": 2.357,
+  "slug": "universite-paris-8"
+ },
+ {
+  "name": "Sorbonne Université",
+  "city": "Paris",
+  "lat": 48.857,
+  "lon": 2.352,
+  "slug": "sorbonne-universite"
+ },
+ {
+  "name": "Université de Lille",
+  "city": "Lille",
+  "lat": 50.629,
+  "lon": 3.057,
+  "slug": "universite-de-lille"
+ },
+ {
+  "name": "Université Paul Valéry Montpellier 3",
+  "city": "Montpellier",
+  "lat": 43.611,
+  "lon": 3.877,
+  "slug": "universite-paul-valery-montpellier-3"
+ },
+ {
+  "name": "Universitat de Barcelona",
+  "city": "Barcelona",
+  "lat": 41.385,
+  "lon": 2.173,
+  "slug": "universitat-de-barcelona"
+ },
+ {
+  "name": "Universidade Católica Portuguesa, Escola das Artes",
+  "city": "Porto",
+  "lat": 41.15,
+  "lon": -8.611,
+  "slug": "universidade-catolica-portuguesa-escola-das-artes"
+ },
+ {
+  "name": "Escola Superior de Música e Artes do Espetáculo (ESMAE), Politécnico do Porto",
+  "city": "Porto",
+  "lat": 41.15,
+  "lon": -8.611,
+  "slug": "escola-superior-de-musica-e-artes-do-espetaculo-esmae-politecnico-do-porto"
+ },
+ {
+  "name": "Escola Superior de Música de Lisboa (ESML)",
+  "city": "Lisboa",
+  "lat": 38.722,
+  "lon": -9.139,
+  "slug": "escola-superior-de-musica-de-lisboa-esml"
+ },
+ {
+  "name": "Conservatorio Superior de Música Joaquín Rodrigo de Valencia",
+  "city": "Valencia",
+  "lat": 39.47,
+  "lon": -0.376,
+  "slug": "conservatorio-superior-de-musica-joaquin-rodrigo-de-valencia"
+ },
+ {
+  "name": "Musikene, Centro Superior de Música del País Vasco",
+  "city": "San Sebastián",
+  "lat": 43.318,
+  "lon": -1.981,
+  "slug": "musikene-centro-superior-de-musica-del-pais-vasco"
+ },
+ {
+  "name": "Universidade NOVA de Lisboa, NOVA FCSH",
+  "city": "Lisboa",
+  "lat": 38.722,
+  "lon": -9.139,
+  "slug": "universidade-nova-de-lisboa-nova-fcsh"
+ },
+ {
+  "name": "Conservatorio Superior de Música Manuel Massotti Littel de Murcia",
+  "city": "Murcia",
+  "lat": 37.992,
+  "lon": -1.131,
+  "slug": "conservatorio-superior-de-musica-manuel-massotti-littel-de-murcia"
+ },
+ {
+  "name": "Universidade de Aveiro",
+  "city": "Aveiro",
+  "lat": 40.641,
+  "lon": -8.654,
+  "slug": "universidade-de-aveiro"
+ },
+ {
+  "name": "Conservatorio di Musica Santa Cecilia",
+  "city": "Roma",
+  "lat": 41.903,
+  "lon": 12.496,
+  "slug": "conservatorio-di-musica-santa-cecilia"
+ },
+ {
+  "name": "Conservatorio di Milano Giuseppe Verdi",
+  "city": "Milano",
+  "lat": 45.464,
+  "lon": 9.19,
+  "slug": "conservatorio-di-milano-giuseppe-verdi"
+ },
+ {
+  "name": "Università di Padova",
+  "city": "Padova",
+  "lat": 45.406,
+  "lon": 11.877,
+  "slug": "universita-di-padova"
+ },
+ {
+  "name": "Università degli Studi di Milano",
+  "city": "Milano",
+  "lat": 45.464,
+  "lon": 9.19,
+  "slug": "universita-degli-studi-di-milano"
+ },
+ {
+  "name": "Conservatorio di Verona E. F. Dall'Abaco",
+  "city": "Verona",
+  "lat": 45.438,
+  "lon": 10.992,
+  "slug": "conservatorio-di-verona-e-f-dall-abaco"
+ },
+ {
+  "name": "Conservatorio Statale di Musica G. Rossini",
+  "city": "Pesaro",
+  "lat": 43.91,
+  "lon": 12.913,
+  "slug": "conservatorio-statale-di-musica-g-rossini"
+ },
+ {
+  "name": "Koninklijk Conservatorium Brussel (Royal Conservatory Brussels)",
+  "city": "Brussels",
+  "lat": 50.85,
+  "lon": 4.352,
+  "slug": "koninklijk-conservatorium-brussel-royal-conservatory-brussels"
+ },
+ {
+  "name": "Royal Academy of Art The Hague (KABK) and Royal Conservatoire",
+  "city": "The Hague",
+  "lat": 52.07,
+  "lon": 4.3,
+  "slug": "royal-academy-of-art-the-hague-kabk-and-royal-conservatoire"
+ },
+ {
+  "name": "ARTS² (Conservatoire royal de Mons)",
+  "city": "Mons",
+  "lat": 50.454,
+  "lon": 3.952,
+  "slug": "arts-conservatoire-royal-de-mons"
+ },
+ {
+  "name": "Conservatorium Maastricht (Zuyd University of Applied Sciences)",
+  "city": "Maastricht",
+  "lat": 50.851,
+  "lon": 5.691,
+  "slug": "conservatorium-maastricht-zuyd-university-of-applied-sciences"
+ },
+ {
+  "name": "Royal Conservatoire Antwerp (AP University of Applied Sciences and Arts)",
+  "city": "Antwerp",
+  "lat": 51.219,
+  "lon": 4.402,
+  "slug": "royal-conservatoire-antwerp-ap-university-of-applied-sciences-and-arts"
+ },
+ {
+  "name": "Conservatoire royal de Liège",
+  "city": "Liège",
+  "lat": 50.633,
+  "lon": 5.567,
+  "slug": "conservatoire-royal-de-liege"
+ },
+ {
+  "name": "ArtEZ Academy of Music Zwolle",
+  "city": "Zwolle",
+  "lat": 52.517,
+  "lon": 6.083,
+  "slug": "artez-academy-of-music-zwolle"
+ },
+ {
+  "name": "ArtEZ Academy of Music Arnhem",
+  "city": "Arnhem",
+  "lat": 51.985,
+  "lon": 5.899,
+  "slug": "artez-academy-of-music-arnhem"
+ },
+ {
+  "name": "IMEP (Institut supérieur de musique et de pédagogie)",
+  "city": "Namur",
+  "lat": 50.467,
+  "lon": 4.872,
+  "slug": "imep-institut-superieur-de-musique-et-de-pedagogie"
+ },
+ {
+  "name": "University of Oslo",
+  "city": "Oslo",
+  "lat": 59.914,
+  "lon": 10.752,
+  "slug": "university-of-oslo"
+ },
+ {
+  "name": "Danish National Academy of Music (SDMK)",
+  "city": "Esbjerg",
+  "lat": 55.47,
+  "lon": 8.451,
+  "slug": "danish-national-academy-of-music-sdmk"
+ },
+ {
+  "name": "Ingesund School of Music, Karlstad University",
+  "city": "Arvika",
+  "lat": 59.655,
+  "lon": 12.586,
+  "slug": "ingesund-school-of-music-karlstad-university"
+ },
+ {
+  "name": "University of Turku",
+  "city": "Turku",
+  "lat": 60.452,
+  "lon": 22.267,
+  "slug": "university-of-turku"
+ },
+ {
+  "name": "Tampere University of Applied Sciences (TAMK)",
+  "city": "Tampere",
+  "lat": 61.498,
+  "lon": 23.761,
+  "slug": "tampere-university-of-applied-sciences-tamk"
+ },
+ {
+  "name": "Luleå University of Technology, School of Music in Piteå",
+  "city": "Piteå",
+  "lat": 65.317,
+  "lon": 21.48,
+  "slug": "lulea-university-of-technology-school-of-music-in-pitea"
+ },
+ {
+  "name": "Fryderyk Chopin University of Music (UMFC)",
+  "city": "Warsaw",
+  "lat": 52.237,
+  "lon": 21.0225,
+  "slug": "fryderyk-chopin-university-of-music-umfc"
+ },
+ {
+  "name": "Conservatoire national supérieur de musique et danse de Lyon (CNSMD Lyon)",
+  "city": "Lyon",
+  "lat": 45.7712,
+  "lon": 4.81,
+  "slug": "conservatoire-national-superieur-de-musique-et-danse-de-lyon-cnsmd-lyon"
+ },
+ {
+  "name": "Prince Claus Conservatoire (Hanze University Groningen)",
+  "city": "Groningen",
+  "lat": 53.2104,
+  "lon": 6.583,
+  "slug": "prince-claus-conservatoire-hanze-university-groningen"
+ },
+ {
+  "name": "Fontys Academy of the Arts, Music and Performing Arts",
+  "city": "Tilburg",
+  "lat": 51.559,
+  "lon": 5.083,
+  "slug": "fontys-academy-of-the-arts-music-and-performing-arts"
+ },
+ {
+  "name": "LUCA School of Arts, Campus Lemmens",
+  "city": "Leuven",
+  "lat": 50.8746,
+  "lon": 4.6922,
+  "slug": "luca-school-of-arts-campus-lemmens"
+ },
+ {
+  "name": "Stellenbosch University",
+  "city": "Stellenbosch",
+  "lat": -33.932,
+  "lon": 18.86,
+  "slug": "stellenbosch-university"
+ },
+ {
+  "name": "University of the Free State",
+  "city": "Bloemfontein",
+  "lat": -29.085,
+  "lon": 26.159,
+  "slug": "university-of-the-free-state"
+ },
+ {
+  "name": "Conservatorio Superior de Música Manuel de Falla",
+  "city": "Buenos Aires",
+  "lat": -34.604,
+  "lon": -58.382,
+  "slug": "conservatorio-superior-de-musica-manuel-de-falla"
+ },
+ {
+  "name": "Conservatorio Superior de Música de la Ciudad de Buenos Aires Astor Piazzolla",
+  "city": "Buenos Aires",
+  "lat": -34.604,
+  "lon": -58.382,
+  "slug": "conservatorio-superior-de-musica-de-la-ciudad-de-buenos-aires-astor-piazzolla"
+ },
+ {
+  "name": "Conservatorio de Música Alberto Ginastera de Morón",
+  "city": "Morón",
+  "lat": -34.653,
+  "lon": -58.62,
+  "slug": "conservatorio-de-musica-alberto-ginastera-de-moron"
+ },
+ {
+  "name": "Universidad Nacional de Rosario",
+  "city": "Rosario",
+  "lat": -32.947,
+  "lon": -60.639,
+  "slug": "universidad-nacional-de-rosario"
+ },
+ {
+  "name": "Universidad Nacional de Lanús",
+  "city": "Lanús",
+  "lat": -34.701,
+  "lon": -58.392,
+  "slug": "universidad-nacional-de-lanus"
+ },
+ {
+  "name": "Universidad Nacional de Villa María",
+  "city": "Villa María",
+  "lat": -32.41,
+  "lon": -63.243,
+  "slug": "universidad-nacional-de-villa-maria"
+ },
+ {
+  "name": "Universidad Provincial de Córdoba",
+  "city": "Córdoba",
+  "lat": -31.42,
+  "lon": -64.188,
+  "slug": "universidad-provincial-de-cordoba"
+ },
+ {
+  "name": "VCUarts Qatar",
+  "city": "Doha",
+  "lat": 25.286,
+  "lon": 51.534,
+  "slug": "vcuarts-qatar"
+ },
+ {
+  "name": "SAE University College Dubai",
+  "city": "Dubai",
+  "lat": 25.205,
+  "lon": 55.271,
+  "slug": "sae-university-college-dubai"
+ },
+ {
+  "name": "University of Manitoba",
+  "city": "Winnipeg",
+  "lat": 49.895,
+  "lon": -97.138,
+  "slug": "university-of-manitoba"
+ },
+ {
+  "name": "University of Calgary",
+  "city": "Calgary",
+  "lat": 51.045,
+  "lon": -114.072,
+  "slug": "university-of-calgary"
+ },
+ {
+  "name": "Memorial University of Newfoundland",
+  "city": "St. John's",
+  "lat": 47.562,
+  "lon": -52.713,
+  "slug": "memorial-university-of-newfoundland"
+ },
+ {
+  "name": "Dalhousie University",
+  "city": "Halifax",
+  "lat": 44.649,
+  "lon": -63.575,
+  "slug": "dalhousie-university"
+ },
+ {
+  "name": "University of Windsor",
+  "city": "Windsor",
+  "lat": 42.314,
+  "lon": -83.036,
+  "slug": "university-of-windsor"
+ },
+ {
+  "name": "Carleton University",
+  "city": "Ottawa",
+  "lat": 45.421,
+  "lon": -75.697,
+  "slug": "carleton-university"
+ },
+ {
+  "name": "Wilfrid Laurier University",
+  "city": "Waterloo",
+  "lat": 43.464,
+  "lon": -80.52,
+  "slug": "wilfrid-laurier-university"
+ },
+ {
+  "name": "University of Guelph",
+  "city": "Guelph",
+  "lat": 43.545,
+  "lon": -80.248,
+  "slug": "university-of-guelph"
+ },
+ {
+  "name": "University of New Brunswick",
+  "city": "Fredericton",
+  "lat": 45.964,
+  "lon": -66.643,
+  "slug": "university-of-new-brunswick"
+ },
+ {
+  "name": "University of Lethbridge",
+  "city": "Lethbridge",
+  "lat": 49.694,
+  "lon": -112.842,
+  "slug": "university-of-lethbridge"
+ },
+ {
+  "name": "University of Toronto",
+  "city": "Toronto",
+  "lat": 43.653,
+  "lon": -79.383,
+  "slug": "university-of-toronto"
+ },
+ {
+  "name": "The University of Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.319,
+  "lon": 114.169,
+  "slug": "the-university-of-hong-kong"
+ },
+ {
+  "name": "The Chinese University of Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.319,
+  "lon": 114.169,
+  "slug": "the-chinese-university-of-hong-kong"
+ },
+ {
+  "name": "The Education University of Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.319,
+  "lon": 114.169,
+  "slug": "the-education-university-of-hong-kong"
+ },
+ {
+  "name": "Technological and Higher Education Institute of Hong Kong (THEi)",
+  "city": "Hong Kong",
+  "lat": 22.319,
+  "lon": 114.169,
+  "slug": "technological-and-higher-education-institute-of-hong-kong-thei"
+ },
+ {
+  "name": "Hong Kong Academy for Performing Arts (HKAPA)",
+  "city": "Hong Kong",
+  "lat": 22.319,
+  "lon": 114.169,
+  "slug": "hong-kong-academy-for-performing-arts-hkapa"
+ },
+ {
+  "name": "NYU Shanghai",
+  "city": "Shanghai",
+  "lat": 31.23,
+  "lon": 121.474,
+  "slug": "nyu-shanghai"
+ },
+ {
+  "name": "Duke Kunshan University",
+  "city": "Kunshan",
+  "lat": 31.385,
+  "lon": 120.981,
+  "slug": "duke-kunshan-university"
+ },
+ {
+  "name": "Shaanxi Normal University",
+  "city": "Xi'an",
+  "lat": 34.341,
+  "lon": 108.94,
+  "slug": "shaanxi-normal-university"
+ },
+ {
+  "name": "Sichuan Conservatory of Music",
+  "city": "Chengdu",
+  "lat": 30.573,
+  "lon": 104.066,
+  "slug": "sichuan-conservatory-of-music"
+ },
+ {
+  "name": "ASWARA (National Academy of Arts, Culture and Heritage)",
+  "city": "Kuala Lumpur",
+  "lat": 3.139,
+  "lon": 101.687,
+  "slug": "aswara-national-academy-of-arts-culture-and-heritage"
+ },
+ {
+  "name": "University of Otago",
+  "city": "Dunedin",
+  "lat": -45.874,
+  "lon": 170.504,
+  "slug": "university-of-otago"
+ },
+ {
+  "name": "KM Music Conservatory (KM College of Music and Technology)",
+  "city": "Chennai",
+  "lat": 13.083,
+  "lon": 80.27,
+  "slug": "km-music-conservatory-km-college-of-music-and-technology"
+ },
+ {
+  "name": "Kathmandu Jazz Conservatory",
+  "city": "Kathmandu",
+  "lat": 27.717,
+  "lon": 85.324,
+  "slug": "kathmandu-jazz-conservatory"
+ },
+ {
+  "name": "National Academy of Performing Arts (NAPA)",
+  "city": "Karachi",
+  "lat": 24.861,
+  "lon": 67.01,
+  "slug": "national-academy-of-performing-arts-napa"
+ },
+ {
+  "name": "Habib University",
+  "city": "Karachi",
+  "lat": 24.861,
+  "lon": 67.01,
+  "slug": "habib-university"
+ },
+ {
+  "name": "Chhayanaut Music Academy",
+  "city": "Dhaka",
+  "lat": 23.811,
+  "lon": 90.413,
+  "slug": "chhayanaut-music-academy"
+ },
+ {
+  "name": "Film and Television Institute of India (FTII)",
+  "city": "Pune",
+  "lat": 18.52,
+  "lon": 73.857,
+  "slug": "film-and-television-institute-of-india-ftii"
+ },
+ {
+  "name": "Satyajit Ray Film and Television Institute (SRFTI)",
+  "city": "Kolkata",
+  "lat": 22.573,
+  "lon": 88.364,
+  "slug": "satyajit-ray-film-and-television-institute-srfti"
+ },
+ {
+  "name": "Seamedu School of Pro Expressionism",
+  "city": "Pune",
+  "lat": 18.52,
+  "lon": 73.857,
+  "slug": "seamedu-school-of-pro-expressionism"
+ },
+ {
+  "name": "Whistling Woods International",
+  "city": "Mumbai",
+  "lat": 19.076,
+  "lon": 72.878,
+  "slug": "whistling-woods-international"
+ },
+ {
+  "name": "Furtados School of Music",
+  "city": "Mumbai",
+  "lat": 19.076,
+  "lon": 72.878,
+  "slug": "furtados-school-of-music"
+ },
+ {
+  "name": "National College of Arts (NCA)",
+  "city": "Lahore",
+  "lat": 31.52,
+  "lon": 74.359,
+  "slug": "national-college-of-arts-nca"
+ },
+ {
+  "name": "Bennington College",
+  "city": "Bennington, Vermont",
+  "lat": 42.878,
+  "lon": -73.197,
+  "slug": "bennington-college"
+ },
+ {
+  "name": "Bard College",
+  "city": "Annandale-on-Hudson, New York",
+  "lat": 42.02,
+  "lon": -73.908,
+  "slug": "bard-college"
+ },
+ {
+  "name": "Rensselaer Polytechnic Institute",
+  "city": "Troy, New York",
+  "lat": 42.728,
+  "lon": -73.692,
+  "slug": "rensselaer-polytechnic-institute"
+ },
+ {
+  "name": "Purchase College, SUNY",
+  "city": "Purchase, New York",
+  "lat": 41.041,
+  "lon": -73.715,
+  "slug": "purchase-college-suny"
+ },
+ {
+  "name": "Rutgers University, Mason Gross School of the Arts",
+  "city": "New Brunswick, New Jersey",
+  "lat": 40.486,
+  "lon": -74.452,
+  "slug": "rutgers-university-mason-gross-school-of-the-arts"
+ },
+ {
+  "name": "Penn State University",
+  "city": "State College, Pennsylvania",
+  "lat": 40.793,
+  "lon": -77.86,
+  "slug": "penn-state-university"
+ },
+ {
+  "name": "Cornell University",
+  "city": "Ithaca, New York",
+  "lat": 42.444,
+  "lon": -76.502,
+  "slug": "cornell-university"
+ },
+ {
+  "name": "Eastman School of Music, University of Rochester",
+  "city": "Rochester, New York",
+  "lat": 43.157,
+  "lon": -77.609,
+  "slug": "eastman-school-of-music-university-of-rochester"
+ },
+ {
+  "name": "Ithaca College",
+  "city": "Ithaca, New York",
+  "lat": 42.444,
+  "lon": -76.502,
+  "slug": "ithaca-college"
+ },
+ {
+  "name": "Carnegie Mellon University",
+  "city": "Pittsburgh, Pennsylvania",
+  "lat": 40.441,
+  "lon": -79.996,
+  "slug": "carnegie-mellon-university"
+ },
+ {
+  "name": "Syracuse University",
+  "city": "Syracuse, New York",
+  "lat": 43.048,
+  "lon": -76.147,
+  "slug": "syracuse-university"
+ },
+ {
+  "name": "Boston University",
+  "city": "Boston, Massachusetts",
+  "lat": 42.361,
+  "lon": -71.057,
+  "slug": "boston-university"
+ },
+ {
+  "name": "Tufts University",
+  "city": "Medford, Massachusetts",
+  "lat": 42.418,
+  "lon": -71.106,
+  "slug": "tufts-university"
+ },
+ {
+  "name": "Roger Williams University",
+  "city": "Bristol, Rhode Island",
+  "lat": 41.677,
+  "lon": -71.266,
+  "slug": "roger-williams-university"
+ },
+ {
+  "name": "University of Rochester",
+  "city": "Rochester, New York",
+  "lat": 43.157,
+  "lon": -77.609,
+  "slug": "university-of-rochester"
+ },
+ {
+  "name": "University of Vermont",
+  "city": "Burlington, Vermont",
+  "lat": 44.476,
+  "lon": -73.212,
+  "slug": "university-of-vermont"
+ },
+ {
+  "name": "Brandeis University",
+  "city": "Waltham, Massachusetts",
+  "lat": 42.376,
+  "lon": -71.236,
+  "slug": "brandeis-university"
+ },
+ {
+  "name": "George Mason University",
+  "city": "Fairfax, Virginia",
+  "lat": 38.846,
+  "lon": -77.306,
+  "slug": "george-mason-university"
+ },
+ {
+  "name": "University of Cincinnati College-Conservatory of Music",
+  "city": "Cincinnati",
+  "lat": 39.103,
+  "lon": -84.512,
+  "slug": "university-of-cincinnati-college-conservatory-of-music"
+ },
+ {
+  "name": "The Ohio State University",
+  "city": "Columbus",
+  "lat": 39.961,
+  "lon": -82.999,
+  "slug": "the-ohio-state-university"
+ },
+ {
+  "name": "Bowling Green State University",
+  "city": "Bowling Green",
+  "lat": 41.375,
+  "lon": -83.651,
+  "slug": "bowling-green-state-university"
+ },
+ {
+  "name": "Indiana University Jacobs School of Music",
+  "city": "Bloomington",
+  "lat": 39.165,
+  "lon": -86.526,
+  "slug": "indiana-university-jacobs-school-of-music"
+ },
+ {
+  "name": "Northwestern University",
+  "city": "Evanston",
+  "lat": 42.045,
+  "lon": -87.688,
+  "slug": "northwestern-university"
+ },
+ {
+  "name": "Florida International University",
+  "city": "Miami",
+  "lat": 25.762,
+  "lon": -80.192,
+  "slug": "florida-international-university"
+ },
+ {
+  "name": "University of Iowa",
+  "city": "Iowa City",
+  "lat": 41.661,
+  "lon": -91.53,
+  "slug": "university-of-iowa"
+ },
+ {
+  "name": "Washington University in St. Louis",
+  "city": "St. Louis",
+  "lat": 38.627,
+  "lon": -90.199,
+  "slug": "washington-university-in-st-louis"
+ },
+ {
+  "name": "University of Wisconsin Milwaukee",
+  "city": "Milwaukee",
+  "lat": 43.039,
+  "lon": -87.906,
+  "slug": "university-of-wisconsin-milwaukee"
+ },
+ {
+  "name": "University of Louisville",
+  "city": "Louisville",
+  "lat": 38.253,
+  "lon": -85.759,
+  "slug": "university-of-louisville"
+ },
+ {
+  "name": "University of Miami Frost School of Music",
+  "city": "Coral Gables",
+  "lat": 25.721,
+  "lon": -80.268,
+  "slug": "university-of-miami-frost-school-of-music"
+ },
+ {
+  "name": "Carleton College",
+  "city": "Northfield",
+  "lat": 44.458,
+  "lon": -93.162,
+  "slug": "carleton-college"
+ },
+ {
+  "name": "St. Cloud State University",
+  "city": "St. Cloud",
+  "lat": 45.56,
+  "lon": -94.163,
+  "slug": "st-cloud-state-university"
+ },
+ {
+  "name": "Duke University",
+  "city": "Durham",
+  "lat": 35.994,
+  "lon": -78.899,
+  "slug": "duke-university"
+ },
+ {
+  "name": "Michigan State University",
+  "city": "East Lansing",
+  "lat": 42.737,
+  "lon": -84.484,
+  "slug": "michigan-state-university"
+ },
+ {
+  "name": "Florida State University",
+  "city": "Tallahassee",
+  "lat": 30.438,
+  "lon": -84.281,
+  "slug": "florida-state-university"
+ },
+ {
+  "name": "University of South Carolina",
+  "city": "Columbia",
+  "lat": 34.0,
+  "lon": -81.035,
+  "slug": "university-of-south-carolina"
+ },
+ {
+  "name": "University of South Florida",
+  "city": "Tampa",
+  "lat": 27.951,
+  "lon": -82.457,
+  "slug": "university-of-south-florida"
+ },
+ {
+  "name": "Emory University",
+  "city": "Atlanta",
+  "lat": 33.749,
+  "lon": -84.388,
+  "slug": "emory-university"
+ },
+ {
+  "name": "University of California San Diego",
+  "city": "La Jolla",
+  "lat": 32.88,
+  "lon": -117.234,
+  "slug": "university-of-california-san-diego"
+ },
+ {
+  "name": "University of North Texas",
+  "city": "Denton",
+  "lat": 33.215,
+  "lon": -97.133,
+  "slug": "university-of-north-texas"
+ },
+ {
+  "name": "University of California Irvine",
+  "city": "Irvine",
+  "lat": 33.684,
+  "lon": -117.826,
+  "slug": "university-of-california-irvine"
+ },
+ {
+  "name": "University of California Santa Cruz",
+  "city": "Santa Cruz",
+  "lat": 36.974,
+  "lon": -122.031,
+  "slug": "university-of-california-santa-cruz"
+ },
+ {
+  "name": "Mills College at Northeastern University",
+  "city": "Oakland",
+  "lat": 37.804,
+  "lon": -122.271,
+  "slug": "mills-college-at-northeastern-university"
+ },
+ {
+  "name": "San Francisco State University",
+  "city": "San Francisco",
+  "lat": 37.775,
+  "lon": -122.419,
+  "slug": "san-francisco-state-university"
+ },
+ {
+  "name": "San Jose State University",
+  "city": "San Jose",
+  "lat": 37.338,
+  "lon": -121.886,
+  "slug": "san-jose-state-university"
+ },
+ {
+  "name": "University of California Riverside",
+  "city": "Riverside",
+  "lat": 33.953,
+  "lon": -117.396,
+  "slug": "university-of-california-riverside"
+ },
+ {
+  "name": "Arizona State University",
+  "city": "Tempe",
+  "lat": 33.426,
+  "lon": -111.94,
+  "slug": "arizona-state-university"
+ },
+ {
+  "name": "Reed College",
+  "city": "Portland",
+  "lat": 45.515,
+  "lon": -122.679,
+  "slug": "reed-college"
+ },
+ {
+  "name": "The Evergreen State College",
+  "city": "Olympia",
+  "lat": 47.037,
+  "lon": -122.901,
+  "slug": "the-evergreen-state-college"
+ },
+ {
+  "name": "Portland State University",
+  "city": "Portland",
+  "lat": 45.515,
+  "lon": -122.679,
+  "slug": "portland-state-university"
+ },
+ {
+  "name": "University of Utah",
+  "city": "Salt Lake City",
+  "lat": 40.761,
+  "lon": -111.891,
+  "slug": "university-of-utah"
+ },
+ {
+  "name": "University of Arizona",
+  "city": "Tucson",
+  "lat": 32.222,
+  "lon": -110.975,
+  "slug": "university-of-arizona"
+ },
+ {
+  "name": "San Diego State University",
+  "city": "San Diego",
+  "lat": 32.716,
+  "lon": -117.161,
+  "slug": "san-diego-state-university"
+ },
+ {
+  "name": "Washington State University",
+  "city": "Pullman",
+  "lat": 46.731,
+  "lon": -117.18,
+  "slug": "washington-state-university"
+ },
+ {
+  "name": "University of New Mexico",
+  "city": "Albuquerque",
+  "lat": 35.084,
+  "lon": -106.651,
+  "slug": "university-of-new-mexico"
+ },
+ {
+  "name": "University of Nevada, Reno",
+  "city": "Reno",
+  "lat": 39.53,
+  "lon": -119.814,
+  "slug": "university-of-nevada-reno"
+ },
+ {
+  "name": "University of Nevada, Las Vegas",
+  "city": "Las Vegas",
+  "lat": 36.17,
+  "lon": -115.14,
+  "slug": "university-of-nevada-las-vegas"
+ },
+ {
+  "name": "Texas State University",
+  "city": "San Marcos",
+  "lat": 29.883,
+  "lon": -97.941,
+  "slug": "texas-state-university"
+ },
+ {
+  "name": "Southern Methodist University",
+  "city": "Dallas",
+  "lat": 32.777,
+  "lon": -96.797,
+  "slug": "southern-methodist-university"
+ },
+ {
+  "name": "Baylor University",
+  "city": "Waco",
+  "lat": 31.549,
+  "lon": -97.147,
+  "slug": "baylor-university"
+ },
+ {
+  "name": "University of Wyoming",
+  "city": "Laramie",
+  "lat": 41.311,
+  "lon": -105.591,
+  "slug": "university-of-wyoming"
+ },
+ {
+  "name": "Boise State University",
+  "city": "Boise",
+  "lat": 43.615,
+  "lon": -116.202,
+  "slug": "boise-state-university"
+ },
+ {
+  "name": "University of Alaska Fairbanks",
+  "city": "Fairbanks",
+  "lat": 64.838,
+  "lon": -147.716,
+  "slug": "university-of-alaska-fairbanks"
+ },
+ {
+  "name": "Rice University",
+  "city": "Houston",
+  "lat": 29.76,
+  "lon": -95.37,
+  "slug": "rice-university"
+ },
+ {
+  "name": "Cornish College of the Arts (Seattle University)",
+  "city": "Seattle",
+  "lat": 47.606,
+  "lon": -122.332,
+  "slug": "cornish-college-of-the-arts-seattle-university"
+ },
+ {
+  "name": "University of Oklahoma",
+  "city": "Norman",
+  "lat": 35.223,
+  "lon": -97.439,
+  "slug": "university-of-oklahoma"
+ },
+ {
+  "name": "University of Southern California",
+  "city": "Los Angeles",
+  "lat": 34.052,
+  "lon": -118.244,
+  "slug": "university-of-southern-california"
+ },
+ {
+  "name": "Colorado College",
+  "city": "Colorado Springs",
+  "lat": 38.834,
+  "lon": -104.821,
+  "slug": "colorado-college"
+ },
+ {
+  "name": "Pomona College",
+  "city": "Claremont",
+  "lat": 34.097,
+  "lon": -117.72,
+  "slug": "pomona-college"
+ },
+ {
+  "name": "University of Nigeria, Nsukka",
+  "city": "Nsukka",
+  "lat": 6.857,
+  "lon": 7.396,
+  "slug": "university-of-nigeria-nsukka"
+ },
+ {
+  "name": "Obafemi Awolowo University",
+  "city": "Ile-Ife",
+  "lat": 7.483,
+  "lon": 4.56,
+  "slug": "obafemi-awolowo-university"
+ },
+ {
+  "name": "University of Ibadan",
+  "city": "Ibadan",
+  "lat": 7.377,
+  "lon": 3.947,
+  "slug": "university-of-ibadan"
+ },
+ {
+  "name": "University of Education, Winneba",
+  "city": "Winneba",
+  "lat": 5.351,
+  "lon": -0.623,
+  "slug": "university-of-education-winneba"
+ },
+ {
+  "name": "University of British Columbia",
+  "city": "Vancouver",
+  "lat": 49.283,
+  "lon": -123.121,
+  "slug": "university-of-british-columbia"
+ },
+ {
+  "name": "Université Laval",
+  "city": "Québec",
+  "lat": 46.813,
+  "lon": -71.208,
+  "slug": "universite-laval"
+ },
+ {
+  "name": "The University of the West Indies, St Augustine",
+  "city": "St Augustine",
+  "lat": 10.646,
+  "lon": -61.399,
+  "slug": "the-university-of-the-west-indies-st-augustine"
+ },
+ {
+  "name": "The University of the West Indies, Cave Hill",
+  "city": "Cave Hill",
+  "lat": 13.135,
+  "lon": -59.627,
+  "slug": "the-university-of-the-west-indies-cave-hill"
+ },
+ {
+  "name": "The University of the West Indies, Mona",
+  "city": "Kingston",
+  "lat": 18.018,
+  "lon": -76.809,
+  "slug": "the-university-of-the-west-indies-mona"
+ },
+ {
+  "name": "Conservatorio de Música de Puerto Rico",
+  "city": "San Juan",
+  "lat": 18.466,
+  "lon": -66.106,
+  "slug": "conservatorio-de-musica-de-puerto-rico"
+ },
+ {
+  "name": "The University of Trinidad and Tobago",
+  "city": "Port of Spain",
+  "lat": 10.657,
+  "lon": -61.519,
+  "slug": "the-university-of-trinidad-and-tobago"
+ },
+ {
+  "name": "University of The Bahamas",
+  "city": "Nassau",
+  "lat": 25.048,
+  "lon": -77.355,
+  "slug": "university-of-the-bahamas"
+ },
+ {
+  "name": "Barbados Community College",
+  "city": "Bridgetown",
+  "lat": 13.098,
+  "lon": -59.618,
+  "slug": "barbados-community-college"
+ },
+ {
+  "name": "Zhejiang Conservatory of Music",
+  "city": "Hangzhou",
+  "lat": 30.274,
+  "lon": 120.155,
+  "slug": "zhejiang-conservatory-of-music"
+ },
+ {
+  "name": "University of Canterbury",
+  "city": "Christchurch",
+  "lat": -43.532,
+  "lon": 172.636,
+  "slug": "university-of-canterbury"
+ },
+ {
+  "name": "Edith Cowan University, Western Australian Academy of Performing Arts (WAAPA)",
+  "city": "Perth",
+  "lat": -31.95,
+  "lon": 115.86,
+  "slug": "edith-cowan-university-western-australian-academy-of-performing-arts-waapa"
+ },
+ {
+  "name": "Queensland University of Technology (QUT)",
+  "city": "Brisbane",
+  "lat": -27.47,
+  "lon": 153.026,
+  "slug": "queensland-university-of-technology-qut"
+ },
+ {
+  "name": "Universiti Putra Malaysia (UPM)",
+  "city": "Serdang",
+  "lat": 2.992,
+  "lon": 101.716,
+  "slug": "universiti-putra-malaysia-upm"
+ },
+ {
+  "name": "University of the Visual and Performing Arts",
+  "city": "Colombo",
+  "lat": 6.927,
+  "lon": 79.861,
+  "slug": "university-of-the-visual-and-performing-arts"
+ },
+ {
+  "name": "University of Dhaka",
+  "city": "Dhaka",
+  "lat": 23.81,
+  "lon": 90.413,
+  "slug": "university-of-dhaka"
+ },
+ {
+  "name": "Rhode Island School of Design",
+  "city": "Providence",
+  "lat": 41.824,
+  "lon": -71.413,
+  "slug": "rhode-island-school-of-design"
+ },
+ {
+  "name": "University of Kansas",
+  "city": "Lawrence",
+  "lat": 38.972,
+  "lon": -95.235,
+  "slug": "university-of-kansas"
+ },
+ {
+  "name": "University of Nebraska Lincoln",
+  "city": "Lincoln",
+  "lat": 40.814,
+  "lon": -96.703,
+  "slug": "university-of-nebraska-lincoln"
+ },
+ {
+  "name": "University of Minnesota",
+  "city": "Minneapolis",
+  "lat": 44.978,
+  "lon": -93.265,
+  "slug": "university-of-minnesota"
+ },
+ {
+  "name": "University of Wisconsin Madison",
+  "city": "Madison",
+  "lat": 43.073,
+  "lon": -89.401,
+  "slug": "university-of-wisconsin-madison"
+ },
+ {
+  "name": "Vanderbilt University",
+  "city": "Nashville",
+  "lat": 36.163,
+  "lon": -86.781,
+  "slug": "vanderbilt-university"
+ },
+ {
+  "name": "Tulane University",
+  "city": "New Orleans",
+  "lat": 29.951,
+  "lon": -90.072,
+  "slug": "tulane-university"
+ },
+ {
+  "name": "University of Tennessee Knoxville",
+  "city": "Knoxville",
+  "lat": 35.961,
+  "lon": -83.921,
+  "slug": "university-of-tennessee-knoxville"
+ },
+ {
+  "name": "University of North Carolina Greensboro",
+  "city": "Greensboro",
+  "lat": 36.073,
+  "lon": -79.792,
+  "slug": "university-of-north-carolina-greensboro"
+ },
+ {
+  "name": "Appalachian State University",
+  "city": "Boone",
+  "lat": 36.217,
+  "lon": -81.675,
+  "slug": "appalachian-state-university"
+ },
+ {
+  "name": "University of Alabama",
+  "city": "Tuscaloosa",
+  "lat": 33.21,
+  "lon": -87.569,
+  "slug": "university-of-alabama"
+ },
+ {
+  "name": "West Virginia University",
+  "city": "Morgantown",
+  "lat": 39.63,
+  "lon": -79.956,
+  "slug": "west-virginia-university"
+ },
+ {
+  "name": "University of Kentucky",
+  "city": "Lexington",
+  "lat": 38.04,
+  "lon": -84.504,
+  "slug": "university-of-kentucky"
+ },
+ {
+  "name": "University of North Carolina at Chapel Hill",
+  "city": "Chapel Hill",
+  "lat": 35.913,
+  "lon": -79.056,
+  "slug": "university-of-north-carolina-at-chapel-hill"
+ },
+ {
+  "name": "Kent State University",
+  "city": "Kent",
+  "lat": 41.154,
+  "lon": -81.358,
+  "slug": "kent-state-university"
+ },
+ {
+  "name": "Brigham Young University",
+  "city": "Provo",
+  "lat": 40.234,
+  "lon": -111.659,
+  "slug": "brigham-young-university"
+ },
+ {
+  "name": "Montana State University",
+  "city": "Bozeman",
+  "lat": 45.677,
+  "lon": -111.043,
+  "slug": "montana-state-university"
+ },
+ {
+  "name": "University of Hawaii at Manoa",
+  "city": "Honolulu",
+  "lat": 21.307,
+  "lon": -157.858,
+  "slug": "university-of-hawaii-at-manoa"
+ },
+ {
+  "name": "University of Colorado Boulder",
+  "city": "Boulder",
+  "lat": 40.015,
+  "lon": -105.271,
+  "slug": "university-of-colorado-boulder"
+ },
+ {
+  "name": "Colorado State University",
+  "city": "Fort Collins",
+  "lat": 40.585,
+  "lon": -105.084,
+  "slug": "colorado-state-university"
+ },
+ {
+  "name": "Texas Tech University",
+  "city": "Lubbock",
+  "lat": 33.578,
+  "lon": -101.855,
+  "slug": "texas-tech-university"
+ },
+ {
+  "name": "California State University, Northridge",
+  "city": "Northridge",
+  "lat": 34.228,
+  "lon": -118.537,
+  "slug": "california-state-university-northridge"
+ },
+ {
+  "name": "California State University, Long Beach",
+  "city": "Long Beach",
+  "lat": 33.77,
+  "lon": -118.194,
+  "slug": "california-state-university-long-beach"
+ },
+ {
+  "name": "California Polytechnic State University, San Luis Obispo",
+  "city": "San Luis Obispo",
+  "lat": 35.283,
+  "lon": -120.66,
+  "slug": "california-polytechnic-state-university-san-luis-obispo"
+ },
+ {
+  "name": "University of Tasmania",
+  "city": "Hobart",
+  "lat": -42.882,
+  "lon": 147.327,
+  "slug": "university-of-tasmania"
+ },
+ {
+  "name": "Western Sydney University",
+  "city": "Penrith",
+  "lat": -33.751,
+  "lon": 150.694,
+  "slug": "western-sydney-university"
+ },
+ {
+  "name": "National University of Singapore, Yong Siew Toh Conservatory of Music",
+  "city": "Singapore",
+  "lat": 1.352,
+  "lon": 103.82,
+  "slug": "national-university-of-singapore-yong-siew-toh-conservatory-of-music"
+ },
+ {
+  "name": "LASALLE College of the Arts (University of the Arts Singapore)",
+  "city": "Singapore",
+  "lat": 1.352,
+  "lon": 103.82,
+  "slug": "lasalle-college-of-the-arts-university-of-the-arts-singapore"
+ },
+ {
+  "name": "The University of Queensland",
+  "city": "Brisbane",
+  "lat": -27.47,
+  "lon": 153.026,
+  "slug": "the-university-of-queensland"
+ },
+ {
+  "name": "The University of Western Australia",
+  "city": "Perth",
+  "lat": -31.95,
+  "lon": 115.861,
+  "slug": "the-university-of-western-australia"
+ },
+ {
+  "name": "Western University",
+  "city": "London",
+  "lat": 42.984,
+  "lon": -81.246,
+  "slug": "western-university"
+ },
+ {
+  "name": "Queen's University",
+  "city": "Kingston",
+  "lat": 44.231,
+  "lon": -76.486,
+  "slug": "queen-s-university"
+ },
+ {
+  "name": "University of Saskatchewan",
+  "city": "Saskatoon",
+  "lat": 52.133,
+  "lon": -106.67,
+  "slug": "university-of-saskatchewan"
+ },
+ {
+  "name": "Mount Allison University",
+  "city": "Sackville",
+  "lat": 45.896,
+  "lon": -64.368,
+  "slug": "mount-allison-university"
+ },
+ {
+  "name": "McGill University",
+  "city": "Montreal",
+  "lat": 45.502,
+  "lon": -73.567,
+  "slug": "mcgill-university"
+ },
+ {
+  "name": "University of Regina",
+  "city": "Regina",
+  "lat": 50.445,
+  "lon": -104.619,
+  "slug": "university-of-regina"
+ },
+ {
+  "name": "MacEwan University",
+  "city": "Edmonton",
+  "lat": 53.546,
+  "lon": -113.494,
+  "slug": "macewan-university"
+ },
+ {
+  "name": "University of Saint Joseph",
+  "city": "Macau",
+  "lat": 22.199,
+  "lon": 113.544,
+  "slug": "university-of-saint-joseph"
+ },
+ {
+  "name": "University of Macau",
+  "city": "Macau",
+  "lat": 22.199,
+  "lon": 113.544,
+  "slug": "university-of-macau"
+ },
+ {
+  "name": "City University of Macau",
+  "city": "Macau",
+  "lat": 22.199,
+  "lon": 113.544,
+  "slug": "city-university-of-macau"
+ },
+ {
+  "name": "Beijing Normal University Hong Kong Baptist University United International College (UIC)",
+  "city": "Zhuhai",
+  "lat": 22.271,
+  "lon": 113.577,
+  "slug": "beijing-normal-university-hong-kong-baptist-university-united-international-college-uic"
+ },
+ {
+  "name": "Hanyang University",
+  "city": "Seoul",
+  "lat": 37.557,
+  "lon": 127.045,
+  "slug": "hanyang-university"
+ },
+ {
+  "name": "Seoul National University",
+  "city": "Seoul",
+  "lat": 37.46,
+  "lon": 126.952,
+  "slug": "seoul-national-university"
+ },
+ {
+  "name": "Ewha Womans University",
+  "city": "Seoul",
+  "lat": 37.562,
+  "lon": 126.947,
+  "slug": "ewha-womans-university"
+ },
+ {
+  "name": "Sungshin Women's University",
+  "city": "Seoul",
+  "lat": 37.592,
+  "lon": 127.017,
+  "slug": "sungshin-women-s-university"
+ },
+ {
+  "name": "Sahmyook University",
+  "city": "Seoul",
+  "lat": 37.643,
+  "lon": 127.106,
+  "slug": "sahmyook-university"
+ },
+ {
+  "name": "Yeungnam University",
+  "city": "Gyeongsan",
+  "lat": 35.825,
+  "lon": 128.741,
+  "slug": "yeungnam-university"
+ },
+ {
+  "name": "Korea National University of Arts (K-Arts)",
+  "city": "Seoul",
+  "lat": 37.59,
+  "lon": 127.057,
+  "slug": "korea-national-university-of-arts-k-arts"
+ },
+ {
+  "name": "Dongseo University",
+  "city": "Busan",
+  "lat": 35.145,
+  "lon": 129.007,
+  "slug": "dongseo-university"
+ },
+ {
+  "name": "Chung-Ang University",
+  "city": "Anseong",
+  "lat": 37.008,
+  "lon": 127.27,
+  "slug": "chung-ang-university"
+ },
+ {
+  "name": "Sookmyung Women's University",
+  "city": "Seoul",
+  "lat": 37.546,
+  "lon": 126.965,
+  "slug": "sookmyung-women-s-university"
+ },
+ {
+  "name": "National Taiwan Normal University",
+  "city": "Taipei",
+  "lat": 25.033,
+  "lon": 121.565,
+  "slug": "national-taiwan-normal-university"
+ },
+ {
+  "name": "National Yang Ming Chiao Tung University",
+  "city": "Hsinchu",
+  "lat": 24.804,
+  "lon": 120.971,
+  "slug": "national-yang-ming-chiao-tung-university"
+ },
+ {
+  "name": "National Tsing Hua University",
+  "city": "Hsinchu",
+  "lat": 24.804,
+  "lon": 120.971,
+  "slug": "national-tsing-hua-university"
+ },
+ {
+  "name": "National University of Tainan",
+  "city": "Tainan",
+  "lat": 22.999,
+  "lon": 120.227,
+  "slug": "national-university-of-tainan"
+ },
+ {
+  "name": "Tainan University of Technology",
+  "city": "Tainan",
+  "lat": 22.999,
+  "lon": 120.227,
+  "slug": "tainan-university-of-technology"
+ },
+ {
+  "name": "University of Virginia",
+  "city": "Charlottesville",
+  "lat": 38.029,
+  "lon": -78.477,
+  "slug": "university-of-virginia"
+ },
+ {
+  "name": "Virginia Tech",
+  "city": "Blacksburg",
+  "lat": 37.229,
+  "lon": -80.414,
+  "slug": "virginia-tech"
+ },
+ {
+  "name": "University of Maryland, Baltimore County (UMBC)",
+  "city": "Baltimore",
+  "lat": 39.29,
+  "lon": -76.612,
+  "slug": "university-of-maryland-baltimore-county-umbc"
+ },
+ {
+  "name": "Temple University, Boyer College of Music and Dance",
+  "city": "Philadelphia",
+  "lat": 39.953,
+  "lon": -75.165,
+  "slug": "temple-university-boyer-college-of-music-and-dance"
+ },
+ {
+  "name": "University of Hartford, The Hartt School",
+  "city": "West Hartford",
+  "lat": 41.762,
+  "lon": -72.742,
+  "slug": "university-of-hartford-the-hartt-school"
+ },
+ {
+  "name": "Hunter College, CUNY",
+  "city": "New York",
+  "lat": 40.769,
+  "lon": -73.965,
+  "slug": "hunter-college-cuny"
+ },
+ {
+  "name": "The New School, Mannes School of Music",
+  "city": "New York",
+  "lat": 40.735,
+  "lon": -73.994,
+  "slug": "the-new-school-mannes-school-of-music"
+ },
+ {
+  "name": "City College of New York, CUNY",
+  "city": "New York",
+  "lat": 40.82,
+  "lon": -73.949,
+  "slug": "city-college-of-new-york-cuny"
+ },
+ {
+  "name": "Sarah Lawrence College",
+  "city": "Bronxville",
+  "lat": 40.938,
+  "lon": -73.832,
+  "slug": "sarah-lawrence-college"
+ },
+ {
+  "name": "University of Pennsylvania",
+  "city": "Philadelphia",
+  "lat": 39.953,
+  "lon": -75.165,
+  "slug": "university-of-pennsylvania"
+ },
+ {
+  "name": "William & Mary",
+  "city": "Williamsburg",
+  "lat": 37.271,
+  "lon": -76.707,
+  "slug": "william-mary"
+ },
+ {
+  "name": "Hamilton College",
+  "city": "Clinton",
+  "lat": 43.048,
+  "lon": -75.379,
+  "slug": "hamilton-college"
+ },
+ {
+  "name": "University of Maine",
+  "city": "Orono",
+  "lat": 44.902,
+  "lon": -68.672,
+  "slug": "university-of-maine"
+ },
+ {
+  "name": "Towson University",
+  "city": "Towson",
+  "lat": 39.402,
+  "lon": -76.602,
+  "slug": "towson-university"
+ },
+ {
+  "name": "University of Delaware",
+  "city": "Newark",
+  "lat": 39.684,
+  "lon": -75.75,
+  "slug": "university-of-delaware"
+ },
+ {
+  "name": "University of Florida",
+  "city": "Gainesville",
+  "lat": 29.652,
+  "lon": -82.325,
+  "slug": "university-of-florida"
+ },
+ {
+  "name": "University of Chicago",
+  "city": "Chicago",
+  "lat": 41.789,
+  "lon": -87.6,
+  "slug": "university-of-chicago"
+ },
+ {
+  "name": "California State University, Fullerton",
+  "city": "Fullerton",
+  "lat": 33.87,
+  "lon": -117.925,
+  "slug": "california-state-university-fullerton"
+ },
+ {
+  "name": "University of Notre Dame",
+  "city": "Notre Dame",
+  "lat": 41.703,
+  "lon": -86.239,
+  "slug": "university-of-notre-dame"
+ },
+ {
+  "name": "University of Missouri",
+  "city": "Columbia",
+  "lat": 38.951,
+  "lon": -92.334,
+  "slug": "university-of-missouri"
+ },
+ {
+  "name": "University of Georgia",
+  "city": "Athens",
+  "lat": 33.951,
+  "lon": -83.357,
+  "slug": "university-of-georgia"
+ },
+ {
+  "name": "University of California, Los Angeles",
+  "city": "Los Angeles",
+  "lat": 34.069,
+  "lon": -118.445,
+  "slug": "university-of-california-los-angeles"
+ },
+ {
+  "name": "Miami University",
+  "city": "Oxford",
+  "lat": 39.507,
+  "lon": -84.746,
+  "slug": "miami-university"
+ },
+ {
+  "name": "California State University, Fresno",
+  "city": "Fresno",
+  "lat": 36.738,
+  "lon": -119.787,
+  "slug": "california-state-university-fresno"
+ },
+ {
+  "name": "Cleveland Institute of Music",
+  "city": "Cleveland",
+  "lat": 41.499,
+  "lon": -81.694,
+  "slug": "cleveland-institute-of-music"
+ },
+ {
+  "name": "Ohio University",
+  "city": "Athens",
+  "lat": 39.329,
+  "lon": -82.101,
+  "slug": "ohio-university"
+ },
+ {
+  "name": "Iowa State University",
+  "city": "Ames",
+  "lat": 42.03,
+  "lon": -93.632,
+  "slug": "iowa-state-university"
+ },
+ {
+  "name": "New Mexico State University",
+  "city": "Las Cruces",
+  "lat": 32.312,
+  "lon": -106.778,
+  "slug": "new-mexico-state-university"
+ },
+ {
+  "name": "Utah State University",
+  "city": "Logan",
+  "lat": 41.737,
+  "lon": -111.834,
+  "slug": "utah-state-university"
+ },
+ {
+  "name": "California State University, Chico",
+  "city": "Chico",
+  "lat": 39.729,
+  "lon": -121.837,
+  "slug": "california-state-university-chico"
+ },
+ {
+  "name": "University of Texas at Austin",
+  "city": "Austin",
+  "lat": 30.285,
+  "lon": -97.734,
+  "slug": "university-of-texas-at-austin"
+ },
+ {
+  "name": "University of Central Florida",
+  "city": "Orlando",
+  "lat": 28.602,
+  "lon": -81.2,
+  "slug": "university-of-central-florida"
+ },
+ {
+  "name": "University of Denver, Lamont School of Music",
+  "city": "Denver",
+  "lat": 39.678,
+  "lon": -104.962,
+  "slug": "university-of-denver-lamont-school-of-music"
+ },
+ {
+  "name": "University of California, Berkeley",
+  "city": "Berkeley",
+  "lat": 37.872,
+  "lon": -122.259,
+  "slug": "university-of-california-berkeley"
+ },
+ {
+  "name": "Oregon State University",
+  "city": "Corvallis",
+  "lat": 44.565,
+  "lon": -123.262,
+  "slug": "oregon-state-university"
+ },
+ {
+  "name": "Purdue University",
+  "city": "West Lafayette",
+  "lat": 40.424,
+  "lon": -86.913,
+  "slug": "purdue-university"
+ },
+ {
+  "name": "NSCAD University",
+  "city": "Halifax",
+  "lat": 44.649,
+  "lon": -63.575,
+  "slug": "nscad-university"
+ },
+ {
+  "name": "University of Newcastle (Australia)",
+  "city": "Newcastle",
+  "lat": -32.928,
+  "lon": 151.781,
+  "slug": "university-of-newcastle-australia"
+ },
+ {
+  "name": "Flinders University",
+  "city": "Adelaide",
+  "lat": -34.929,
+  "lon": 138.601,
+  "slug": "flinders-university"
+ },
+ {
+  "name": "Charles Darwin University",
+  "city": "Darwin",
+  "lat": -12.463,
+  "lon": 130.842,
+  "slug": "charles-darwin-university"
+ },
+ {
+  "name": "Southern Cross University",
+  "city": "Lismore",
+  "lat": -28.813,
+  "lon": 153.277,
+  "slug": "southern-cross-university"
+ },
+ {
+  "name": "China University of Geosciences (Wuhan)",
+  "city": "Wuhan",
+  "lat": 30.593,
+  "lon": 114.305,
+  "slug": "china-university-of-geosciences-wuhan"
+ },
+ {
+  "name": "Southern University of Science and Technology (SUSTech)",
+  "city": "Shenzhen",
+  "lat": 22.543,
+  "lon": 114.058,
+  "slug": "southern-university-of-science-and-technology-sustech"
+ },
+ {
+  "name": "Tianjin Conservatory of Music",
+  "city": "Tianjin",
+  "lat": 39.343,
+  "lon": 117.362,
+  "slug": "tianjin-conservatory-of-music"
+ },
+ {
+  "name": "Shenyang Conservatory of Music",
+  "city": "Shenyang",
+  "lat": 41.806,
+  "lon": 123.432,
+  "slug": "shenyang-conservatory-of-music"
+ },
+ {
+  "name": "China Conservatory of Music",
+  "city": "Beijing",
+  "lat": 39.904,
+  "lon": 116.407,
+  "slug": "china-conservatory-of-music"
+ },
+ {
+  "name": "Xinghai Conservatory of Music",
+  "city": "Guangzhou",
+  "lat": 23.129,
+  "lon": 113.264,
+  "slug": "xinghai-conservatory-of-music"
+ },
+ {
+  "name": "Nanjing University of the Arts",
+  "city": "Nanjing",
+  "lat": 32.06,
+  "lon": 118.797,
+  "slug": "nanjing-university-of-the-arts"
+ },
+ {
+  "name": "Xiamen Academy for Performing Arts",
+  "city": "Xiamen",
+  "lat": 24.48,
+  "lon": 118.089,
+  "slug": "xiamen-academy-for-performing-arts"
+ },
+ {
+  "name": "Nagoya City University",
+  "city": "Nagoya",
+  "lat": 35.181,
+  "lon": 136.906,
+  "slug": "nagoya-city-university"
+ },
+ {
+  "name": "Kunitachi College of Music",
+  "city": "Kunitachi",
+  "lat": 35.684,
+  "lon": 139.441,
+  "slug": "kunitachi-college-of-music"
+ },
+ {
+  "name": "Aichi University of the Arts (愛知県立芸術大学)",
+  "city": "Nagakute",
+  "lat": 35.184,
+  "lon": 137.049,
+  "slug": "aichi-university-of-the-arts"
+ },
+ {
+  "name": "National Taitung University",
+  "city": "Taitung",
+  "lat": 22.756,
+  "lon": 121.144,
+  "slug": "national-taitung-university"
+ },
+ {
+  "name": "Tainan National University of the Arts",
+  "city": "Tainan",
+  "lat": 23.184,
+  "lon": 120.393,
+  "slug": "tainan-national-university-of-the-arts"
+ },
+ {
+  "name": "National Sun Yat-sen University",
+  "city": "Kaohsiung",
+  "lat": 22.627,
+  "lon": 120.301,
+  "slug": "national-sun-yat-sen-university"
+ },
+ {
+  "name": "Tunghai University",
+  "city": "Taichung",
+  "lat": 24.18,
+  "lon": 120.6,
+  "slug": "tunghai-university"
+ },
+ {
+  "name": "Catholic Kwandong University",
+  "city": "Gangneung",
+  "lat": 37.752,
+  "lon": 128.876,
+  "slug": "catholic-kwandong-university"
+ },
+ {
+  "name": "National Dong Hwa University",
+  "city": "Hualien",
+  "lat": 23.897,
+  "lon": 121.544,
+  "slug": "national-dong-hwa-university"
+ },
+ {
+  "name": "Dankook University",
+  "city": "Yongin",
+  "lat": 37.322,
+  "lon": 127.127,
+  "slug": "dankook-university"
+ },
+ {
+  "name": "National Kaohsiung Normal University",
+  "city": "Kaohsiung",
+  "lat": 22.627,
+  "lon": 120.301,
+  "slug": "national-kaohsiung-normal-university"
+ },
+ {
+  "name": "National Taipei University of Education",
+  "city": "Taipei",
+  "lat": 25.024,
+  "lon": 121.544,
+  "slug": "national-taipei-university-of-education"
+ },
+ {
+  "name": "University of Ottawa",
+  "city": "Ottawa",
+  "lat": 45.4231,
+  "lon": -75.6831,
+  "slug": "university-of-ottawa"
+ },
+ {
+  "name": "Knobcon",
+  "city": "Schaumburg",
+  "lat": 42.0262,
+  "lon": -88.0697,
+  "slug": "knobcon"
+ },
+ {
+  "name": "SENSA (Sonic Exploration Network of Southern Africa)",
+  "city": "Johannesburg",
+  "lat": -26.2056,
+  "lon": 28.0337,
+  "slug": "sensa-sonic-exploration-network-of-southern-africa"
+ },
+ {
+  "name": "Africa Open Institute for Music, Research and Innovation",
+  "city": "Stellenbosch",
+  "lat": -33.931,
+  "lon": 18.8644,
+  "slug": "africa-open-institute-for-music-research-and-innovation"
+ },
+ {
+  "name": "La Muse en Circuit",
+  "city": "Alfortville",
+  "lat": 48.8133,
+  "lon": 2.4121,
+  "slug": "la-muse-en-circuit"
+ },
+ {
+  "name": "Fak'ugesi African Digital Innovation Festival",
+  "city": "Johannesburg",
+  "lat": -26.1947,
+  "lon": 28.034,
+  "slug": "fak-ugesi-african-digital-innovation-festival"
+ },
+ {
+  "name": "ACCRA [dot] ALT / CHALE WOTE Street Art Festival",
+  "city": "Accra",
+  "lat": 5.5593,
+  "lon": -0.1974,
+  "slug": "accra-dot-alt-chale-wote-street-art-festival"
+ },
+ {
+  "name": "ONGEA! The Eastern Africa Music Summit",
+  "city": "Nairobi",
+  "lat": -1.2802,
+  "lon": 36.8189,
+  "slug": "ongea-the-eastern-africa-music-summit"
+ },
+ {
+  "name": "Unganisha",
+  "city": "Nairobi",
+  "lat": -1.2921,
+  "lon": 36.8219,
+  "slug": "unganisha"
+ },
+ {
+  "name": "Centro de Arte Sonoro (CASo)",
+  "city": "Buenos Aires",
+  "lat": -34.5976,
+  "lon": -58.3945,
+  "slug": "centro-de-arte-sonoro-caso"
+ },
+ {
+  "name": "Fundación Destellos / Semana de la Música Contemporánea MDP",
+  "city": "Mar del Plata",
+  "lat": -37.9898,
+  "lon": -57.5587,
+  "slug": "fundacion-destellos-semana-de-la-musica-contemporanea-mdp"
+ },
+ {
+  "name": "Los Aparatos",
+  "city": "San Miguel de Tucumán",
+  "lat": -26.8083,
+  "lon": -65.2176,
+  "slug": "los-aparatos"
+ },
+ {
+  "name": "Club Cultural Matienzo",
+  "city": "Buenos Aires",
+  "lat": -34.5974,
+  "lon": -58.4484,
+  "slug": "club-cultural-matienzo"
+ },
+ {
+  "name": "Centro Cultural Parque de España (CCPE)",
+  "city": "Rosario",
+  "lat": -32.9385,
+  "lon": -60.6367,
+  "slug": "centro-cultural-parque-de-espana-ccpe"
+ },
+ {
+  "name": "Centro Cultural de España en Buenos Aires (CCEBA)",
+  "city": "Buenos Aires",
+  "lat": -34.5951,
+  "lon": -58.3882,
+  "slug": "centro-cultural-de-espana-en-buenos-aires-cceba"
+ },
+ {
+  "name": "Sharjah Art Foundation",
+  "city": "Sharjah",
+  "lat": 25.3605,
+  "lon": 55.3857,
+  "slug": "sharjah-art-foundation"
+ },
+ {
+  "name": "Katuaq Cultural Centre",
+  "city": "Nuuk",
+  "lat": 64.1773,
+  "lon": -51.7389,
+  "slug": "katuaq-cultural-centre"
+ },
+ {
+  "name": "NAPA Nordic Institute in Greenland",
+  "city": "Nuuk",
+  "lat": 64.1772,
+  "lon": -51.739,
+  "slug": "napa-nordic-institute-in-greenland"
+ },
+ {
+  "name": "TUTL",
+  "city": "Tórshavn",
+  "lat": 62.0109,
+  "lon": -6.773,
+  "slug": "tutl"
+ },
+ {
+  "name": "Suoni Per Il Popolo",
+  "city": "Montreal",
+  "lat": 45.5221,
+  "lon": -73.5905,
+  "slug": "suoni-per-il-popolo"
+ },
+ {
+  "name": "Open Space Arts Society",
+  "city": "Victoria",
+  "lat": 48.4252,
+  "lon": -123.3691,
+  "slug": "open-space-arts-society"
+ },
+ {
+  "name": "Sound Symposium",
+  "city": "St. John's",
+  "lat": 47.5556,
+  "lon": -52.7453,
+  "slug": "sound-symposium"
+ },
+ {
+  "name": "Akousma",
+  "city": "Montreal",
+  "lat": 45.5344,
+  "lon": -73.573,
+  "slug": "akousma"
+ },
+ {
+  "name": "OBORO",
+  "city": "Montreal",
+  "lat": 45.5216,
+  "lon": -73.5743,
+  "slug": "oboro"
+ },
+ {
+  "name": "Le Vivier",
+  "city": "Montreal",
+  "lat": 45.545,
+  "lon": -73.5928,
+  "slug": "le-vivier"
+ },
+ {
+  "name": "EMMEDIA Gallery and Production Society",
+  "city": "Calgary",
+  "lat": 51.0447,
+  "lon": -114.0719,
+  "slug": "emmedia-gallery-and-production-society"
+ },
+ {
+  "name": "Video Pool Media Arts Centre",
+  "city": "Winnipeg",
+  "lat": 49.8979,
+  "lon": -97.1407,
+  "slug": "video-pool-media-arts-centre"
+ },
+ {
+  "name": "Vancouver New Music",
+  "city": "Vancouver",
+  "lat": 49.2783,
+  "lon": -123.1276,
+  "slug": "vancouver-new-music"
+ },
+ {
+  "name": "Neutral Ground Contemporary Art Forum",
+  "city": "Regina",
+  "lat": 50.4497,
+  "lon": -104.6107,
+  "slug": "neutral-ground-contemporary-art-forum"
+ },
+ {
+  "name": "PAVED Arts",
+  "city": "Saskatoon",
+  "lat": 52.1263,
+  "lon": -106.6759,
+  "slug": "paved-arts"
+ },
+ {
+  "name": "Perte de Signal",
+  "city": "Montreal",
+  "lat": 45.5271,
+  "lon": -73.5953,
+  "slug": "perte-de-signal"
+ },
+ {
+  "name": "Festival International de Musique Actuelle de Victoriaville (FIMAV)",
+  "city": "Victoriaville",
+  "lat": 46.0566,
+  "lon": -71.957,
+  "slug": "festival-international-de-musique-actuelle-de-victoriaville-fimav"
+ },
+ {
+  "name": "Eastern Edge Artist-Run Centre",
+  "city": "St. John's",
+  "lat": 47.5646,
+  "lon": -52.7057,
+  "slug": "eastern-edge-artist-run-centre"
+ },
+ {
+  "name": "New Works Calgary",
+  "city": "Calgary",
+  "lat": 51.0193,
+  "lon": -114.0283,
+  "slug": "new-works-calgary"
+ },
+ {
+  "name": "Ada X (formerly Studio XX)",
+  "city": "Montreal",
+  "lat": 45.5216,
+  "lon": -73.5743,
+  "slug": "ada-x-formerly-studio-xx"
+ },
+ {
+  "name": "Hong Kong New Music Ensemble",
+  "city": "Hong Kong",
+  "lat": 22.3193,
+  "lon": 114.1694,
+  "slug": "hong-kong-new-music-ensemble"
+ },
+ {
+  "name": "Hong Kong Composers' Guild",
+  "city": "Hong Kong",
+  "lat": 22.2802,
+  "lon": 114.1708,
+  "slug": "hong-kong-composers-guild"
+ },
+ {
+  "name": "Hong Kong Post Modern Orchestra Association",
+  "city": "Hong Kong",
+  "lat": 22.3193,
+  "lon": 114.1694,
+  "slug": "hong-kong-post-modern-orchestra-association"
+ },
+ {
+  "name": "Empty Gallery",
+  "city": "Hong Kong",
+  "lat": 22.2493,
+  "lon": 114.1475,
+  "slug": "empty-gallery"
+ },
+ {
+  "name": "Animato Audio",
+  "city": "Hong Kong",
+  "lat": 22.2484,
+  "lon": 114.163,
+  "slug": "animato-audio"
+ },
+ {
+  "name": "Chronus Art Center (CAC)",
+  "city": "Shanghai",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "slug": "chronus-art-center-cac"
+ },
+ {
+  "name": "Gaudeamus",
+  "city": "Utrecht",
+  "lat": 52.1077,
+  "lon": 5.1092,
+  "slug": "gaudeamus"
+ },
+ {
+  "name": "Les Ateliers Claus",
+  "city": "Brussels",
+  "lat": 50.8278,
+  "lon": 4.339,
+  "slug": "les-ateliers-claus"
+ },
+ {
+  "name": "Kunstraum Walcheturm",
+  "city": "Zurich",
+  "lat": 47.3776,
+  "lon": 8.5307,
+  "slug": "kunstraum-walcheturm"
+ },
+ {
+  "name": "Visby International Centre for Composers (VICC)",
+  "city": "Visby",
+  "lat": 57.6348,
+  "lon": 18.2948,
+  "slug": "visby-international-centre-for-composers-vicc"
+ },
+ {
+  "name": "Mengi",
+  "city": "Reykjavik",
+  "lat": 64.1448,
+  "lon": -21.9318,
+  "slug": "mengi"
+ },
+ {
+  "name": "Gare du Nord",
+  "city": "Basel",
+  "lat": 47.5679,
+  "lon": 7.6064,
+  "slug": "gare-du-nord"
+ },
+ {
+  "name": "Trondheim Electronic Arts Centre (TEKS)",
+  "city": "Trondheim",
+  "lat": 63.4294,
+  "lon": 10.4038,
+  "slug": "trondheim-electronic-arts-centre-teks"
+ },
+ {
+  "name": "Lydgalleriet",
+  "city": "Bergen",
+  "lat": 60.3966,
+  "lon": 5.3149,
+  "slug": "lydgalleriet"
+ },
+ {
+  "name": "Binaural Nodar",
+  "city": "Vouzela",
+  "lat": 40.7244,
+  "lon": -8.1126,
+  "slug": "binaural-nodar"
+ },
+ {
+  "name": "Extrapool",
+  "city": "Nijmegen",
+  "lat": 51.8441,
+  "lon": 5.8664,
+  "slug": "extrapool"
+ },
+ {
+  "name": "Rewire",
+  "city": "The Hague",
+  "lat": 52.0705,
+  "lon": 4.3007,
+  "slug": "rewire"
+ },
+ {
+  "name": "Budapest Music Center (BMC)",
+  "city": "Budapest",
+  "lat": 47.4855,
+  "lon": 19.061,
+  "slug": "budapest-music-center-bmc"
+ },
+ {
+  "name": "Hellenic Electroacoustic Music Composers Association (HELMCA)",
+  "city": "Athens",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "slug": "hellenic-electroacoustic-music-composers-association-helmca"
+ },
+ {
+  "name": "Ostrava Center for New Music",
+  "city": "Ostrava",
+  "lat": 49.8379,
+  "lon": 18.2921,
+  "slug": "ostrava-center-for-new-music"
+ },
+ {
+  "name": "Sploh Institute",
+  "city": "Ljubljana",
+  "lat": 46.0608,
+  "lon": 14.5296,
+  "slug": "sploh-institute"
+ },
+ {
+  "name": "Cona Institute",
+  "city": "Ljubljana",
+  "lat": 46.0694,
+  "lon": 14.4892,
+  "slug": "cona-institute"
+ },
+ {
+  "name": "Defonija (Klub Gromka)",
+  "city": "Ljubljana",
+  "lat": 46.0567,
+  "lon": 14.5172,
+  "slug": "defonija-klub-gromka"
+ },
+ {
+  "name": "Stadtwerkstatt",
+  "city": "Linz",
+  "lat": 48.3101,
+  "lon": 14.2846,
+  "slug": "stadtwerkstatt"
+ },
+ {
+  "name": "Mayhem",
+  "city": "Copenhagen",
+  "lat": 55.7074,
+  "lon": 12.5536,
+  "slug": "mayhem"
+ },
+ {
+  "name": "iMAL",
+  "city": "Brussels",
+  "lat": 50.8548,
+  "lon": 4.3421,
+  "slug": "imal"
+ },
+ {
+  "name": "Inter Arts Center (IAC), Lund University",
+  "city": "Malmö",
+  "lat": 55.594,
+  "lon": 13.0078,
+  "slug": "inter-arts-center-iac-lund-university"
+ },
+ {
+  "name": "Dark Music Days",
+  "city": "Reykjavik",
+  "lat": 64.147,
+  "lon": -21.9408,
+  "slug": "dark-music-days"
+ },
+ {
+  "name": "Musica nova Helsinki",
+  "city": "Helsinki",
+  "lat": 60.1699,
+  "lon": 24.9384,
+  "slug": "musica-nova-helsinki"
+ },
+ {
+  "name": "Ultima Oslo Contemporary Music Festival",
+  "city": "Oslo",
+  "lat": 59.9172,
+  "lon": 10.714,
+  "slug": "ultima-oslo-contemporary-music-festival"
+ },
+ {
+  "name": "Pharos Arts Foundation",
+  "city": "Nicosia",
+  "lat": 35.1758,
+  "lon": 33.3689,
+  "slug": "pharos-arts-foundation"
+ },
+ {
+  "name": "Intonal festival (Inkonst)",
+  "city": "Malmö",
+  "lat": 55.5943,
+  "lon": 13.008,
+  "slug": "intonal-festival-inkonst"
+ },
+ {
+  "name": "gnration",
+  "city": "Braga",
+  "lat": 41.553,
+  "lon": -8.4264,
+  "slug": "gnration"
+ },
+ {
+  "name": "KONTEJNER",
+  "city": "Zagreb",
+  "lat": 45.7929,
+  "lon": 15.9595,
+  "slug": "kontejner"
+ },
+ {
+  "name": "Transcultures (City Sonic)",
+  "city": "Mons",
+  "lat": 50.4538,
+  "lon": 3.9612,
+  "slug": "transcultures-city-sonic"
+ },
+ {
+  "name": "MATRIX",
+  "city": "Leuven",
+  "lat": 50.8777,
+  "lon": 4.6921,
+  "slug": "matrix"
+ },
+ {
+  "name": "Tura New Music",
+  "city": "Perth",
+  "lat": -31.9514,
+  "lon": 115.8617,
+  "slug": "tura-new-music"
+ },
+ {
+  "name": "Five Arts Centre",
+  "city": "Kuala Lumpur",
+  "lat": 3.1438,
+  "lon": 101.7042,
+  "slug": "five-arts-centre"
+ },
+ {
+  "name": "Tilde New Music and Sound Art",
+  "city": "Melbourne",
+  "lat": -37.8136,
+  "lon": 144.9631,
+  "slug": "tilde-new-music-and-sound-art"
+ },
+ {
+  "name": "Melbourne Composers' League",
+  "city": "Melbourne",
+  "lat": -37.8136,
+  "lon": 144.9631,
+  "slug": "melbourne-composers-league"
+ },
+ {
+  "name": "Bendigo International Festival of Exploratory Music (BIFEM)",
+  "city": "Bendigo",
+  "lat": -36.7596,
+  "lon": 144.2786,
+  "slug": "bendigo-international-festival-of-exploratory-music-bifem"
+ },
+ {
+  "name": "Pyramid Club",
+  "city": "Wellington",
+  "lat": -41.2996,
+  "lon": 174.7747,
+  "slug": "pyramid-club"
+ },
+ {
+  "name": "International College of Music (ICOM)",
+  "city": "Kuala Lumpur",
+  "lat": 3.1792,
+  "lon": 101.7003,
+  "slug": "international-college-of-music-icom"
+ },
+ {
+  "name": "SoundOut Festival (at Drill Hall Gallery, ANU)",
+  "city": "Canberra",
+  "lat": -35.2763,
+  "lon": 149.1237,
+  "slug": "soundout-festival-at-drill-hall-gallery-anu"
+ },
+ {
+  "name": "The Japan Foundation, Manila",
+  "city": "Manila",
+  "lat": 14.5615,
+  "lon": 121.027,
+  "slug": "the-japan-foundation-manila"
+ },
+ {
+  "name": "Magnetic Fields Festival",
+  "city": "Khetri",
+  "lat": 28.0724,
+  "lon": 75.8229,
+  "slug": "magnetic-fields-festival"
+ },
+ {
+  "name": "KRUNK",
+  "city": "Mumbai",
+  "lat": 19.0636,
+  "lon": 72.83,
+  "slug": "krunk"
+ },
+ {
+  "name": "Wild City",
+  "city": "New Delhi",
+  "lat": 28.6139,
+  "lon": 77.2088,
+  "slug": "wild-city"
+ },
+ {
+  "name": "Sattya Media Arts Collective",
+  "city": "Lalitpur",
+  "lat": 27.6755,
+  "lon": 85.3131,
+  "slug": "sattya-media-arts-collective"
+ },
+ {
+  "name": "Maker's Asylum",
+  "city": "Goa",
+  "lat": 15.595,
+  "lon": 73.8341,
+  "slug": "maker-s-asylum"
+ },
+ {
+  "name": "Lahore Biennale Foundation",
+  "city": "Lahore",
+  "lat": 31.506,
+  "lon": 74.3124,
+  "slug": "lahore-biennale-foundation"
+ },
+ {
+  "name": "Bengal Foundation",
+  "city": "Dhaka",
+  "lat": 23.7533,
+  "lon": 90.37,
+  "slug": "bengal-foundation"
+ },
+ {
+  "name": "Experimenter",
+  "city": "Kolkata",
+  "lat": 22.5203,
+  "lon": 88.3977,
+  "slug": "experimenter"
+ },
+ {
+  "name": "Museum of Art and Photography (MAP)",
+  "city": "Bengaluru",
+  "lat": 12.9746,
+  "lon": 77.5968,
+  "slug": "museum-of-art-and-photography-map"
+ },
+ {
+  "name": "Tarab Instruments",
+  "city": "Bengaluru",
+  "lat": 13.0142,
+  "lon": 77.5371,
+  "slug": "tarab-instruments"
+ },
+ {
+  "name": "Karachi Biennale Trust",
+  "city": "Karachi",
+  "lat": 24.8162,
+  "lon": 67.0405,
+  "slug": "karachi-biennale-trust"
+ },
+ {
+  "name": "Jack Straw Cultural Center",
+  "city": "Seattle",
+  "lat": 47.6593,
+  "lon": -122.318,
+  "slug": "jack-straw-cultural-center"
+ },
+ {
+  "name": "High Zero Foundation",
+  "city": "Baltimore",
+  "lat": 39.2936,
+  "lon": -76.6067,
+  "slug": "high-zero-foundation"
+ },
+ {
+  "name": "New Music Circle",
+  "city": "St. Louis",
+  "lat": 38.6274,
+  "lon": -90.1982,
+  "slug": "new-music-circle"
+ },
+ {
+  "name": "Signal Culture",
+  "city": "Owego",
+  "lat": 42.1043,
+  "lon": -76.2625,
+  "slug": "signal-culture"
+ },
+ {
+  "name": "Nameless Sound",
+  "city": "Houston",
+  "lat": 29.7279,
+  "lon": -95.3289,
+  "slug": "nameless-sound"
+ },
+ {
+  "name": "Detroit Sound Conservancy",
+  "city": "Detroit",
+  "lat": 42.3651,
+  "lon": -83.073,
+  "slug": "detroit-sound-conservancy"
+ },
+ {
+  "name": "Bowerbird",
+  "city": "Philadelphia",
+  "lat": 39.9552,
+  "lon": -75.1963,
+  "slug": "bowerbird"
+ },
+ {
+  "name": "Creative Music Guild",
+  "city": "Portland",
+  "lat": 45.5152,
+  "lon": -122.6784,
+  "slug": "creative-music-guild"
+ },
+ {
+  "name": "Thingamajigs",
+  "city": "Oakland",
+  "lat": 37.8177,
+  "lon": -122.287,
+  "slug": "thingamajigs"
+ },
+ {
+  "name": "Pioneer Works",
+  "city": "Brooklyn",
+  "lat": 40.6792,
+  "lon": -74.0122,
+  "slug": "pioneer-works"
+ },
+ {
+  "name": "Elastic Arts",
+  "city": "Chicago",
+  "lat": 41.9318,
+  "lon": -87.7136,
+  "slug": "elastic-arts"
+ },
+ {
+  "name": "Rhizome DC",
+  "city": "Washington",
+  "lat": 38.9742,
+  "lon": -77.0157,
+  "slug": "rhizome-dc"
+ },
+ {
+  "name": "Zeitgeist (Studio Z)",
+  "city": "St. Paul",
+  "lat": 44.9491,
+  "lon": -93.0855,
+  "slug": "zeitgeist-studio-z"
+ },
+ {
+  "name": "Present Music",
+  "city": "Milwaukee",
+  "lat": 43.045,
+  "lon": -87.9093,
+  "slug": "present-music"
+ },
+ {
+  "name": "Bemis Center for Contemporary Arts",
+  "city": "Omaha",
+  "lat": 41.2526,
+  "lon": -95.9323,
+  "slug": "bemis-center-for-contemporary-arts"
+ },
+ {
+  "name": "Ballroom Marfa",
+  "city": "Marfa",
+  "lat": 30.3096,
+  "lon": -104.0192,
+  "slug": "ballroom-marfa"
+ },
+ {
+  "name": "Human Resources",
+  "city": "Los Angeles",
+  "lat": 34.0549,
+  "lon": -118.2426,
+  "slug": "human-resources"
+ },
+ {
+  "name": "Monday Evening Concerts",
+  "city": "Los Angeles",
+  "lat": 34.0549,
+  "lon": -118.2426,
+  "slug": "monday-evening-concerts"
+ },
+ {
+  "name": "New York City Electroacoustic Music Festival",
+  "city": "New York",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "slug": "new-york-city-electroacoustic-music-festival"
+ },
+ {
+  "name": "NYC Resistor",
+  "city": "Brooklyn",
+  "lat": 40.6836,
+  "lon": -73.9817,
+  "slug": "nyc-resistor"
+ },
+ {
+  "name": "SPACE",
+  "city": "Portland",
+  "lat": 43.6556,
+  "lon": -70.2612,
+  "slug": "space"
+ },
+ {
+  "name": "Mobius",
+  "city": "Boston",
+  "lat": 42.3555,
+  "lon": -71.0565,
+  "slug": "mobius"
+ },
+ {
+  "name": "Firehouse 12",
+  "city": "New Haven",
+  "lat": 41.3041,
+  "lon": -72.9246,
+  "slug": "firehouse-12"
+ },
+ {
+  "name": "MUSON School of Music (Musical Society of Nigeria)",
+  "city": "Lagos",
+  "lat": 6.4505,
+  "lon": 3.3903,
+  "slug": "muson-school-of-music-musical-society-of-nigeria"
+ },
+ {
+  "name": "Alice Yard",
+  "city": "Port of Spain",
+  "lat": 10.6665,
+  "lon": -61.5052,
+  "slug": "alice-yard"
+ },
+ {
+  "name": "Fresh Milk Art Platform",
+  "city": "Bridgetown",
+  "lat": 13.1328,
+  "lon": -59.5597,
+  "slug": "fresh-milk-art-platform"
+ },
+ {
+  "name": "New Local Space (NLS)",
+  "city": "Kingston",
+  "lat": 18.0035,
+  "lon": -76.7701,
+  "slug": "new-local-space-nls"
+ },
+ {
+  "name": "Bermuda School of Music",
+  "city": "Hamilton",
+  "lat": 32.3013,
+  "lon": -64.7913,
+  "slug": "bermuda-school-of-music"
+ },
+ {
+  "name": "National School of Music, Guyana",
+  "city": "Georgetown",
+  "lat": 6.8057,
+  "lon": -58.1539,
+  "slug": "national-school-of-music-guyana"
+ },
+ {
+  "name": "The Physics Room",
+  "city": "Christchurch",
+  "lat": -43.5313,
+  "lon": 172.6302,
+  "slug": "the-physics-room"
+ },
+ {
+  "name": "SOUNZ Centre for New Zealand Music Toi te Arapūoru",
+  "city": "Wellington",
+  "lat": -41.2903,
+  "lon": 174.7793,
+  "slug": "sounz-centre-for-new-zealand-music-toi-te-arapuoru"
+ },
+ {
+  "name": "Ensemble Offspring",
+  "city": "Sydney",
+  "lat": -33.9256,
+  "lon": 151.1567,
+  "slug": "ensemble-offspring"
+ },
+ {
+  "name": "Australasian Computer Music Association (ACMA)",
+  "city": "Melbourne",
+  "lat": -37.8108,
+  "lon": 144.9621,
+  "slug": "australasian-computer-music-association-acma"
+ },
+ {
+  "name": "Colomboscope",
+  "city": "Colombo",
+  "lat": 6.9271,
+  "lon": 79.8612,
+  "slug": "colomboscope"
+ },
+ {
+  "name": "Serendipity Arts Foundation",
+  "city": "Panaji",
+  "lat": 15.501,
+  "lon": 73.8294,
+  "slug": "serendipity-arts-foundation"
+ },
+ {
+  "name": "Khoj International Artists' Association",
+  "city": "New Delhi",
+  "lat": 28.531,
+  "lon": 77.2176,
+  "slug": "khoj-international-artists-association"
+ },
+ {
+  "name": "Samdani Art Foundation",
+  "city": "Dhaka",
+  "lat": 23.7703,
+  "lon": 90.4063,
+  "slug": "samdani-art-foundation"
+ },
+ {
+  "name": "The Lab",
+  "city": "San Francisco",
+  "lat": 37.7653,
+  "lon": -122.4185,
+  "slug": "the-lab"
+ },
+ {
+  "name": "Mattress Factory",
+  "city": "Pittsburgh",
+  "lat": 40.4572,
+  "lon": -80.0124,
+  "slug": "mattress-factory"
+ },
+ {
+  "name": "Trinosophes",
+  "city": "Detroit",
+  "lat": 42.3445,
+  "lon": -83.0377,
+  "slug": "trinosophes"
+ },
+ {
+  "name": "Analogue Haven",
+  "city": "Los Angeles",
+  "lat": 34.0225,
+  "lon": -118.4849,
+  "slug": "analogue-haven"
+ },
+ {
+  "name": "Modular On The Spot LA (MOTS LA)",
+  "city": "Santa Monica",
+  "lat": 34.0119,
+  "lon": -118.4916,
+  "slug": "modular-on-the-spot-la-mots-la"
+ },
+ {
+  "name": "Lumpen Radio (WLPN)",
+  "city": "Chicago",
+  "lat": 41.8832,
+  "lon": -87.6324,
+  "slug": "lumpen-radio-wlpn"
+ },
+ {
+  "name": "WZBC 90.3 FM",
+  "city": "Boston",
+  "lat": 42.3555,
+  "lon": -71.0565,
+  "slug": "wzbc-90-3-fm"
+ },
+ {
+  "name": "Fusebox",
+  "city": "Austin",
+  "lat": 30.2833,
+  "lon": -97.7103,
+  "slug": "fusebox"
+ },
+ {
+  "name": "PLAYA",
+  "city": "Summer Lake",
+  "lat": 42.8057,
+  "lon": -120.7915,
+  "slug": "playa"
+ },
+ {
+  "name": "Institute of Contemporary Arts Singapore (ICA Singapore), LASALLE",
+  "city": "Singapore",
+  "lat": 1.3026,
+  "lon": 103.8514,
+  "slug": "institute-of-contemporary-arts-singapore-ica-singapore-lasalle"
+ },
+ {
+  "name": "NTU Centre for Contemporary Art Singapore",
+  "city": "Singapore",
+  "lat": 1.2772,
+  "lon": 103.8041,
+  "slug": "ntu-centre-for-contemporary-art-singapore"
+ },
+ {
+  "name": "Sonic ARI (Sonic Artist Run Initiative)",
+  "city": "Hobart",
+  "lat": -42.8826,
+  "lon": 147.3257,
+  "slug": "sonic-ari-sonic-artist-run-initiative"
+ },
+ {
+  "name": "Browns Mart Arts",
+  "city": "Darwin",
+  "lat": -12.4651,
+  "lon": 130.8444,
+  "slug": "browns-mart-arts"
+ },
+ {
+  "name": "Bus Projects",
+  "city": "Melbourne",
+  "lat": -37.7756,
+  "lon": 144.9774,
+  "slug": "bus-projects"
+ },
+ {
+  "name": "Australian Forum for Acoustic Ecology (AFAE)",
+  "city": "Melbourne",
+  "lat": -37.8136,
+  "lon": 144.9631,
+  "slug": "australian-forum-for-acoustic-ecology-afae"
+ },
+ {
+  "name": "Nonlinearcircuits",
+  "city": "Perth",
+  "lat": -31.9514,
+  "lon": 115.8617,
+  "slug": "nonlinearcircuits"
+ },
+ {
+  "name": "ANAT (Australian Network for Art and Technology)",
+  "city": "Adelaide",
+  "lat": -34.9219,
+  "lon": 138.5981,
+  "slug": "anat-australian-network-for-art-and-technology"
+ },
+ {
+  "name": "Brisbane Multicultural Arts Centre (BEMAC)",
+  "city": "Brisbane",
+  "lat": -27.4866,
+  "lon": 153.0018,
+  "slug": "brisbane-multicultural-arts-centre-bemac"
+ },
+ {
+  "name": "Institute of Modern Art (IMA)",
+  "city": "Brisbane",
+  "lat": -27.4594,
+  "lon": 153.0371,
+  "slug": "institute-of-modern-art-ima"
+ },
+ {
+  "name": "Mirrorball Ministries",
+  "city": "Brisbane",
+  "lat": -27.4802,
+  "lon": 153.0125,
+  "slug": "mirrorball-ministries"
+ },
+ {
+  "name": "Elektra",
+  "city": "Montreal",
+  "lat": 45.5019,
+  "lon": -73.5674,
+  "slug": "elektra"
+ },
+ {
+  "name": "Société des arts technologiques (SAT)",
+  "city": "Montreal",
+  "lat": 45.5095,
+  "lon": -73.5628,
+  "slug": "societe-des-arts-technologiques-sat"
+ },
+ {
+  "name": "Sporobole",
+  "city": "Sherbrooke",
+  "lat": 45.4027,
+  "lon": -71.8903,
+  "slug": "sporobole"
+ },
+ {
+  "name": "InterAccess",
+  "city": "Toronto",
+  "lat": 43.6421,
+  "lon": -79.4234,
+  "slug": "interaccess"
+ },
+ {
+  "name": "Eyelevel",
+  "city": "Halifax",
+  "lat": 44.6547,
+  "lon": -63.591,
+  "slug": "eyelevel"
+ },
+ {
+  "name": "Centre for Art Tapes (CFAT)",
+  "city": "Halifax",
+  "lat": 44.6531,
+  "lon": -63.5841,
+  "slug": "centre-for-art-tapes-cfat"
+ },
+ {
+  "name": "Struts Gallery",
+  "city": "Sackville",
+  "lat": 45.8967,
+  "lon": -64.3666,
+  "slug": "struts-gallery"
+ },
+ {
+  "name": "aceartinc.",
+  "city": "Winnipeg",
+  "lat": 49.9015,
+  "lon": -97.1402,
+  "slug": "aceartinc"
+ },
+ {
+  "name": "Latitude 53",
+  "city": "Edmonton",
+  "lat": 53.5419,
+  "lon": -113.4907,
+  "slug": "latitude-53"
+ },
+ {
+  "name": "The New Gallery (TNG)",
+  "city": "Calgary",
+  "lat": 51.0508,
+  "lon": -114.0624,
+  "slug": "the-new-gallery-tng"
+ },
+ {
+  "name": "sīkwan (formerly AKA Artist Run)",
+  "city": "Saskatoon",
+  "lat": 52.1264,
+  "lon": -106.676,
+  "slug": "sikwan-formerly-aka-artist-run"
+ },
+ {
+  "name": "Boreal Electroacoustic Music Society (BEAMS)",
+  "city": "Edmonton",
+  "lat": 53.5462,
+  "lon": -113.4937,
+  "slug": "boreal-electroacoustic-music-society-beams"
+ },
+ {
+  "name": "New Music Edmonton",
+  "city": "Edmonton",
+  "lat": 53.5462,
+  "lon": -113.4937,
+  "slug": "new-music-edmonton"
+ },
+ {
+  "name": "Cluster: New Music + Integrated Arts",
+  "city": "Winnipeg",
+  "lat": 49.8954,
+  "lon": -97.1385,
+  "slug": "cluster-new-music-integrated-arts"
+ },
+ {
+  "name": "GroundSwell",
+  "city": "Winnipeg",
+  "lat": 49.898,
+  "lon": -97.1409,
+  "slug": "groundswell"
+ },
+ {
+  "name": "National Music Centre (Studio Bell)",
+  "city": "Calgary",
+  "lat": 51.0446,
+  "lon": -114.0526,
+  "slug": "national-music-centre-studio-bell"
+ },
+ {
+  "name": "Sled Island",
+  "city": "Calgary",
+  "lat": 51.0332,
+  "lon": -114.0714,
+  "slug": "sled-island"
+ },
+ {
+  "name": "Librairie Résonance",
+  "city": "Montreal",
+  "lat": 45.5307,
+  "lon": -73.6078,
+  "slug": "librairie-resonance"
+ },
+ {
+  "name": "suddenlyLISTEN",
+  "city": "Halifax",
+  "lat": 44.8857,
+  "lon": -63.1005,
+  "slug": "suddenlylisten"
+ },
+ {
+  "name": "New Forms Festival (New Forms Media Society)",
+  "city": "Vancouver",
+  "lat": 49.2819,
+  "lon": -123.1083,
+  "slug": "new-forms-festival-new-forms-media-society"
+ },
+ {
+  "name": "Wavelength Music",
+  "city": "Toronto",
+  "lat": 43.6501,
+  "lon": -79.4314,
+  "slug": "wavelength-music"
+ },
+ {
+  "name": "Harcourt House Artist Run Centre",
+  "city": "Edmonton",
+  "lat": 53.5433,
+  "lon": -113.5137,
+  "slug": "harcourt-house-artist-run-centre"
+ },
+ {
+  "name": "Sâkêwêwak First Nations Artists' Collective",
+  "city": "Regina",
+  "lat": 50.4493,
+  "lon": -104.6105,
+  "slug": "sakewewak-first-nations-artists-collective"
+ },
+ {
+  "name": "Creative City Centre",
+  "city": "Regina",
+  "lat": 50.4499,
+  "lon": -104.612,
+  "slug": "creative-city-centre"
+ },
+ {
+  "name": "Sub Jam",
+  "city": "Beijing",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "slug": "sub-jam"
+ },
+ {
+  "name": "Videotage",
+  "city": "Hong Kong",
+  "lat": 22.3208,
+  "lon": 114.1916,
+  "slug": "videotage"
+ },
+ {
+  "name": "Eaton HK",
+  "city": "Hong Kong",
+  "lat": 22.308,
+  "lon": 114.1717,
+  "slug": "eaton-hk"
+ },
+ {
+  "name": "Para Site",
+  "city": "Hong Kong",
+  "lat": 22.2808,
+  "lon": 114.1291,
+  "slug": "para-site"
+ },
+ {
+  "name": "Contemporary Musiking Hong Kong (CMHK)",
+  "city": "Hong Kong",
+  "lat": 22.3615,
+  "lon": 114.1325,
+  "slug": "contemporary-musiking-hong-kong-cmhk"
+ },
+ {
+  "name": "WAVINCITY",
+  "city": "Hong Kong",
+  "lat": 22.3193,
+  "lon": 114.1694,
+  "slug": "wavincity"
+ },
+ {
+  "name": "mafmadmaf",
+  "city": "Guangzhou",
+  "lat": 23.1291,
+  "lon": 113.2644,
+  "slug": "mafmadmaf"
+ },
+ {
+  "name": "Audio Visual Pavilion (AVP)",
+  "city": "Seoul",
+  "lat": 37.5364,
+  "lon": 126.956,
+  "slug": "audio-visual-pavilion-avp"
+ },
+ {
+  "name": "Seoul Community Radio (SCR)",
+  "city": "Seoul",
+  "lat": 37.5354,
+  "lon": 126.9885,
+  "slug": "seoul-community-radio-scr"
+ },
+ {
+  "name": "Nam June Paik Art Center",
+  "city": "Yongin",
+  "lat": 37.2691,
+  "lon": 127.1104,
+  "slug": "nam-june-paik-art-center"
+ },
+ {
+  "name": "Asia Culture Center (ACC)",
+  "city": "Gwangju",
+  "lat": 35.1467,
+  "lon": 126.9203,
+  "slug": "asia-culture-center-acc"
+ },
+ {
+  "name": "Transients (Sonic Nomads festival)",
+  "city": "Seoul",
+  "lat": 37.493,
+  "lon": 127.0351,
+  "slug": "transients-sonic-nomads-festival"
+ },
+ {
+  "name": "Seoul Art Space Geumcheon (Seoul Foundation for Arts and Culture)",
+  "city": "Seoul",
+  "lat": 37.4606,
+  "lon": 126.9008,
+  "slug": "seoul-art-space-geumcheon-seoul-foundation-for-arts-and-culture"
+ },
+ {
+  "name": "Seoul Mediacity Biennale (Seoul Museum of Art)",
+  "city": "Seoul",
+  "lat": 37.5641,
+  "lon": 126.9738,
+  "slug": "seoul-mediacity-biennale-seoul-museum-of-art"
+ },
+ {
+  "name": "dotolim",
+  "city": "Seoul",
+  "lat": 37.5085,
+  "lon": 126.8967,
+  "slug": "dotolim"
+ },
+ {
+  "name": "Jin Sangtae (popmusic25)",
+  "city": "Seoul",
+  "lat": 37.5503,
+  "lon": 126.9971,
+  "slug": "jin-sangtae-popmusic25"
+ },
+ {
+  "name": "Obf (Of By For the Modular)",
+  "city": "Seoul",
+  "lat": 37.5503,
+  "lon": 126.9971,
+  "slug": "obf-of-by-for-the-modular"
+ },
+ {
+  "name": "OCTOMO",
+  "city": "Seoul",
+  "lat": 37.5503,
+  "lon": 126.9971,
+  "slug": "octomo"
+ },
+ {
+  "name": "Soundwatch Studio",
+  "city": "Taipei",
+  "lat": 25.033,
+  "lon": 121.5654,
+  "slug": "soundwatch-studio"
+ },
+ {
+  "name": "DigiLog Sound Lab",
+  "city": "Taipei",
+  "lat": 25.0169,
+  "lon": 121.5311,
+  "slug": "digilog-sound-lab"
+ },
+ {
+  "name": "Ieum Arts Creation Academy (Korea Disability Arts and Culture Center)",
+  "city": "Seoul",
+  "lat": 37.4956,
+  "lon": 127.0271,
+  "slug": "ieum-arts-creation-academy-korea-disability-arts-and-culture-center"
+ },
+ {
+  "name": "Ting Shuo Hear Say",
+  "city": "Tainan",
+  "lat": 22.9999,
+  "lon": 120.1957,
+  "slug": "ting-shuo-hear-say"
+ },
+ {
+  "name": "Senko Issha",
+  "city": "Taipei",
+  "lat": 25.0256,
+  "lon": 121.5314,
+  "slug": "senko-issha"
+ },
+ {
+  "name": "Soundwatch Studio and NOISE label",
+  "city": "Taipei",
+  "lat": 25.033,
+  "lon": 121.5654,
+  "slug": "soundwatch-studio-and-noise-label"
+ },
+ {
+  "name": "Helicopter Records",
+  "city": "Seoul",
+  "lat": 37.5503,
+  "lon": 126.9971,
+  "slug": "helicopter-records"
+ },
+ {
+  "name": "Sound of Silence (沉默之音)",
+  "city": "Taichung",
+  "lat": 24.1477,
+  "lon": 120.6736,
+  "slug": "sound-of-silence"
+ },
+ {
+  "name": "Taichung Contemporary Music Ensemble (台中現代樂集)",
+  "city": "Taichung",
+  "lat": 24.1477,
+  "lon": 120.6736,
+  "slug": "taichung-contemporary-music-ensemble"
+ },
+ {
+  "name": "Splendor Amsterdam",
+  "city": "Amsterdam",
+  "lat": 52.3698,
+  "lon": 4.903,
+  "slug": "splendor-amsterdam"
+ },
+ {
+  "name": "Tetem",
+  "city": "Enschede",
+  "lat": 52.2338,
+  "lon": 6.8953,
+  "slug": "tetem"
+ },
+ {
+  "name": "KM28 (WEFT e.V.)",
+  "city": "Berlin",
+  "lat": 52.4843,
+  "lon": 13.4282,
+  "slug": "km28-weft-e-v"
+ },
+ {
+  "name": "Neue Musik Rümlingen",
+  "city": "Rümlingen",
+  "lat": 47.4246,
+  "lon": 7.8487,
+  "slug": "neue-musik-rumlingen"
+ },
+ {
+  "name": "Schneidersladen",
+  "city": "Berlin",
+  "lat": 52.4737,
+  "lon": 13.4404,
+  "slug": "schneidersladen"
+ },
+ {
+  "name": "Internationales Musikinstitut Darmstadt (IMD), Darmstädter Ferienkurse",
+  "city": "Darmstadt",
+  "lat": 49.8536,
+  "lon": 8.671,
+  "slug": "internationales-musikinstitut-darmstadt-imd-darmstadter-ferienkurse"
+ },
+ {
+  "name": "cave12",
+  "city": "Geneva",
+  "lat": 46.2093,
+  "lon": 6.1353,
+  "slug": "cave12"
+ },
+ {
+  "name": "DEGEM (Deutsche Gesellschaft für Elektroakustische Musik)",
+  "city": "Berlin",
+  "lat": 52.4966,
+  "lon": 13.2995,
+  "slug": "degem-deutsche-gesellschaft-fur-elektroakustische-musik"
+ },
+ {
+  "name": "Sonic Matter",
+  "city": "Zurich",
+  "lat": 47.3769,
+  "lon": 8.5417,
+  "slug": "sonic-matter"
+ },
+ {
+  "name": "initiative neue musik berlin (inm)",
+  "city": "Berlin",
+  "lat": 52.5177,
+  "lon": 13.4142,
+  "slug": "initiative-neue-musik-berlin-inm"
+ },
+ {
+  "name": "Kunstraum Kreuzberg/Bethanien",
+  "city": "Berlin",
+  "lat": 52.5045,
+  "lon": 13.4238,
+  "slug": "kunstraum-kreuzberg-bethanien"
+ },
+ {
+  "name": "Errant Bodies",
+  "city": "Berlin",
+  "lat": 52.5284,
+  "lon": 13.4485,
+  "slug": "errant-bodies"
+ },
+ {
+  "name": "Heroines of Sound",
+  "city": "Berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "slug": "heroines-of-sound"
+ },
+ {
+  "name": "Berlin Modular",
+  "city": "Berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "slug": "berlin-modular"
+ },
+ {
+  "name": "Musik der Jahrhunderte",
+  "city": "Stuttgart",
+  "lat": 48.81,
+  "lon": 9.1792,
+  "slug": "musik-der-jahrhunderte"
+ },
+ {
+  "name": "Borealis",
+  "city": "Bergen",
+  "lat": 60.398,
+  "lon": 5.3109,
+  "slug": "borealis"
+ },
+ {
+  "name": "Sound Art Lab",
+  "city": "Struer",
+  "lat": 56.4832,
+  "lon": 8.6046,
+  "slug": "sound-art-lab"
+ },
+ {
+  "name": "Norberg Festival",
+  "city": "Norberg",
+  "lat": 60.065,
+  "lon": 15.9238,
+  "slug": "norberg-festival"
+ },
+ {
+  "name": "MoKS",
+  "city": "Mooste",
+  "lat": 58.1593,
+  "lon": 27.193,
+  "slug": "moks"
+ },
+ {
+  "name": "GAS Festival (Göteborg Art Sounds)",
+  "city": "Gothenburg",
+  "lat": 57.6691,
+  "lon": 12.0105,
+  "slug": "gas-festival-goteborg-art-sounds"
+ },
+ {
+  "name": "GEIGER",
+  "city": "Gothenburg",
+  "lat": 57.7089,
+  "lon": 11.9746,
+  "slug": "geiger"
+ },
+ {
+  "name": "Insomnia Festival",
+  "city": "Tromsø",
+  "lat": 69.6574,
+  "lon": 18.9647,
+  "slug": "insomnia-festival"
+ },
+ {
+  "name": "Pixelache Helsinki",
+  "city": "Helsinki",
+  "lat": 60.1869,
+  "lon": 24.9738,
+  "slug": "pixelache-helsinki"
+ },
+ {
+  "name": "Raflost Festival",
+  "city": "Reykjavík",
+  "lat": 64.147,
+  "lon": -21.9408,
+  "slug": "raflost-festival"
+ },
+ {
+  "name": "Pikene på Broen",
+  "city": "Kirkenes",
+  "lat": 69.7275,
+  "lon": 30.0433,
+  "slug": "pikene-pa-broen"
+ },
+ {
+  "name": "nyMusikk",
+  "city": "Oslo",
+  "lat": 59.9111,
+  "lon": 10.7653,
+  "slug": "nymusikk"
+ },
+ {
+  "name": "Finnish Music Quarterly (FMQ)",
+  "city": "Espoo",
+  "lat": 60.2055,
+  "lon": 24.6559,
+  "slug": "finnish-music-quarterly-fmq"
+ },
+ {
+  "name": "Struer Museum",
+  "city": "Struer",
+  "lat": 56.4901,
+  "lon": 8.5998,
+  "slug": "struer-museum"
+ },
+ {
+  "name": "TheCube Project Space",
+  "city": "Taipei",
+  "lat": 25.013,
+  "lon": 121.5354,
+  "slug": "thecube-project-space"
+ },
+ {
+  "name": "Treasure Hill Artist Village (Taipei Artist Village)",
+  "city": "Taipei",
+  "lat": 25.0107,
+  "lon": 121.5323,
+  "slug": "treasure-hill-artist-village-taipei-artist-village"
+ },
+ {
+  "name": "Ryan J Raffa (independent)",
+  "city": "Taipei",
+  "lat": 25.033,
+  "lon": 121.5654,
+  "slug": "ryan-j-raffa-independent"
+ },
+ {
+  "name": "Headlands Center for the Arts",
+  "city": "Sausalito",
+  "lat": 37.8297,
+  "lon": -122.5224,
+  "slug": "headlands-center-for-the-arts"
+ },
+ {
+  "name": "Djerassi Resident Artists Program",
+  "city": "Woodside",
+  "lat": 37.3655,
+  "lon": -122.299,
+  "slug": "djerassi-resident-artists-program"
+ },
+ {
+  "name": "Wassaic Project",
+  "city": "Wassaic",
+  "lat": 41.8058,
+  "lon": -73.5606,
+  "slug": "wassaic-project"
+ },
+ {
+  "name": "WCBN 88.3 FM",
+  "city": "Ann Arbor",
+  "lat": 42.2808,
+  "lon": -83.743,
+  "slug": "wcbn-88-3-fm"
+ },
+ {
+  "name": "KALX 90.7 FM",
+  "city": "Berkeley",
+  "lat": 37.8715,
+  "lon": -122.273,
+  "slug": "kalx-90-7-fm"
+ },
+ {
+  "name": "WMBR 88.1 FM",
+  "city": "Cambridge",
+  "lat": 42.3593,
+  "lon": -71.0882,
+  "slug": "wmbr-88-1-fm"
+ },
+ {
+  "name": "KZSU 90.1 FM",
+  "city": "Stanford",
+  "lat": 37.4241,
+  "lon": -122.1661,
+  "slug": "kzsu-90-1-fm"
+ },
+ {
+  "name": "WRCT 88.3 FM",
+  "city": "Pittsburgh",
+  "lat": 40.4387,
+  "lon": -79.9972,
+  "slug": "wrct-88-3-fm"
+ },
+ {
+  "name": "WESU 88.1 FM",
+  "city": "Middletown",
+  "lat": 41.5574,
+  "lon": -72.6507,
+  "slug": "wesu-88-1-fm"
+ },
+ {
+  "name": "WHPK 88.5 FM",
+  "city": "Chicago",
+  "lat": 41.8832,
+  "lon": -87.6324,
+  "slug": "whpk-88-5-fm"
+ },
+ {
+  "name": "KFJC 89.7 FM",
+  "city": "Los Altos Hills",
+  "lat": 37.3797,
+  "lon": -122.1375,
+  "slug": "kfjc-89-7-fm"
+ },
+ {
+  "name": "KDVS 90.3 FM",
+  "city": "Davis",
+  "lat": 38.5449,
+  "lon": -121.7405,
+  "slug": "kdvs-90-3-fm"
+ },
+ {
+  "name": "WXYC 89.3 FM",
+  "city": "Chapel Hill",
+  "lat": 35.9132,
+  "lon": -79.0558,
+  "slug": "wxyc-89-3-fm"
+ },
+ {
+  "name": "WREK 91.1 FM",
+  "city": "Atlanta",
+  "lat": 33.7501,
+  "lon": -84.3885,
+  "slug": "wrek-91-1-fm"
+ },
+ {
+  "name": "WRUR 88.5 FM",
+  "city": "Rochester",
+  "lat": 43.1566,
+  "lon": -77.6088,
+  "slug": "wrur-88-5-fm"
+ },
+ {
+  "name": "WPRB 103.3 FM",
+  "city": "Princeton",
+  "lat": 40.3504,
+  "lon": -74.6571,
+  "slug": "wprb-103-3-fm"
+ },
+ {
+  "name": "Elsewhere",
+  "city": "Greensboro",
+  "lat": 36.0658,
+  "lon": -79.7909,
+  "slug": "elsewhere"
+ },
+ {
+  "name": "BOOM Club",
+  "city": "Durham",
+  "lat": 36.0024,
+  "lon": -78.901,
+  "slug": "boom-club"
+ },
+ {
+  "name": "Ragdale",
+  "city": "Lake Forest",
+  "lat": 42.2626,
+  "lon": -87.8503,
+  "slug": "ragdale"
+ },
+ {
+  "name": "Art Omi: Music",
+  "city": "Ghent",
+  "lat": 42.3312,
+  "lon": -73.6725,
+  "slug": "art-omi-music"
+ },
+ {
+  "name": "MacDowell",
+  "city": "Peterborough",
+  "lat": 42.8896,
+  "lon": -71.955,
+  "slug": "macdowell"
+ },
+ {
+  "name": "Ox-Bow School of Art and Artists' Residency",
+  "city": "Saugatuck",
+  "lat": 42.6675,
+  "lon": -86.2038,
+  "slug": "ox-bow-school-of-art-and-artists-residency"
+ },
+ {
+  "name": "Signal Flux",
+  "city": "New York",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "slug": "signal-flux"
+ },
+ {
+  "name": "Black Mountain College Museum and Arts Center",
+  "city": "Asheville",
+  "lat": 35.596,
+  "lon": -82.5505,
+  "slug": "black-mountain-college-museum-and-arts-center"
+ },
+ {
+  "name": "Collapse",
+  "city": "Pittsburgh",
+  "lat": 40.4387,
+  "lon": -79.9972,
+  "slug": "collapse"
+ },
+ {
+  "name": "Midwest Society for Acoustic Ecology",
+  "city": "Chicago",
+  "lat": 41.759,
+  "lon": -87.577,
+  "slug": "midwest-society-for-acoustic-ecology"
+ },
+ {
+  "name": "Blank Forms",
+  "city": "New York",
+  "lat": 40.682,
+  "lon": -73.9618,
+  "slug": "blank-forms"
+ },
+ {
+  "name": "WCSB 89.3 FM",
+  "city": "Cleveland",
+  "lat": 41.4993,
+  "lon": -81.6944,
+  "slug": "wcsb-89-3-fm"
+ },
+ {
+  "name": "KCSB 91.9 FM",
+  "city": "Santa Barbara",
+  "lat": 34.4127,
+  "lon": -119.8483,
+  "slug": "kcsb-91-9-fm"
+ },
+ {
+  "name": "KUCI 88.9 FM",
+  "city": "Irvine",
+  "lat": 33.6846,
+  "lon": -117.8265,
+  "slug": "kuci-88-9-fm"
+ },
+ {
+  "name": "WHRB 95.3 FM",
+  "city": "Cambridge",
+  "lat": 42.3666,
+  "lon": -71.1057,
+  "slug": "whrb-95-3-fm"
+ },
+ {
+  "name": "WRSU 88.7 FM",
+  "city": "New Brunswick",
+  "lat": 40.4967,
+  "lon": -74.4443,
+  "slug": "wrsu-88-7-fm"
+ },
+ {
+  "name": "WRVU",
+  "city": "Nashville",
+  "lat": 36.1627,
+  "lon": -86.7816,
+  "slug": "wrvu"
+ },
+ {
+  "name": "Hallwalls Contemporary Arts Center",
+  "city": "Buffalo",
+  "lat": 42.8937,
+  "lon": -78.8754,
+  "slug": "hallwalls-contemporary-arts-center"
+ },
+ {
+  "name": "KXLU 88.9 FM",
+  "city": "Los Angeles",
+  "lat": 34.0549,
+  "lon": -118.2426,
+  "slug": "kxlu-88-9-fm"
+ },
+ {
+  "name": "Debaser",
+  "city": "Ottawa",
+  "lat": 45.4254,
+  "lon": -75.6887,
+  "slug": "debaser"
+ },
+ {
+  "name": "Mois Multi (Productions Recto-Verso)",
+  "city": "Quebec City",
+  "lat": 46.8128,
+  "lon": -71.2213,
+  "slug": "mois-multi-productions-recto-verso"
+ },
+ {
+  "name": "Productions Recto-Verso",
+  "city": "Quebec City",
+  "lat": 46.8128,
+  "lon": -71.2213,
+  "slug": "productions-recto-verso"
+ },
+ {
+  "name": "Forest City Gallery",
+  "city": "London",
+  "lat": 42.998,
+  "lon": -81.217,
+  "slug": "forest-city-gallery"
+ },
+ {
+  "name": "Alternator Centre for Contemporary Art",
+  "city": "Kelowna",
+  "lat": 49.8915,
+  "lon": -119.4949,
+  "slug": "alternator-centre-for-contemporary-art"
+ },
+ {
+  "name": "Centre Bang",
+  "city": "Saguenay",
+  "lat": 48.4277,
+  "lon": -71.0644,
+  "slug": "centre-bang"
+ },
+ {
+  "name": "Perth Institute of Contemporary Arts (PICA)",
+  "city": "Perth",
+  "lat": -31.9498,
+  "lon": 115.8602,
+  "slug": "perth-institute-of-contemporary-arts-pica"
+ },
+ {
+  "name": "Metro Arts",
+  "city": "Brisbane",
+  "lat": -27.4782,
+  "lon": 153.0121,
+  "slug": "metro-arts"
+ },
+ {
+  "name": "Music Yukon",
+  "city": "Whitehorse",
+  "lat": 60.7197,
+  "lon": -135.0523,
+  "slug": "music-yukon"
+ },
+ {
+  "name": "Mullbau",
+  "city": "Lucerne",
+  "lat": 47.0587,
+  "lon": 8.2855,
+  "slug": "mullbau"
+ },
+ {
+  "name": "L'Usine Genève",
+  "city": "Geneva",
+  "lat": 46.204,
+  "lon": 6.136,
+  "slug": "l-usine-geneve"
+ },
+ {
+  "name": "Avant Art Festival",
+  "city": "Wrocław",
+  "lat": 51.1093,
+  "lon": 17.0386,
+  "slug": "avant-art-festival"
+ },
+ {
+  "name": "Pardon, To Tu",
+  "city": "Warsaw",
+  "lat": 52.2177,
+  "lon": 21.0133,
+  "slug": "pardon-to-tu"
+ },
+ {
+  "name": "Lucerne Festival",
+  "city": "Lucerne",
+  "lat": 47.0487,
+  "lon": 8.3066,
+  "slug": "lucerne-festival"
+ },
+ {
+  "name": "Sanatorium of Sound (Sanatorium Dźwięku)",
+  "city": "Sokołowsko",
+  "lat": 50.6847,
+  "lon": 16.2322,
+  "slug": "sanatorium-of-sound-sanatorium-dzwieku"
+ },
+ {
+  "name": "Radio Kapitał",
+  "city": "Warsaw",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "slug": "radio-kapita"
+ },
+ {
+  "name": "Dampfzentrale Bern",
+  "city": "Bern",
+  "lat": 46.9406,
+  "lon": 7.4443,
+  "slug": "dampfzentrale-bern"
+ },
+ {
+  "name": "Musikfestival Bern",
+  "city": "Bern",
+  "lat": 46.95,
+  "lon": 7.443,
+  "slug": "musikfestival-bern"
+ },
+ {
+  "name": "Nowamuzyka.pl",
+  "city": "Warsaw",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "slug": "nowamuzyka-pl"
+ },
+ {
+  "name": "Creepy Teepee",
+  "city": "Prague",
+  "lat": 50.0755,
+  "lon": 14.4378,
+  "slug": "creepy-teepee"
+ },
+ {
+  "name": "Synth Library Prague (Zvuk Praha)",
+  "city": "Prague",
+  "lat": 50.0627,
+  "lon": 14.4378,
+  "slug": "synth-library-prague-zvuk-praha"
+ },
+ {
+  "name": "OCT Contemporary Art Terminal (OCAT Shenzhen)",
+  "city": "Shenzhen",
+  "lat": 22.7017,
+  "lon": 114.1343,
+  "slug": "oct-contemporary-art-terminal-ocat-shenzhen"
+ },
+ {
+  "name": "XinCheJian (新车间)",
+  "city": "Shanghai",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "slug": "xinchejian"
+ },
+ {
+  "name": "BIE 别的 / bié Records",
+  "city": "Beijing",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "slug": "bie-bie-records"
+ },
+ {
+  "name": "Wien Modern",
+  "city": "Vienna",
+  "lat": 48.203,
+  "lon": 16.3771,
+  "slug": "wien-modern"
+ },
+ {
+  "name": "Unsafe+Sounds (Peer to Peer)",
+  "city": "Vienna",
+  "lat": 48.2081,
+  "lon": 16.3713,
+  "slug": "unsafe-sounds-peer-to-peer"
+ },
+ {
+  "name": "Ars Electronica",
+  "city": "Linz",
+  "lat": 48.3097,
+  "lon": 14.2843,
+  "slug": "ars-electronica"
+ },
+ {
+  "name": "Rhiz",
+  "city": "Vienna",
+  "lat": 48.2107,
+  "lon": 16.3391,
+  "slug": "rhiz"
+ },
+ {
+  "name": "Klangspuren Schwaz",
+  "city": "Innsbruck",
+  "lat": 47.2675,
+  "lon": 11.391,
+  "slug": "klangspuren-schwaz"
+ },
+ {
+  "name": "mica, music austria",
+  "city": "Vienna",
+  "lat": 48.2032,
+  "lon": 16.3542,
+  "slug": "mica-music-austria"
+ },
+ {
+  "name": "Kasseler Dokfest (Filmladen Kassel e.V.)",
+  "city": "Kassel",
+  "lat": 51.3143,
+  "lon": 9.473,
+  "slug": "kasseler-dokfest-filmladen-kassel-e-v"
+ },
+ {
+  "name": "GMEA, Centre national de création musicale d'Albi Tarn",
+  "city": "Albi",
+  "lat": 43.9293,
+  "lon": 2.1459,
+  "slug": "gmea-centre-national-de-creation-musicale-d-albi-tarn"
+ },
+ {
+  "name": "Ici l'onde, CNCM Dijon",
+  "city": "Dijon",
+  "lat": 47.3301,
+  "lon": 5.048,
+  "slug": "ici-l-onde-cncm-dijon"
+ },
+ {
+  "name": "Césaré, Centre national de création musicale",
+  "city": "Reims",
+  "lat": 49.2713,
+  "lon": 4.0442,
+  "slug": "cesare-centre-national-de-creation-musicale"
+ },
+ {
+  "name": "CIRM, Centre national de création musicale (Nice)",
+  "city": "Nice",
+  "lat": 43.7102,
+  "lon": 7.262,
+  "slug": "cirm-centre-national-de-creation-musicale-nice"
+ },
+ {
+  "name": "Athénor, Scène nomade, CNCM",
+  "city": "Saint-Nazaire",
+  "lat": 47.2759,
+  "lon": -2.2156,
+  "slug": "athenor-scene-nomade-cncm"
+ },
+ {
+  "name": "Instants Chavirés",
+  "city": "Montreuil",
+  "lat": 48.8542,
+  "lon": 2.4192,
+  "slug": "instants-chavires"
+ },
+ {
+  "name": "SCRIME, Université de Bordeaux",
+  "city": "Bordeaux",
+  "lat": 44.837,
+  "lon": -0.578,
+  "slug": "scrime-universite-de-bordeaux"
+ },
+ {
+  "name": "APNÉES",
+  "city": "Grenoble",
+  "lat": 45.184,
+  "lon": 5.706,
+  "slug": "apnees"
+ },
+ {
+  "name": "Le Générateur",
+  "city": "Paris",
+  "lat": 48.8161,
+  "lon": 2.3521,
+  "slug": "le-generateur"
+ },
+ {
+  "name": "Nage Libre (Festival Bruisme)",
+  "city": "Poitiers",
+  "lat": 46.5728,
+  "lon": 0.3597,
+  "slug": "nage-libre-festival-bruisme"
+ },
+ {
+  "name": "Studio éOle",
+  "city": "Toulouse",
+  "lat": 43.5675,
+  "lon": 1.3854,
+  "slug": "studio-eole"
+ },
+ {
+  "name": "Des Arts Sonnants",
+  "city": "Lyon",
+  "lat": 45.764,
+  "lon": 4.8357,
+  "slug": "des-arts-sonnants"
+ },
+ {
+  "name": "Festival Futura",
+  "city": "Valence",
+  "lat": 44.9337,
+  "lon": 4.8967,
+  "slug": "festival-futura"
+ },
+ {
+  "name": "Hangar",
+  "city": "Barcelona",
+  "lat": 41.4084,
+  "lon": 2.1996,
+  "slug": "hangar"
+ },
+ {
+  "name": "Galeria Zé dos Bois (ZDB)",
+  "city": "Lisboa",
+  "lat": 38.7118,
+  "lon": -9.1446,
+  "slug": "galeria-ze-dos-bois-zdb"
+ },
+ {
+  "name": "Medialab Matadero",
+  "city": "Madrid",
+  "lat": 40.3926,
+  "lon": -3.6976,
+  "slug": "medialab-matadero"
+ },
+ {
+  "name": "Hamaca",
+  "city": "Barcelona",
+  "lat": 41.4086,
+  "lon": 2.1994,
+  "slug": "hamaca"
+ },
+ {
+  "name": "Gràcia Territori Sonor",
+  "city": "Barcelona",
+  "lat": 41.4015,
+  "lon": 2.1627,
+  "slug": "gracia-territori-sonor"
+ },
+ {
+  "name": "Fondazione Prometeo",
+  "city": "Parma",
+  "lat": 44.8053,
+  "lon": 10.3307,
+  "slug": "fondazione-prometeo"
+ },
+ {
+  "name": "Xing",
+  "city": "Bologna",
+  "lat": 44.4922,
+  "lon": 11.3339,
+  "slug": "xing"
+ },
+ {
+  "name": "La Biennale di Venezia",
+  "city": "Venezia",
+  "lat": 45.4349,
+  "lon": 12.3307,
+  "slug": "la-biennale-di-venezia"
+ },
+ {
+  "name": "Robot Festival",
+  "city": "Bologna",
+  "lat": 44.5047,
+  "lon": 11.3269,
+  "slug": "robot-festival"
+ },
+ {
+  "name": "Nuova Consonanza",
+  "city": "Roma",
+  "lat": 41.8967,
+  "lon": 12.4822,
+  "slug": "nuova-consonanza"
+ },
+ {
+  "name": "CRM Centro Ricerche Musicali",
+  "city": "Roma",
+  "lat": 41.8889,
+  "lon": 12.5376,
+  "slug": "crm-centro-ricerche-musicali"
+ },
+ {
+  "name": "Federazione CEMAT",
+  "city": "Roma",
+  "lat": 41.9071,
+  "lon": 12.4702,
+  "slug": "federazione-cemat"
+ },
+ {
+  "name": "Edison Studio",
+  "city": "Roma",
+  "lat": 41.8743,
+  "lon": 12.5168,
+  "slug": "edison-studio"
+ },
+ {
+  "name": "Musica Verticale",
+  "city": "Roma",
+  "lat": 42.0276,
+  "lon": 12.4537,
+  "slug": "musica-verticale"
+ },
+ {
+  "name": "SpaziomusicaRicerca",
+  "city": "Cagliari",
+  "lat": 39.2237,
+  "lon": 9.1217,
+  "slug": "spaziomusicaricerca"
+ },
+ {
+  "name": "Istituto Gramma",
+  "city": "L'Aquila",
+  "lat": 42.3507,
+  "lon": 13.3999,
+  "slug": "istituto-gramma"
+ },
+ {
+  "name": "Civica Scuola di Musica Claudio Abbado, IRMus",
+  "city": "Milano",
+  "lat": 45.4914,
+  "lon": 9.1685,
+  "slug": "civica-scuola-di-musica-claudio-abbado-irmus"
+ },
+ {
+  "name": "MM&T Creative Lab",
+  "city": "Milano",
+  "lat": 45.4971,
+  "lon": 9.1449,
+  "slug": "mm-t-creative-lab"
+ },
+ {
+  "name": "AngelicA Centro di Ricerca Musicale",
+  "city": "Bologna",
+  "lat": 44.4939,
+  "lon": 11.3547,
+  "slug": "angelica-centro-di-ricerca-musicale"
+ },
+ {
+  "name": "Roma Modulare (at Opificio Italiacamp)",
+  "city": "Roma",
+  "lat": 41.8699,
+  "lon": 12.4709,
+  "slug": "roma-modulare-at-opificio-italiacamp"
+ },
+ {
+  "name": "Ftarri",
+  "city": "Tokyo",
+  "lat": 35.7036,
+  "lon": 139.7556,
+  "slug": "ftarri"
+ },
+ {
+  "name": "Soundscape Association of Japan (日本サウンドスケープ協会)",
+  "city": "Osaka",
+  "lat": 34.6952,
+  "lon": 135.5012,
+  "slug": "soundscape-association-of-japan"
+ },
+ {
+  "name": "Japan Society of Sonic Arts and Music Composition (JSSA, 先端芸術音楽創作学会)",
+  "city": "Tokyo",
+  "lat": 35.6804,
+  "lon": 139.769,
+  "slug": "japan-society-of-sonic-arts-and-music-composition-jssa"
+ },
+ {
+  "name": "UrBANGUILD",
+  "city": "Kyoto",
+  "lat": 35.0077,
+  "lon": 135.7706,
+  "slug": "urbanguild"
+ },
+ {
+  "name": "KD Japon (KDハポン)",
+  "city": "Nagoya",
+  "lat": 35.1599,
+  "lon": 136.9206,
+  "slug": "kd-japon-kd"
+ },
+ {
+  "name": "MUTEK.JP",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "mutek-jp"
+ },
+ {
+  "name": "Goethe-Institut Villa Kamogawa",
+  "city": "Kyoto",
+  "lat": 35.0228,
+  "lon": 135.7727,
+  "slug": "goethe-institut-villa-kamogawa"
+ },
+ {
+  "name": "Japanese Society for Electronic Music (JSEM, 日本電子音楽協会)",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "japanese-society-for-electronic-music-jsem"
+ },
+ {
+  "name": "Bigakko (美学校)",
+  "city": "Tokyo",
+  "lat": 35.6972,
+  "lon": 139.7563,
+  "slug": "bigakko"
+ },
+ {
+  "name": "FLOAT",
+  "city": "Osaka",
+  "lat": 34.6952,
+  "lon": 135.5012,
+  "slug": "float"
+ },
+ {
+  "name": "SOTO",
+  "city": "Kyoto",
+  "lat": 35.0218,
+  "lon": 135.7926,
+  "slug": "soto"
+ },
+ {
+  "name": "yugue (ユーゲ)",
+  "city": "Kyoto",
+  "lat": 35.0344,
+  "lon": 135.7707,
+  "slug": "yugue"
+ },
+ {
+  "name": "Art Center Ongoing",
+  "city": "Tokyo",
+  "lat": 35.7084,
+  "lon": 139.5828,
+  "slug": "art-center-ongoing"
+ },
+ {
+  "name": "Sapporo Tenjinyama Art Studio (さっぽろ天神山アートスタジオ)",
+  "city": "Sapporo",
+  "lat": 43.0213,
+  "lon": 141.3652,
+  "slug": "sapporo-tenjinyama-art-studio"
+ },
+ {
+  "name": "Fullspace",
+  "city": "Osaka",
+  "lat": 34.6952,
+  "lon": 135.5012,
+  "slug": "fullspace"
+ },
+ {
+  "name": "Organiser at environment 0g (zero gauge)",
+  "city": "Osaka",
+  "lat": 34.6701,
+  "lon": 135.4885,
+  "slug": "organiser-at-environment-0g-zero-gauge"
+ },
+ {
+  "name": "Pier-2 Art Center (駁二藝術特區)",
+  "city": "Kaohsiung",
+  "lat": 22.62,
+  "lon": 120.2815,
+  "slug": "pier-2-art-center"
+ },
+ {
+  "name": "National Kaohsiung Center for the Arts (Weiwuying 衛武營)",
+  "city": "Kaohsiung",
+  "lat": 22.623,
+  "lon": 120.3424,
+  "slug": "national-kaohsiung-center-for-the-arts-weiwuying"
+ },
+ {
+  "name": "Gwangju Media Art Platform (G.MAP)",
+  "city": "Gwangju",
+  "lat": 35.1501,
+  "lon": 126.8559,
+  "slug": "gwangju-media-art-platform-g-map"
+ },
+ {
+  "name": "sonicBLOOM",
+  "city": "Seoul",
+  "lat": 37.5503,
+  "lon": 126.9971,
+  "slug": "sonicbloom"
+ },
+ {
+  "name": "November Music",
+  "city": "s-Hertogenbosch",
+  "lat": 51.6978,
+  "lon": 5.3037,
+  "slug": "november-music"
+ },
+ {
+  "name": "KRAAK",
+  "city": "Brussels",
+  "lat": 50.8477,
+  "lon": 4.3572,
+  "slug": "kraak"
+ },
+ {
+  "name": "meakusma",
+  "city": "Eupen",
+  "lat": 50.6303,
+  "lon": 6.0324,
+  "slug": "meakusma"
+ },
+ {
+  "name": "Studio LOOS",
+  "city": "The Hague",
+  "lat": 52.0765,
+  "lon": 4.2914,
+  "slug": "studio-loos"
+ },
+ {
+  "name": "Dag in de Branding",
+  "city": "The Hague",
+  "lat": 52.0705,
+  "lon": 4.3007,
+  "slug": "dag-in-de-branding"
+ },
+ {
+  "name": "Orpheus Instituut",
+  "city": "Ghent",
+  "lat": 51.0516,
+  "lon": 3.7228,
+  "slug": "orpheus-instituut"
+ },
+ {
+  "name": "Timelab",
+  "city": "Ghent",
+  "lat": 51.0588,
+  "lon": 3.7416,
+  "slug": "timelab"
+ },
+ {
+  "name": "Recyclart",
+  "city": "Brussels",
+  "lat": 50.8476,
+  "lon": 4.3286,
+  "slug": "recyclart"
+ },
+ {
+  "name": "NW (formerly Netwerk Aalst)",
+  "city": "Aalst",
+  "lat": 50.9423,
+  "lon": 4.0428,
+  "slug": "nw-formerly-netwerk-aalst"
+ },
+ {
+  "name": "Musica Impulscentrum",
+  "city": "Neerpelt",
+  "lat": 51.2311,
+  "lon": 5.4209,
+  "slug": "musica-impulscentrum"
+ },
+ {
+  "name": "Het Bos (Scheld'apen vzw)",
+  "city": "Antwerp",
+  "lat": 51.2274,
+  "lon": 4.4102,
+  "slug": "het-bos-scheld-apen-vzw"
+ },
+ {
+  "name": "WAMM, We Are The Music Makers (Shakmat Modular and Beatsurfing)",
+  "city": "Brussels",
+  "lat": 50.8477,
+  "lon": 4.3572,
+  "slug": "wamm-we-are-the-music-makers-shakmat-modular-and-beatsurfing"
+ },
+ {
+  "name": "Kiosk Radio",
+  "city": "Brussels",
+  "lat": 50.8435,
+  "lon": 4.3627,
+  "slug": "kiosk-radio"
+ },
+ {
+  "name": "Zaal 100",
+  "city": "Amsterdam",
+  "lat": 52.3831,
+  "lon": 4.8782,
+  "slug": "zaal-100"
+ },
+ {
+  "name": "Atelier Nord",
+  "city": "Oslo",
+  "lat": 59.9223,
+  "lon": 10.7582,
+  "slug": "atelier-nord"
+ },
+ {
+  "name": "Korvat auki (Ears Open Society)",
+  "city": "Helsinki",
+  "lat": 60.1699,
+  "lon": 24.9384,
+  "slug": "korvat-auki-ears-open-society"
+ },
+ {
+  "name": "Henie Onstad Kunstsenter",
+  "city": "Høvikodden",
+  "lat": 59.8888,
+  "lon": 10.5533,
+  "slug": "henie-onstad-kunstsenter"
+ },
+ {
+  "name": "Skogen",
+  "city": "Gothenburg",
+  "lat": 57.6977,
+  "lon": 11.9438,
+  "slug": "skogen"
+ },
+ {
+  "name": "Art Music Denmark",
+  "city": "Copenhagen",
+  "lat": 55.6808,
+  "lon": 12.5746,
+  "slug": "art-music-denmark"
+ },
+ {
+  "name": "KLANG Festival",
+  "city": "Copenhagen",
+  "lat": 55.6675,
+  "lon": 12.5614,
+  "slug": "klang-festival"
+ },
+ {
+  "name": "Finnish Society for Acoustic Ecology (Suomen Akustisen Ekologian Seura)",
+  "city": "Tampere",
+  "lat": 61.4971,
+  "lon": 23.7526,
+  "slug": "finnish-society-for-acoustic-ecology-suomen-akustisen-ekologian-seura"
+ },
+ {
+  "name": "Synthshop.no (Kreativ Tørke)",
+  "city": "Oslo",
+  "lat": 59.8662,
+  "lon": 10.8428,
+  "slug": "synthshop-no-kreativ-t-rke"
+ },
+ {
+  "name": "Funen Art Academy (Det Fynske Kunstakademi)",
+  "city": "Odense",
+  "lat": 55.3977,
+  "lon": 10.3854,
+  "slug": "funen-art-academy-det-fynske-kunstakademi"
+ },
+ {
+  "name": "Hafnarborg, Centre of Culture and Fine Art",
+  "city": "Hafnarfjörður",
+  "lat": 64.0678,
+  "lon": -21.9554,
+  "slug": "hafnarborg-centre-of-culture-and-fine-art"
+ },
+ {
+  "name": "Les Siestes (Siestes Électroniques)",
+  "city": "Toulouse",
+  "lat": 43.6048,
+  "lon": 1.4428,
+  "slug": "les-siestes-siestes-electroniques"
+ },
+ {
+  "name": "V2_ Lab for the Unstable Media",
+  "city": "Rotterdam",
+  "lat": 51.9156,
+  "lon": 4.476,
+  "slug": "v2-lab-for-the-unstable-media"
+ },
+ {
+  "name": "KAAP",
+  "city": "Bruges and Ostend",
+  "lat": 51.2247,
+  "lon": 2.9092,
+  "slug": "kaap"
+ },
+ {
+  "name": "Ictus",
+  "city": "Brussels",
+  "lat": 50.8477,
+  "lon": 4.3572,
+  "slug": "ictus"
+ },
+ {
+  "name": "Sonic City (Wilde Westen)",
+  "city": "Kortrijk",
+  "lat": 50.8253,
+  "lon": 3.2607,
+  "slug": "sonic-city-wilde-westen"
+ },
+ {
+  "name": "Bozar",
+  "city": "Brussels",
+  "lat": 50.8443,
+  "lon": 4.3596,
+  "slug": "bozar"
+ },
+ {
+  "name": "Sonic Protest",
+  "city": "Paris",
+  "lat": 48.8575,
+  "lon": 2.3514,
+  "slug": "sonic-protest"
+ },
+ {
+  "name": "Oslo National Academy of the Arts (KHiO)",
+  "city": "Oslo",
+  "lat": 59.914,
+  "lon": 10.752,
+  "slug": "oslo-national-academy-of-the-arts-khio"
+ },
+ {
+  "name": "Nanyang Academy of Fine Arts (University of the Arts Singapore)",
+  "city": "Singapore",
+  "lat": 1.297,
+  "lon": 103.852,
+  "slug": "nanyang-academy-of-fine-arts-university-of-the-arts-singapore"
+ },
+ {
+  "name": "Université de Sherbrooke",
+  "city": "Sherbrooke",
+  "lat": 45.404,
+  "lon": -71.893,
+  "slug": "universite-de-sherbrooke"
+ },
+ {
+  "name": "University of Arkansas",
+  "city": "Fayetteville",
+  "lat": 36.062,
+  "lon": -94.157,
+  "slug": "university-of-arkansas"
+ },
+ {
+  "name": "Weber State University",
+  "city": "Ogden",
+  "lat": 41.223,
+  "lon": -111.974,
+  "slug": "weber-state-university"
+ },
+ {
+  "name": "International Institute for Critical Studies in Improvisation (IICSI)",
+  "city": "Guelph",
+  "lat": 43.5344,
+  "lon": -80.2338,
+  "slug": "international-institute-for-critical-studies-in-improvisation-iicsi"
+ },
+ {
+  "name": "The Music Gallery",
+  "city": "Toronto",
+  "lat": 43.6686,
+  "lon": -79.4128,
+  "slug": "the-music-gallery"
+ },
+ {
+  "name": "Radiona Makerspace",
+  "city": "Zagreb",
+  "lat": 45.8076,
+  "lon": 15.9855,
+  "slug": "radiona-makerspace"
+ },
+ {
+  "name": "SPOR festival",
+  "city": "Aarhus",
+  "lat": 56.1542,
+  "lon": 10.1937,
+  "slug": "spor-festival"
+ },
+ {
+  "name": "Green Papaya Art Projects",
+  "city": "Quezon City",
+  "lat": 14.6454,
+  "lon": 121.0607,
+  "slug": "green-papaya-art-projects"
+ },
+ {
+  "name": "Music Box Village (New Orleans Airlift)",
+  "city": "New Orleans",
+  "lat": 29.9632,
+  "lon": -90.0295,
+  "slug": "music-box-village-new-orleans-airlift"
+ },
+ {
+  "name": "SoundWalk (FLOOD)",
+  "city": "Long Beach",
+  "lat": 33.7802,
+  "lon": -118.1848,
+  "slug": "soundwalk-flood"
+ },
+ {
+  "name": "Hochschule für Musik Carl Maria von Weber Dresden",
+  "city": "Dresden",
+  "lat": 51.05,
+  "lon": 13.738,
+  "slug": "hochschule-fur-musik-carl-maria-von-weber-dresden"
+ },
+ {
+  "name": "Hochschule für Musik und Theater München",
+  "city": "Munich",
+  "lat": 48.137,
+  "lon": 11.575,
+  "slug": "hochschule-fur-musik-und-theater-munchen"
+ },
+ {
+  "name": "Conservatoire de Paris (CNSMDP)",
+  "city": "Paris",
+  "lat": 48.8885,
+  "lon": 2.3925,
+  "slug": "conservatoire-de-paris-cnsmdp"
+ },
+ {
+  "name": "Swarnabhoomi Academy of Music",
+  "city": "Chennai",
+  "lat": 13.083,
+  "lon": 80.27,
+  "slug": "swarnabhoomi-academy-of-music"
+ },
+ {
+  "name": "National Institute of Design (NID)",
+  "city": "Ahmedabad",
+  "lat": 23.023,
+  "lon": 72.571,
+  "slug": "national-institute-of-design-nid"
+ },
+ {
+  "name": "The Tianjin Juilliard School",
+  "city": "Tianjin",
+  "lat": 39.084,
+  "lon": 117.201,
+  "slug": "the-tianjin-juilliard-school"
+ },
+ {
+  "name": "Brooklyn College, CUNY",
+  "city": "Brooklyn",
+  "lat": 40.678,
+  "lon": -73.944,
+  "slug": "brooklyn-college-cuny"
+ },
+ {
+  "name": "Western Michigan University",
+  "city": "Kalamazoo",
+  "lat": 42.292,
+  "lon": -85.587,
+  "slug": "western-michigan-university"
+ },
+ {
+  "name": "Brock University",
+  "city": "St. Catharines",
+  "lat": 43.159,
+  "lon": -79.247,
+  "slug": "brock-university"
+ },
+ {
+  "name": "Monash University",
+  "city": "Melbourne",
+  "lat": -37.9105,
+  "lon": 145.1363,
+  "slug": "monash-university"
+ },
+ {
+  "name": "University of Pretoria",
+  "city": "Pretoria",
+  "lat": -25.7545,
+  "lon": 28.2314,
+  "slug": "university-of-pretoria"
+ }
+]

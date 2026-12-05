@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /scores.html
+Disallow: /join.html
+Sitemap: https://soundmaps.dyski.co/sitemap.xml

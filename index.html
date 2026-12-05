@@ -1,0 +1,217 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>/* a pair's private score has its own page now; old links from emails still land there */if(/[?&]t=/.test(location.search))location.replace("score.html"+location.search);</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sound Maps | Duets · Graphic score collaborations, worldwide</title><meta name="dyski-page" content="Sound Maps | Duets">
+<meta name="description" content="Two people, two places, one graphic score. Open to musicians and sound artists alike: sign up to be paired at random with someone somewhere else in the world.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dyski">
+<meta property="og:title" content="Sound Maps | Duets · Graphic score collaborations, worldwide">
+<meta property="og:description" content="Two people, two places, one graphic score. Sign up by Sunday 3 January and we'll pair you on Monday 4 January.">
+<meta property="og:url" content="https://soundmaps.dyski.co/">
+<meta property="og:image" content="https://soundmaps.dyski.co/share.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A world map drawn in fine grey contour lines, with grey dots where people have signed up and blue and orange lines joining pairs of places">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="css/style.css?v=52">
+{% include dyski-assets.html %}
+<link rel="canonical" href="https://soundmaps.dyski.co/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Event",
+ "name": "Sound Maps | Duets",
+ "description": "A free graphic scores project that pairs musicians and sound artists at random with someone somewhere else in the world. Each pair gets a graphic score unique to them, drawn from maps of their two places, and until the end of January to make a piece from it, taking as little or as much time as they like. In February every piece comes together on the Sound Maps | Duets album, with a listening party. Sign up by 3 January 2027; open to anyone 18 or over.",
+ "startDate": "2027-01-04T12:00:00+00:00",
+ "endDate": "2027-02-28",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+ "location": {
+  "@type": "VirtualLocation",
+  "url": "https://soundmaps.dyski.co/"
+ },
+ "isAccessibleForFree": true,
+ "image": [
+  "https://soundmaps.dyski.co/share.png"
+ ],
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "GBP",
+  "availability": "https://schema.org/InStock",
+  "url": "https://soundmaps.dyski.co/",
+  "validFrom": "2026-11-01"
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Dyski",
+  "url": "https://dyski.co/"
+ }
+}
+</script>
+</head>
+<body>
+{% include dyski-head.html sm=true %}
+<header class="wrap top">
+  <a class="brand" href="./">Sound Maps</a>
+  <nav aria-label="Sound Maps"><span class="parts"><a href="{{ site.dyski_url }}/Sound-Maps-Residency">Residency</a><a href="./" aria-current="page">Duets</a></span><span class="g more"><a href="albums.html">Albums</a><a href="archive.html">Graphic scores archive</a></span></nav>
+</header>
+
+<main>
+  <section class="wrap smhead">
+    <div><h1>Sound Maps <span class="sep">|</span> Duets</h1><p class="subline">Wherever you are · <span class="nw">First pairs Monday 4 January</span></p></div>
+    <div><p class="sub">An Album Across the World: Music Made Between Places</p></div>
+    <div class="c3"><div class="twoparts"><a class="part res" href="{{ site.dyski_url }}/Sound-Maps-Residency"><b>Residency</b><span class="d">A week in Port Navas, Cornwall. <span class="nw">April 17–22, 2027.</span></span></a><div class="part here"><b>Duets</b><span class="d">Wherever you are, paired with someone far away.</span></div></div></div>
+  </section>
+
+  <section class="wrap" id="intro">
+    <p class="lede">Two people, two places, one graphic score. Sign up and we'll pair you at random with a musician or sound artist somewhere else in the world. You'll both get a score drawn from maps of your two places, and make a piece from it together.</p>
+    <p class="round scored" id="round"></p>
+    <p><a class="btn primary" href="#takepart" id="openSignup">Sign up</a></p>
+  </section>
+
+  <section class="wrap">
+    <div class="worldframe">
+      <div id="worldbox"><div id="world" role="img" aria-label="World map of pairs who have made a piece together"></div></div>
+      <p class="playdate" id="playdate" aria-live="polite" hidden></p>
+      <div class="zoom"><button id="zplay" aria-label="Watch it unfold" title="Watch it unfold"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5l8 5-8 5z" fill="currentColor"/></svg></button><button id="zin" aria-label="Zoom in" title="Zoom in">+</button><button id="zout" aria-label="Zoom out" title="Zoom out">−</button><button id="zworld" aria-label="Show the whole map" title="Show the whole map"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 10h14M10 3c-3 4-3 10 0 14M10 3c3 4 3 10 0 14" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></button><button id="zfull" aria-label="Full screen map" title="Full screen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5M12 3h5v5M17 12v5h-5M8 17H3v-5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+    </div>
+    <p class="maphint" id="maphint"></p>
+    <p class="mapcount" id="mapcount" hidden></p>
+  </section>
+
+  <section class="wrap score" id="score">
+    <div class="sheet" id="sheet"></div>
+    <div class="scoreBar">
+      <div><h2 id="scoreTitle" class="scoreTitle"></h2><p class="muted" id="scoreSub"></p></div>
+      <div class="scoreNav" id="scoreNav" hidden><button type="button" id="sprev" aria-label="Previous score">‹</button><span id="scount"></span><button type="button" id="snext" aria-label="Next score">›</button></div>
+    </div>
+    <div id="playerBelow" class="playerBelow"></div>
+    <div class="scoreFoot">
+      <div>
+        <div class="row"><button id="copyLink" hidden>Copy link to this piece</button><button id="downloadPng">Download score (PNG)</button><button id="downloadSvg">Download SVG</button><button id="copySvg">Copy SVG</button></div>
+        <details class="readings"><summary>What drew this score</summary><table id="readings"></table></details>
+        <p class="muted small credit">Maps © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Heights from Terrain Tiles.</p>
+      </div>
+      <div id="private"></div>
+    </div>
+    <div class="pieces">
+        <h2>Pieces made so far</h2>
+        <p class="muted small">Each line on the map is a pair of people. Orange dashed lines are pairs working on a piece, and they turn solid blue once the piece is finished. Click a blue line to hear it and see the score. Grey dots are people who have signed up.</p>
+        <p id="examples" class="demo" hidden>These four are examples, so you can see how the scores work. The orange dashed line is an example pair still working on a piece. Click one to open its score. Real pieces replace them once the first ones are published.</p>
+        <ul id="tracks" class="tracks"></ul>
+    </div>
+  </section>
+
+  <section class="wrap how" id="how">
+    <div class="howtext">
+    <h2>How it works</h2>
+    <p class="howlede">You'll get a graphic score unique to your pair, drawn from maps of where you each are, and the month of January to make a piece from it. It can take as little or as much time as you like. Every finished piece joins the two places with a line on the map, and in February they all come together as an album on Bandcamp, with a listening party. It's free, and it runs alongside the <a href="{{ site.dyski_url }}/Sound-Maps-Residency" target="_blank" rel="noopener">Sound Maps residency</a>.</p>
+    <ol class="steps">
+      <li>Sign up with your name, email and where you'll be making the music.</li>
+      <li>On Monday 4 January we pair everyone at random and email each pair a link to their score.</li>
+      <li>Get in touch with each other however suits you both: email, messages or a video call. You may be a few hours apart, so agree when you'll each reply.</li>
+      <li>Before you make anything, talk about the score. What do you each see in it, how will you read it, and who does what? Then agree a rough plan: how long the piece will be, how you'll swap files, and when you want to finish.</li>
+      <li>The score is a starting point, not a rule. Print it, cut it up, draw on it, collage it, add to it or ignore parts of it. If you change it, keep a photo.</li>
+      <li>Make the piece, then send it in from your score page by 1 February.</li>
+      <li>Your line appears on the map. In February all the pieces come together as an album on Bandcamp, with a listening party.</li>
+    </ol>
+    <p class="muted">We'll share some notes on reading the scores and on <a href="notes.html">working well together</a>. A week after you're paired we'll check in. If your partner goes quiet, we'll pair you with someone new.</p>
+    <h2>Your music</h2>
+    <p>You both keep full ownership of your piece. By sending it in, you give Dyski permission to share it on the album, on this site and on our channels. The album is a free download. Anyone who wants to can pay what they like, and every penny goes to Dyski Access CIC to fund free places on music residencies for people who otherwise couldn't come. You're free to release your piece anywhere else too.</p>
+    </div>
+      <div id="takepart" class="takepart">
+        <h2>Take part</h2>
+        <p>It's free and open to anyone. You don't need to read music or have released anything before. Sign ups are open until Sunday 3 January. On Monday 4 January we pair everyone, and you'll get a private link to your score and the email address of the person you've been paired with.</p>
+        <div id="signup">
+        <form id="signupForm">
+        <label for="sname">Name</label><input id="sname" required maxlength="60" autocomplete="name">
+        <label for="semail">Email</label><input id="semail" type="email" required maxlength="120" autocomplete="email">
+        <label for="ssocial">Website or social handle (optional)</label><input id="ssocial" maxlength="120" placeholder="For example: @yourname on Instagram, or yourname.bandcamp.com">
+        <p class="muted small" style="margin-top:-6px">We'll add it to your credits and tag you when we share your piece. It's only shown once your piece is published.</p>
+        <label for="sq">Where will you make the music?</label>
+        <div class="row find"><input id="sq" placeholder="Town or city"><button type="button" id="sfind">Find</button></div>
+        <p class="muted small findhint">Choose the place you'll be making from in January, even if that's not where you live. Type the town, press Find, then pick it from the list. You'll see a score drawn from your place straight away.</p>
+        <p class="muted small">Or <button type="button" class="linkish" id="pickMap">pick a spot on the map</button>.</p>
+        <p class="muted small" id="pinhint" hidden>Your spot is the blue cross on the map. Drag it to move it.</p>
+        <ul id="results" class="results"></ul>
+        <label for="splace">Place name as it will appear</label><input id="splace" maxlength="80" placeholder="Chosen from the search or the map">
+        <p class="muted small">We only keep your location to within about 2 km, so your exact spot is never stored or shown.</p>
+        <div id="spreview" class="spreview" aria-live="polite" hidden></div>
+        <label for="scollabs">How many pieces would you like to make?</label>
+        <select id="scollabs"><option value="1">One</option><option value="2">Two, each with a different person</option></select>
+        <fieldset class="who">
+          <legend>Who would you like to make it with?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="schoice" value="open" checked><div><b>Someone new</b><span>On Monday 4 January we'll pair you with a musician or sound artist somewhere else in the world.</span></div></label>
+            <label class="opt"><input type="radio" name="schoice" value="friend"><div><b>A friend you invite, as your duet partner</b><span>You make your piece together with them. We'll email them to say you've invited them to be your partner, with a note from you if you'd like. When they say yes, the two of you are paired and your shared score is made straight away. If they haven't said yes within 10 days, we'll pair you with someone new.</span></div></label>
+          </div>
+          <div id="sfriendbox">
+            <label for="sfname">Your friend's name</label><input id="sfname" maxlength="60">
+            <label for="sfemail">Their email</label><input id="sfemail" type="email" maxlength="120">
+            <label for="sfnote">A note to them (optional)</label><textarea id="sfnote" rows="3" maxlength="300" placeholder="Say why you'd like to make something together"></textarea>
+            <p class="muted small">We only use their email to send this one invitation. If they don't say yes, we won't contact them again.</p>
+          </div>
+        </fieldset>
+        <label class="check"><input type="checkbox" id="sstudent"> I'm a student</label>
+        <div id="studybox" hidden><label for="sstudy">Where do you study, and on which course?</label><input id="sstudy" maxlength="120" placeholder="For example: Bath Spa University, BA Music"></div>
+        <label for="swhy">In a sentence, why are you taking part? (optional)</label><textarea id="swhy" rows="2" maxlength="300"></textarea>
+        <label class="check"><input type="checkbox" id="sadult" required> I'm 18 or over</label>
+        <label class="check"><input type="checkbox" id="slist"> Keep me posted about Dyski: residencies, workshops and what comes next (the Dyski mailing list, a few emails a year)</label>
+        <label class="check"><input type="checkbox" id="sconsent" required> I'm happy for my name and email to be shared with the person I'm paired with. If we finish a piece, I agree it can go on the Sound Maps | Duets album as a free download, with any money going to Dyski Access CIC, and that our names, places and piece can appear on this site.</label>
+        <p class="muted small">We use your details only to run Sound Maps Duets, and to send Dyski news if you ticked the box. Questions to <a href="mailto:hello@dyski.co">hello@dyski.co</a>.</p>
+        <button class="primary" type="submit">Sign up</button>
+        <p id="signmsg" class="muted"></p>
+      </form>
+        </div>
+        <p class="small muted">Teaching a music course? Your students can all take part together. There's a <a href="courses.html">short brief for courses</a> you can pass on, or email <a href="mailto:hello@dyski.co?subject=Sound%20Maps%20%7C%20Duets%20for%20courses">hello@dyski.co</a>.</p>
+      </div>
+  </section>
+
+  <section class="wrap about" id="about">
+    <div>
+      <h2>Where it comes from</h2>
+      <p>Sound Maps started as a Dyski residency run by Tom Whitwell of Music Thing Modular and Dion Star of Dyski. It was inspired by a shared interest in graphic scores, and by Tom's 2016 project <a href="https://medium.com/music-thing-modular-notes/how-i-recorded-an-album-in-an-evening-with-a-lunchbox-modular-and-a-python-script-443ca08f34da" target="_blank" rel="noopener">"How I recorded an album in an evening with a lunchbox modular and a python script"<span class="ext" aria-hidden="true"></span></a>. Sound Maps took that idea and expanded it into a week, with a group of people.</p>
+      <p>The first Sound Maps ran in April 2024. Over a week, small groups each took a graphic score and recorded original music from it. Tom designed the Music Thing Modular Workshop System for that week, and its first prototypes were played there.</p>
+      <p>We've run it three times: on the Helford River in Cornwall in 2024 and 2025, and on Toronto Island in 2026. Each one became an album.</p>
+      <p>Duets works the same way at a distance. The score is drawn from two maps: one of where you are, and one of where your partner is, someone you may never have met, somewhere else in the world.</p>
+      <h2>Why collaborate</h2>
+      <p>Working with someone you don't know changes how you work. You can't fall back on your usual way of starting, and you have to listen to what the other person sends back. Having a score helps, because you're both responding to the same thing.</p>
+      <p>You might be paired with someone who works nothing like you: a field recordist with someone making experimental electronics, or a sound artist with an ambient musician. Try to meet somewhere new, rather than falling back on how either of you usually works. And if you both make long drones, that's fine too. Anything goes.</p>
+      <p>Dyski is a Cornish word meaning to learn, or to teach. All our residencies are built around people making things together, usually with a simple set of rules to work within. Sound Maps | Duets brings that to wherever you are.</p>
+    </div>
+    <div>
+      <h2>Reading a graphic score</h2>
+      <p>There isn't a correct way to read it. People have drawn music for over a thousand years, and since the 1950s many composers have used drawn scores to leave more of the decisions to the people playing. A few ideas if you're not sure where to start:</p>
+      <dl class="ways">
+        <dt>Time</dt><dd>Read it left to right, or along the long line from one of you to the other.</dd>
+        <dt>Place</dt><dd>Go to where the marks land on your map and record there.</dd>
+        <dt>Rules</dt><dd>Decide what each mark means, for example a circle is a held note and a stave is a melody. You can agree these together or each have your own.</dd>
+        <dt>Numbers</dt><dd>The ticks on the clock circle show the time where you are, and the size of the circle shows your hours of daylight. You could use these for tempo, length or tuning.</dd>
+        <dt>Halves</dt><dd>Each take your own half of the sheet and send recordings back and forth, or both work on all of it.</dd>
+        <dt>Leaving things out</dt><dd>You don't have to use everything on the sheet.</dd>
+      </dl>
+    </div>
+  </section>
+
+</main>
+{% include dyski-foot.html %}
+
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-contour@0.2.0/dist/index.min.js"></script>
+<script src="js/config.js?v=26"></script>
+<script src="js/score.js?v=36"></script>
+<script src="js/placedata.js?v=26"></script>
+<script src="js/png.js?v=1"></script>
+<script src="js/app.js?v=57"></script>
+</body>
+</html>

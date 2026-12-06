@@ -1,0 +1,4 @@
+# dyski_url: where the main Dyski site lives, used by the shared top bar and footer.
+# Test: points at the test copy so every link can be clicked through.
+# At launch: set to "https://dyski.co" (the new site has /Sound-Maps-Residency and /funded-places).
+dyski_url: "https://dyski.co"

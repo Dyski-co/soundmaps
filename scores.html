@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Score images</title>
+<link rel="stylesheet" href="css/style.css?v=51">
+<style>
+  main{max-width:1100px;margin:0 auto;padding:32px 20px 80px}
+  h1{font-weight:300;font-size:28px;margin:0 0 6px}
+  p.lede{color:var(--mute);margin:0 0 20px;max-width:720px}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 20px}
+  .bar button,.bar select{font:inherit;padding:7px 14px;border:1px solid var(--ink);background:#fff;cursor:pointer}
+  .bar button:disabled{opacity:.4;cursor:default}
+  #summary{color:var(--mute)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td,th{border-top:1px solid var(--rule);padding:8px 6px;text-align:left;vertical-align:top}
+  th{font-weight:400;color:var(--mute)}
+  td.st{width:170px;color:var(--mute)} td.st.ok{color:var(--a)} td.st.err{color:var(--b)}
+  td.th img{width:220px;display:block;border:1px solid var(--rule)}
+  td a{color:inherit}
+  textarea{width:100%;height:160px;font:12px/1.4 ui-monospace,Menlo,monospace;margin-top:12px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Score images</h1>
+  <p class="lede">Draws a Sound Maps score for each institution, paired with Port Navas, and saves each one as a PNG for the outreach emails. This page is not linked from the site. Map data is fetched in this browser, so the first run is slow; places already drawn on the site come from the saved copies.</p>
+  <div class="bar">
+    <button id="run">Draw all</button>
+    <button id="stop" disabled>Stop</button>
+    <button id="zip" disabled>Download all as a zip</button>
+    <span id="summary"></span>
+  </div>
+  <table><thead><tr><th>Institution</th><th>Place</th><th>Status</th><th>Image</th></tr></thead><tbody id="rows"></tbody></table>
+  <p class="lede" style="margin-top:24px">Links for the Score image column, one per line in the same order as the Institutions tab. Upload the zip's files to the site's scores folder first.</p>
+  <textarea id="links" readonly></textarea>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="js/config.js?v=26"></script>
+<script src="js/score.js?v=36"></script>
+<script src="js/placedata.js?v=26"></script>
+<script>
+(function () {
+  const C = window.SOUNDMAPS, $ = id => document.getElementById(id);
+  /* the Cornwall side: about half the scores use Penzance prom, where Dyski is based, and half the residency house on the Helford.
+     Each institution also gets its own small shift of the point (up to about 240 m), so no two scores share the same Cornwall.
+     Always labelled Cornwall; the choice and shift come from the institution, so a redraw gives the same score */
+  const CORNWALL = [{ lat: 50.115, lon: -5.539 }, { lat: 50.098, lon: -5.156 }];
+  function cornwallFor(it) {
+    const r = rng(hashStr("cornwall|" + it.slug)), base = CORNWALL[r() < .5 ? 0 : 1];
+    const du = Math.round((r() * 2 - 1) * 120), dv = Math.round((r() * 2 - 1) * 120);   /* map units: 1000 across 2 km */
+    const lat = base.lat - dv * 2 / 1000 / 111.32, lon = base.lon + du * 2 / 1000 / (111.32 * Math.cos(base.lat * Math.PI / 180));
+    return { name: "Dyski", place: "Cornwall", lat, lon, shift: [du, dv], base };
+  }
+  const WHEN = "2027-01-04T12:00:00Z";          // the first pairing day
+  const SCALE = 3;                              // PNG is 3000 x 2121, sharp in print up to about A4
+  const SITE = (C.SITE_URL || "https://soundmaps.dyski.co/").replace(/\/?$/, "/");
+  let list = [], pngs = {}, stopping = false, fontCss = "";
+
+  async function apiGet(params) {
+    const u = new URL(C.API_URL); Object.entries(params).forEach(([k, v]) => u.searchParams.set(k, v));
+    return (await fetch(u)).json();
+  }
+  function apiPost(body) {
+    return fetch(C.API_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(body) });
+  }
+  const cache = {};
+  async function placeData(p) {
+    const key = placeKey(p.lat, p.lon);
+    if (cache[key]) return JSON.parse(JSON.stringify(cache[key]));
+    let data = null;
+    if (C.API_URL) { try { const r = await apiGet({ action: "place", key }); data = r.data || null; } catch (e) {} }
+    if (!data) {
+      data = await fetchPlaceData(p.place, +(+p.lat).toFixed(3), +(+p.lon).toFixed(3));
+      if (C.API_URL) apiPost({ action: "saveplace", key, data }).catch(() => {});
+    }
+    cache[key] = data;
+    return JSON.parse(JSON.stringify(data));
+  }
+
+  /* the U001 font has to travel inside the SVG, or the PNG falls back to Helvetica */
+  async function loadFonts() {
+    const b64 = async url => { const buf = await (await fetch(url)).arrayBuffer(); let s = "", a = new Uint8Array(buf); for (let i = 0; i < a.length; i += 32768) s += String.fromCharCode.apply(null, a.subarray(i, i + 32768)); return btoa(s); };
+    const [reg, bol] = await Promise.all([b64("fonts/u001-reg.woff2"), b64("fonts/u001-bol.woff2")]);
+    fontCss = `@font-face{font-family:"U001";src:url(data:font/woff2;base64,${reg}) format("woff2");font-weight:100 499}@font-face{font-family:"U001";src:url(data:font/woff2;base64,${bol}) format("woff2");font-weight:500 900}`;
+  }
+  function svgToPng(svg) {
+    const withFont = svg.replace(/^<svg([^>]*)>/, `<svg$1 width="${1000 * SCALE}" height="${707 * SCALE}"><style>${fontCss}</style>`);
+    return new Promise((res, rej) => {
+      const img = new Image();
+      img.onload = () => {
+        const cv = document.createElement("canvas"); cv.width = 1000 * SCALE; cv.height = 707 * SCALE;
+        const cx = cv.getContext("2d"); cx.fillStyle = "#fff"; cx.fillRect(0, 0, cv.width, cv.height); cx.drawImage(img, 0, 0, cv.width, cv.height);
+        cv.toBlob(b => b ? res(b) : rej(new Error("no image")), "image/png");
+      };
+      img.onerror = () => rej(new Error("SVG did not render"));
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(withFont);
+    });
+  }
+
+  function row(it, i) {
+    return `<tr id="r${i}"><td>${esc(it.name)}</td><td>${esc(it.city)}</td><td class="st" id="s${i}">Waiting</td><td class="th" id="t${i}"></td></tr>`;
+  }
+  const status = (i, text, cls) => { const el = $("s" + i); el.textContent = text; el.className = "st" + (cls ? " " + cls : ""); };
+  const fileName = it => `${it.slug}.png`;
+
+  async function drawOne(it, i) {
+    status(i, "Drawing");
+    const A = { name: it.name, place: it.city, lat: it.lat, lon: it.lon }, B = cornwallFor(it);
+    const [DA, DB] = await Promise.all([placeData(A), placeData({ place: "Cornwall", lat: B.base.lat, lon: B.base.lon })]);
+    const sc = makeScore(A, B, DA, DB, WHEN, "s" + i);
+    const blob = await svgToPng(sc.svg);
+    pngs[i] = blob;
+    const url = URL.createObjectURL(blob);
+    $("t" + i).innerHTML = `<a href="${url}" download="${fileName(it)}"><img src="${url}" alt="${esc(it.city)} to Cornwall"></a>`;
+    status(i, `Done · ${Math.round(sc.km).toLocaleString("en-GB")} km`, "ok");
+  }
+
+  function summary() {
+    const n = Object.keys(pngs).length;
+    $("summary").textContent = `${n} of ${list.length} drawn`;
+    $("zip").disabled = !n;
+  }
+
+  async function runAll() {
+    stopping = false; $("run").disabled = true; $("stop").disabled = false;
+    if (!L50) { const t = await fetch("data/land-50m.json").then(r => r.json()); L50 = fixWinding(topojson.feature(t, t.objects.land)); }
+    if (!fontCss) await loadFonts();
+    for (let i = 0; i < list.length && !stopping; i++) {
+      if (pngs[i]) continue;
+      try { await drawOne(list[i], i); }
+      catch (e) { status(i, "Could not draw: " + (e.message || e) + ". Press Draw all to retry", "err"); }
+      summary();
+    }
+    $("run").disabled = false; $("stop").disabled = true;
+  }
+
+  /* a small zip writer (stored, not compressed: PNGs are already compressed) */
+  const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = a => { let c = 0xFFFFFFFF; for (let i = 0; i < a.length; i++) c = CRC[(c ^ a[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+  async function makeZip(files) {
+    const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+    for (const f of files) {
+      const data = new Uint8Array(await f.blob.arrayBuffer()), name = enc.encode(f.name), crc = crc32(data);
+      const h = new DataView(new ArrayBuffer(30));
+      h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(8, 0, true);
+      h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true); h.setUint16(26, name.length, true);
+      parts.push(h, name, data);
+      const c = new DataView(new ArrayBuffer(46));
+      c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true);
+      c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, name.length, true); c.setUint32(42, off, true);
+      central.push(c, name);
+      off += 30 + name.length + data.length;
+    }
+    const csize = central.reduce((s, p) => s + p.byteLength, 0), e = new DataView(new ArrayBuffer(22));
+    e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, csize, true); e.setUint32(16, off, true);
+    return new Blob([...parts, ...central, e], { type: "application/zip" });
+  }
+
+  async function init() {
+    list = await fetch("data/institutions.json").then(r => r.json());
+    const only = new URLSearchParams(location.search).get("only");   // e.g. ?only=falmouth to test one
+    if (only) list = list.filter(it => it.slug.includes(only));
+    const start = +new URLSearchParams(location.search).get("start") || 0;   // e.g. ?start=126 to draw only places added later
+    if (start) list = list.slice(start);
+    $("rows").innerHTML = list.map(row).join("");
+    $("links").value = list.map(it => `${SITE}scores/${fileName(it)}`).join("\n");
+    summary();
+    $("run").onclick = runAll;
+    $("stop").onclick = () => { stopping = true; $("stop").disabled = true; };
+    $("zip").onclick = async () => {
+      const files = Object.keys(pngs).map(i => ({ name: fileName(list[i]), blob: pngs[i] }));
+      const a = document.createElement("a"); a.href = URL.createObjectURL(await makeZip(files)); a.download = "sound-maps-scores.zip"; a.click();
+    };
+  }
+  init();
+})();
+</script>
+</body>
+</html>

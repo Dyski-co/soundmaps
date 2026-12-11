@@ -1,0 +1,57 @@
+name: China scores
+# When a pair with someone in mainland China is added to .github/china-scores/pairs.json, draws their score from
+# the live score page (which can't load in China), makes a plain page for it at soundmaps.dyski.co/c/<page>.html,
+# and publishes only those files. Runs only in the private repo.
+on:
+  workflow_dispatch:
+    inputs:
+      test_token:
+        description: "Test only: draw this pair's score to a downloadable artifact, publish nothing"
+        required: false
+  push:
+    branches: [main]
+    paths: [".github/china-scores/pairs.json"]
+concurrency:
+  group: china-scores
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  pages:
+    if: github.repository == 'Dyski-co/soundmaps-source'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright pytest && python -m playwright install --with-deps chromium
+      - run: python -m pytest .github/china-scores -q
+      - name: Test drawing (nothing kept or published)
+        if: inputs.test_token != ''
+        run: python .github/china-scores/make.py test "${{ inputs.test_token }}" /tmp/china-test
+      - if: inputs.test_token != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: china-test
+          path: /tmp/china-test/c
+      - name: Draw the new pages
+        if: inputs.test_token == ''
+        run: python .github/china-scores/make.py draw
+      - name: Keep them in the private repo
+        if: inputs.test_token == ''
+        run: |
+          git config user.name "Dyski"
+          git config user.email "hello@dyski.co"
+          mkdir -p c && git add -A c
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -q -m "China score pages"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Publish them
+        if: inputs.test_token == ''
+        run: python .github/china-scores/publish_scores.py
+        env:
+          PUBLIC_TOKEN: ${{ secrets.PUBLIC_TOKEN }}

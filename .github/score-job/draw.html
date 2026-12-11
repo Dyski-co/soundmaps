@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Score job</title></head>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="../../js/config.js"></script>
+<script src="../../js/score.js"></script>
+<script src="../../js/placedata.js"></script>
+<script>
+/* Used only by the hourly score job (GitHub Actions): draws each place in queue.json, paired with Cornwall,
+   exactly as scores.html does, and leaves each PNG in window.__out for the job to save. */
+(function () {
+  const C = window.SOUNDMAPS;
+  const CORNWALL = [{ lat: 50.115, lon: -5.539 }, { lat: 50.098, lon: -5.156 }];
+  function cornwallFor(it) {
+    const r = rng(hashStr("cornwall|" + it.slug)), base = CORNWALL[r() < .5 ? 0 : 1];
+    const du = Math.round((r() * 2 - 1) * 120), dv = Math.round((r() * 2 - 1) * 120);   /* map units: 1000 across 2 km */
+    const lat = base.lat - dv * 2 / 1000 / 111.32, lon = base.lon + du * 2 / 1000 / (111.32 * Math.cos(base.lat * Math.PI / 180));
+    return { name: "Dyski", place: "Cornwall", lat, lon, shift: [du, dv], base };
+  }
+  const WHEN = "2027-01-04T12:00:00Z";          // the first pairing day
+  const SCALE = 3;                              // PNG is 3000 x 2121, sharp in print up to about A4
+  const SITE = (C.SITE_URL || "https://soundmaps.dyski.co/").replace(/\/?$/, "/");
+  let list = [], pngs = {}, stopping = false, fontCss = "";
+
+  async function apiGet(params) {
+    const u = new URL(C.API_URL); Object.entries(params).forEach(([k, v]) => u.searchParams.set(k, v));
+    return (await fetch(u)).json();
+  }
+  function apiPost(body) {
+    return fetch(C.API_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(body) });
+  }
+  const cache = {};
+  async function placeData(p) {
+    const key = placeKey(p.lat, p.lon);
+    if (cache[key]) return JSON.parse(JSON.stringify(cache[key]));
+    let data = null;
+    if (C.API_URL) { try { const r = await apiGet({ action: "place", key }); data = r.data || null; } catch (e) {} }
+    if (!data) {
+      data = await fetchPlaceData(p.place, +(+p.lat).toFixed(3), +(+p.lon).toFixed(3));
+      if (C.API_URL) apiPost({ action: "saveplace", key, data }).catch(() => {});
+    }
+    cache[key] = data;
+    return JSON.parse(JSON.stringify(data));
+  }
+
+  /* the U001 font has to travel inside the SVG, or the PNG falls back to Helvetica */
+  async function loadFonts() {
+    const b64 = async url => { const buf = await (await fetch(url)).arrayBuffer(); let s = "", a = new Uint8Array(buf); for (let i = 0; i < a.length; i += 32768) s += String.fromCharCode.apply(null, a.subarray(i, i + 32768)); return btoa(s); };
+    const [reg, bol] = await Promise.all([b64("../../fonts/u001-reg.woff2"), b64("../../fonts/u001-bol.woff2")]);
+    fontCss = `@font-face{font-family:"U001";src:url(data:font/woff2;base64,${reg}) format("woff2");font-weight:100 499}@font-face{font-family:"U001";src:url(data:font/woff2;base64,${bol}) format("woff2");font-weight:500 900}`;
+  }
+  function svgToPng(svg) {
+    const withFont = svg.replace(/^<svg([^>]*)>/, `<svg$1 width="${1000 * SCALE}" height="${707 * SCALE}"><style>${fontCss}</style>`);
+    return new Promise((res, rej) => {
+      const img = new Image();
+      img.onload = () => {
+        const cv = document.createElement("canvas"); cv.width = 1000 * SCALE; cv.height = 707 * SCALE;
+        const cx = cv.getContext("2d"); cx.fillStyle = "#fff"; cx.fillRect(0, 0, cv.width, cv.height); cx.drawImage(img, 0, 0, cv.width, cv.height);
+        cv.toBlob(b => b ? res(b) : rej(new Error("no image")), "image/png");
+      };
+      img.onerror = () => rej(new Error("SVG did not render"));
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(withFont);
+    });
+  }
+
+
+  window.__out = {}; window.__err = {}; window.__done = false;
+  const toB64 = blob => new Promise(r => { const f = new FileReader(); f.onload = () => r(String(f.result).split(",")[1]); f.readAsDataURL(blob); });
+  (async () => {
+    try {
+      const list = await fetch("queue.json?" + Date.now()).then(r => r.json());
+      const t = await fetch("../../data/land-50m.json").then(r => r.json()); L50 = fixWinding(topojson.feature(t, t.objects.land));
+      await loadFonts();
+      for (const it of list) {
+        try {
+          const A = { name: it.name, place: it.city, lat: it.lat, lon: it.lon }, B = cornwallFor(it);
+          const [DA, DB] = await Promise.all([placeData(A), placeData({ place: "Cornwall", lat: B.base.lat, lon: B.base.lon })]);
+          const sc = makeScore(A, B, DA, DB, WHEN, "s" + it.slug.replace(/[^a-z0-9]/g, ""));
+          window.__out[it.slug] = await toB64(await svgToPng(sc.svg));
+        } catch (e) { window.__err[it.slug] = String(e && e.message || e); }
+      }
+    } catch (e) { window.__err._ = String(e && e.message || e); }
+    window.__done = true;
+  })();
+})();
+</script>
+</body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sound Maps | Duets, Workshop System edition</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/icon.svg">
+<style>
+/* VOICE: plain, warm, Dyski's approved wording, Tom's own words for the Workshop System
+   IDEA: the Workshop System front panel: black face, white legends, gold maker's lettering, red LEDs
+   PICTURE: an example score on black, gold for one place, red for the other
+   COLOUR and TYPE: panel black, bone white, gold #c9a45c, LED red #e22826; U001 as on the Sound Maps site
+   LAYOUT: one 820px column inside a black frame with a gold hairline, like a module edge */
+@font-face{font-family:"U001";src:url(fonts/u001-reg.woff2) format("woff2");font-weight:100 499;font-style:normal;font-display:swap}
+@font-face{font-family:"U001";src:url(fonts/u001-ita.woff2) format("woff2");font-weight:100 499;font-style:italic;font-display:swap}
+@font-face{font-family:"U001";src:url(fonts/u001-bol.woff2) format("woff2");font-weight:500 900;font-style:normal;font-display:swap}
+@font-face{font-family:"U001";src:url(fonts/u001-bolita.woff2) format("woff2");font-weight:500 900;font-style:italic;font-display:swap}
+:root{color-scheme:dark;--bg:#151515;--frame:#0a0a0a;--ink:#f2f0ea;--mute:#9b9a96;--rule:#3a3936;--gold:#c9a45c;--red:#e22826}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "U001",Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}a:hover{color:var(--gold)}
+.muted{color:var(--mute)}.small{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.frame{min-height:100vh}
+.face{background:var(--bg);min-height:100vh}
+.al{max-width:820px;margin:0 auto;padding:clamp(22px,5vw,56px) clamp(16px,4vw,40px) 40px}
+.kick{font-size:14px;color:var(--gold);margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.led{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 8px 2px rgba(226,40,38,.55);animation:blink 2.4s ease-in-out infinite;flex:none}
+@keyframes blink{0%,70%,100%{opacity:1}80%{opacity:.25}}
+h1{margin:0 0 4px;font-size:25px;line-height:1.45;font-weight:600}
+h1 .sep{color:var(--mute);font-weight:300}
+.sub{margin:0 0 18px;font-size:25px;line-height:1.45;font-weight:300;color:var(--gold)}
+.letter p{max-width:640px;font-size:20px;line-height:1.45}
+.sheet{margin:22px 0 10px;border:1px solid var(--rule);position:relative}
+.sheet img{display:block;width:100%;height:auto}
+.tag{position:absolute;left:10px;top:10px;font-size:13px;color:var(--mute);border:1px dashed var(--mute);padding:3px 8px;background:rgba(17,17,17,.85)}
+.cta{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;background:var(--ink);color:#111;text-decoration:none;font-weight:600}
+.cta:hover{background:var(--red);color:#fff}
+</style>
+<div class="frame"><div class="face">
+<main class="al">
+  <p class="kick"><span class="led" aria-hidden="true"></span>Dyski with Music Thing Modular</p>
+  <h1><i>Sound Maps</i> <span class="sep">|</span> <i>Duets</i></h1>
+  <p class="sub">Workshop System edition</p>
+  <div class="letter">
+    <p>Two people, two places, one graphic score. This edition is for people who have a Workshop System. Sign up and we'll pair you at random with another Workshop System owner somewhere else in the world. You'll both get a score drawn from maps of your two places, and make a piece from it together.</p>
+    <p>It's free, and it can take as little or as much time as you like.</p>
+  </div>
+  <p><a class="cta" href="#takepart">Sign up</a></p>
+
+  <div class="sheet"><img src="images/workshop-system-edition-test-score.jpg" alt="Example graphic score: a map of Toronto Island in gold and a map of Port Navas in red, split along a diagonal, with circles, staves and dotted lines marked over the land" width="1306" height="924"><span class="tag">Example</span></div>
+  <p class="muted small">You'll get a graphic score unique to your pair, drawn from maps of where you each are.</p>
+
+<style>
+h2{font-size:25px;font-weight:400;line-height:1.45;margin:52px 0 10px;padding-top:26px;border-top:1px solid var(--gold)}
+h3{font-weight:600;font-size:16px;margin:0 0 10px}
+.prose p{max-width:640px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:16px 0;max-width:640px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--rule)}
+.steps li::before{content:counter(s);color:var(--gold)}
+.steps li:last-child{border-bottom:1px solid var(--rule)}
+q{quotes:"\201C" "\201D"}
+</style>
+  <h2>Where it comes from</h2>
+  <div class="prose">
+    <p>Sound Maps started as a Dyski residency run by Tom Whitwell of Music Thing Modular and Dion Star of Dyski. It was inspired by a shared interest in graphic scores, and by Tom's 2016 project <a href="https://medium.com/music-thing-modular-notes/how-i-recorded-an-album-in-an-evening-with-a-lunchbox-modular-and-a-python-script-443ca08f34da">"How I recorded an album in an evening with a lunchbox modular and a python script"</a>. Sound Maps took that idea and expanded it into a week, with a group of people.</p>
+    <p>The first Sound Maps ran in April 2024. Over a week, small groups each took a graphic score and recorded original music from it. Tom designed the Music Thing Modular Workshop System for that week, and its first prototypes were played there.</p>
+    <p>We've run it three times: on the Helford River in Cornwall in 2024 and 2025, and on Toronto Island in 2026. Each one became an album.</p>
+    <p>Duets works the same way at a distance. The score is drawn from two maps: one of where you are, and one of where your partner is, someone you may never have met, somewhere else in the world.</p>
+  </div>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>Sign up with your name, email and where you'll be making the music.</li>
+    <li>On pairing day we pair everyone at random and email each pair a link to their score.</li>
+    <li>Get in touch with each other however suits you both: email, messages or a video call. You may be a few hours apart, so agree when you'll each reply.</li>
+    <li>Before you make anything, talk about the score. What do you each see in it, how will you read it, and who does what? Then agree a rough plan: how long the piece will be, how you'll swap files, and when you want to finish.</li>
+    <li>The score is a starting point, not a rule. Print it, cut it up, draw on it, collage it, add to it or ignore parts of it. If you change it, keep a photo.</li>
+    <li>Make the piece on your Workshop Systems, then send it in from your score page.</li>
+    <li>Your line appears on the map.</li>
+  </ol>
+  <p class="muted small">A week after you're paired we'll check in. If your partner goes quiet, we'll pair you with someone new.</p>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.panel{--c:rgba(201,164,92,.32);border:1px solid var(--c);background:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 7px);padding:14px 14px 8px;display:flex;flex-direction:column}
+.panel.o{--c:rgba(226,40,38,.38);background:repeating-linear-gradient(-45deg,var(--c) 0 1px,transparent 1px 7px)}
+.plan{list-style:none;padding:0;margin:0}
+.plan li{background:var(--bg);border:1px solid var(--c);padding:8px 10px;margin:0 0 6px}
+.plan b{font-weight:600;display:block}
+.panel .more{margin:auto 0 6px;padding-top:6px;font-size:14px}
+</style>
+  <h2>Reading a graphic score</h2>
+  <div class="prose">
+    <p>There isn't a correct way to read it. People have drawn music for over a thousand years, and since the 1950s many composers have used drawn scores to leave more of the decisions to the people playing. A few ideas if you're not sure where to start:</p>
+  </div>
+  <div class="two">
+    <div class="panel">
+      <ul class="plan">
+        <li><b>Time</b>Read it left to right, or along the long line from one of you to the other.</li>
+        <li><b>Place</b>Go to where the marks land on your map and record there.</li>
+        <li><b>Rules</b>Decide what each mark means, for example a circle is a held note and a stave is a melody. You can agree these together or each have your own.</li>
+      </ul>
+    </div>
+    <div class="panel o">
+      <ul class="plan">
+        <li><b>Numbers</b>The ticks on the clock circle show the time where you are, and the size of the circle shows your hours of daylight. You could use these for tempo, length or tuning.</li>
+        <li><b>Halves</b>Each take your own half of the sheet and send recordings back and forth, or both work on all of it.</li>
+        <li><b>Leaving things out</b>You don't have to use everything on the sheet.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Why collaborate</h2>
+  <div class="prose">
+    <p>Working with someone you don't know changes how you work. You can't fall back on your usual way of starting, and you have to listen to what the other person sends back. Having a score helps, because you're both responding to the same thing.</p>
+    <p>Try to meet somewhere new, rather than falling back on how either of you usually works. And if you both make long drones, that's fine too. Anything goes.</p>
+  </div>
+
+  <h2>Your music</h2>
+  <div class="prose">
+    <p>You both keep full ownership of your piece. By sending it in, you give Dyski permission to share it on this site and on our channels. You're free to release your piece anywhere else too.</p>
+  </div>
+
+<style>
+fieldset{border:0;padding:0;margin:0}
+input,select{font:inherit;font-size:16px;width:100%;padding:10px;border:1px solid var(--ink);border-radius:0;margin-bottom:12px;background:#0e0e0e;color:var(--ink)}
+input::placeholder{color:#6d6c69}
+label{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
+.row{display:flex;align-items:stretch;margin:0 0 4px}
+.row input{margin:0;min-height:48px;flex:1}
+button{font:inherit;font-size:16px;min-height:44px;padding:8px 16px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:0}
+.row button{flex:none;min-height:48px;min-width:96px;border-left:0;background:var(--ink);color:#111;font-weight:600}
+.row button:hover,button.primary:hover{background:var(--red);border-color:var(--red);color:#fff}
+button.primary{background:var(--ink);color:#111}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+label.check{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:14px;margin:6px 0 16px}
+label.check input{width:auto;flex:none;margin:3px 0 0;accent-color:var(--red)}
+form{max-width:640px}
+#msg{min-height:1.45em}
+</style>
+  <h2 id="takepart">Take part</h2>
+  <div class="prose">
+    <p>It's free and open to anyone with a Workshop System. You don't need to read music or have released anything before. On pairing day we pair everyone, and you'll get a private link to your score and the email address of the person you've been paired with.</p>
+  </div>
+  <form id="f">
+    <label for="n">Name</label><input id="n" maxlength="60" autocomplete="name">
+    <label for="e">Email</label><input id="e" type="email" maxlength="120" autocomplete="email">
+    <label for="s">Website or social handle (optional)</label><input id="s" maxlength="120">
+    <p class="muted small">We'll add it to your credits and tag you when we share your piece. It's only shown once your piece is published.</p>
+    <label for="q">Where will you make the music?</label>
+    <div class="row"><input id="q" placeholder="Town or city"><button type="button">Find</button></div>
+    <p class="muted small">Choose the place you'll be making from, even if that's not where you live. Type the town, press Find, then pick it from the list.</p>
+    <label for="p">Place name as it will appear</label><input id="p" maxlength="80" placeholder="Chosen from the search">
+    <p class="muted small">We only keep your location to within about 1 km, so your exact spot is never stored or shown.</p>
+    <label class="check"><input type="checkbox"> I have a Workshop System</label>
+    <label class="check"><input type="checkbox"> I'm 18 or over</label>
+    <label class="check"><input type="checkbox"> Keep me posted about Dyski: residencies, workshops and what comes next (the Dyski mailing list, a few emails a year)</label>
+    <label class="check"><input type="checkbox"> I'm happy for my name and email to be shared with the person I'm paired with. If we finish a piece, I agree that our names, places and piece can appear on this site.</label>
+    <button class="primary" type="submit">Sign up</button>
+    <p id="msg" class="muted" aria-live="polite"></p>
+  </form>
+  <p class="muted small">We use your details only to run Sound Maps Duets, and to send Dyski news if you ticked the box. Questions to hello@dyski.co.</p>
+
+  <h2>Dyski</h2>
+  <div class="prose">
+    <p>Pronounced [ˈdɪski], a Cornish verb meaning to <i>learn</i>, or to <i>teach</i>. All our residencies are built around people making things together, usually with a simple set of rules to work within. Sound Maps | Duets brings that to wherever you are. <a href="https://dyski.co/">dyski.co</a></p>
+  </div>
+
+<style>
+.foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute)}
+.foot .logos{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:0}
+.foot .mk{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.foot .mk:hover{color:var(--gold)}
+.foot .d{width:22px;height:22px;display:block}
+.foot .mtm{height:16px;width:auto;display:block}
+</style>
+  <div class="foot">
+    <p class="logos">
+      <a class="mk" href="https://dyski.co/"><svg class="d" viewBox="0 0 512 512" aria-hidden="true"><path d="M62 61H255A194 194 0 0 1 255 449H62Z" fill="currentColor"/></svg>Dyski</a>
+      <span>with</span>
+      <a class="mk" href="https://www.musicthing.co.uk/"><svg class="mtm" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Music Thing Modular" viewBox="0 -1 736.137 92.6" fill="currentColor"><path d="M0,0H23.337l8.348,47.84h.19L39.938,0H62.99V72.826h-14.8V16.112H48L37.662,72.826H25.329L14.42,16.112h-.19V72.826H0Z"/><path d="M107.982,72.826h-14.8V66.3h-.19a13.057,13.057,0,0,1-12.332,7.957c-8.728,0-13.376-4.692-13.376-15.3V17.642H82.653V55.281c0,3.979,1.613,6.325,4.459,6.325,2.941,0,5.5-2.448,5.5-7.854V17.642h15.368Z"/><path d="M125.15,55.281a16.814,16.814,0,0,0,1.044,6.223,4.937,4.937,0,0,0,4.743,2.55c3.6,0,5.5-2.448,5.5-5.61,0-2.55-1.138-5-5.882-6.733-12.617-4.59-18.688-7.242-18.688-18.87,0-11.017,7.21-16.627,19.542-16.627C145.83,16.214,150,23.762,150,31.719v1.836h-13.66V32.534c0-4.794-1.8-6.12-5.028-6.12-4.079,0-5.218,2.143-5.218,5.1,0,9.792,24.57,3.264,24.57,24.684,0,11.12-6.925,18.056-19.636,18.056-13.756,0-19.542-5.509-19.542-16.525V55.281Z"/><path d="M154.271-.821h15.368V11.827H154.271Zm0,18.463h15.368V72.826H154.271Z"/><path d="M200.847,38.451c0-8.058-1.707-11.424-5.786-11.424-5.123,0-5.787,6.936-5.787,18.258,0,12.445.664,18.158,5.787,18.158,4.554,0,5.6-3.367,5.786-13.057h14.23c-.095,17.034-6.356,23.869-20.3,23.869-19.352,0-20.869-14.587-20.869-31.01,0-15.5,4.173-27.031,20.869-27.031,16.127,0,20.3,9.078,20.3,22.237Z"/><path d="M237.272,13.867h-14.23V0h44.4V13.867H253.209V72.826H237.272Z"/><path d="M270.471,0H285.84V23.66h.19c2.466-5.406,6.545-7.446,11.763-7.446,8.728,0,13.376,4.692,13.376,15.3V72.826H295.8V35.187c0-3.979-1.613-6.325-4.459-6.325-2.94,0-5.5,2.449-5.5,7.855V72.826H270.471Z"/><path d="M317.049-.821h15.368V11.827H317.049Zm0,18.463h15.368V72.826H317.049Z"/><path d="M338.3,17.642h14.8V24.17h.19a13.058,13.058,0,0,1,12.332-7.956c8.728,0,13.376,4.692,13.376,15.3V72.826H363.626V35.187c0-3.979-1.613-6.325-4.459-6.325-2.94,0-5.5,2.449-5.5,7.855V72.826H338.3Z"/><path d="M409.918,17.642h14.23V70.889c0,12.444-5.123,20.707-21.345,20.707-14.894,0-19.258-7.039-19.258-15.3h14.231a5.477,5.477,0,0,0,1.612,3.366,6.1,6.1,0,0,0,3.8,1.122c5.122,0,6.166-3.57,6.166-14.077V63.34h-.191c-2.086,6.324-6.924,8.16-12.142,8.16-11.1,0-14.419-11.832-14.419-27.031,0-13.057,1.612-28.255,14.988-28.255,6.926,0,10.341,3.876,12.143,8.874h.19Zm-6.356,41.822c4.174,0,5.787-3.265,5.787-15.709,0-10.1-1.139-14.893-5.6-14.893-5.027,0-5.786,6.325-5.786,15.4C397.965,55.792,399.388,59.464,403.562,59.464Z"/><path d="M440.936,0h23.337l8.347,47.84h.19L480.873,0h23.052V72.826h-14.8V16.112h-.189L478.6,72.826H466.265l-10.91-56.714h-.19V72.826H440.936Z"/><path d="M507.242,45.387c0-16.525,3.415-29.173,21.155-29.173,18.783,0,21.155,12.343,21.155,28.867S546.136,74.255,528.4,74.255C509.614,74.255,507.242,61.912,507.242,45.387Zm21.249-18.36c-4.552,0-5.88,4.794-5.88,18.156,0,13.465,1.328,18.26,5.88,18.26,4.744,0,5.693-4.591,5.693-18.158C534.184,31.616,533.235,27.027,528.491,27.027Z"/><path d="M579.811,66.094h-.191a10.94,10.94,0,0,1-11.1,8.161c-10.34,0-15.843-7.957-15.843-28.561,0-17.137,2.277-29.48,14.894-29.48,4.269,0,8.917,1.53,11.479,7.446h.189V0H594.61V72.826h-14.8ZM573.929,28.25c-5.6,0-5.882,6.631-5.882,16.627,0,8.875.191,17.341,5.977,17.341,4.553,0,5.5-5.916,5.5-16.627C579.526,35.8,579.147,28.25,573.929,28.25Z"/><path d="M638.72,72.826h-14.8V66.3h-.19A13.057,13.057,0,0,1,611.4,74.255c-8.728,0-13.376-4.692-13.376-15.3V17.642h15.368V55.281c0,3.979,1.612,6.325,4.459,6.325,2.94,0,5.5-2.448,5.5-7.854V17.642H638.72Z"/><path d="M642.8,0h15.368V72.826H642.8Z"/><path d="M662.338,34.574c.1-7.547,2.182-12.138,5.786-14.79s7.969-3.57,14.325-3.57c12.617,0,18.214,4.692,18.214,16.32V60.892c0,4.182,0,9.486,1.8,11.934h-14.8a27.381,27.381,0,0,1-.853-6.324h-.19a12.957,12.957,0,0,1-12.048,7.753c-8.632,0-13.66-4.9-13.66-16.831,0-6.427,2.466-11.833,6.261-14.077s9.486-3.264,13.755-4.488c4.648-1.327,5.5-2.142,5.5-6.325,0-3.366-1.423-5.507-4.839-5.507-4.269,0-5.5,2.753-5.6,7.547ZM680.172,62.83c3.226,0,6.166-2.04,6.166-7.549,0-4.589.1-7.446.1-9.69-4.839,2.754-6.926,2.856-8.349,4.08-1.612,1.326-2.371,3.061-2.371,6.121C675.714,60.178,677.326,62.83,680.172,62.83Z"/><path d="M706.352,17.642h14.8V25.4h.19c1.992-4.9,5.881-9.181,12.332-9.181a10.865,10.865,0,0,1,2.466.2V31.923a20.116,20.116,0,0,0-4.269-.408c-6.166,0-10.15,2.754-10.15,10V72.826H706.352Z"/></svg></a>
+    </p>
+    <span>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, heights from Terrain Tiles</span>
+  </div>
+</main>
+</div></div>
+<script>
+{
+  const f=document.getElementById('f'),m=document.getElementById('msg');
+  f.addEventListener('submit',e=>{e.preventDefault();m.textContent='Sign up for this edition isn't open yet.';});
+}
+</script>
+</body>
+</html>

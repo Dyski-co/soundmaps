@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sound Maps | Duets, {{ page.edition | default: page.partner }} edition</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/icon.svg">
+<style>
+/* Sound Maps | Duets partner edition. One template for every partner; each page only sets its front matter.
+   Fixed: U001, one 820px column, square black buttons, hatched boxes, the steps, reading ideas, rights, form, Dyski.
+   Per partner: name, logo, one accent colour (hatching, headings rules, one half of the score), a second colour
+   (the other half of the score), who can take part, a line on how they make the piece, and an "about" in their own published words. */
+@font-face{font-family:"U001";src:url(/fonts/u001-reg.woff2) format("woff2");font-weight:100 499;font-style:normal;font-display:swap}
+@font-face{font-family:"U001";src:url(/fonts/u001-ita.woff2) format("woff2");font-weight:100 499;font-style:italic;font-display:swap}
+@font-face{font-family:"U001";src:url(/fonts/u001-bol.woff2) format("woff2");font-weight:500 900;font-style:normal;font-display:swap}
+@font-face{font-family:"U001";src:url(/fonts/u001-bolita.woff2) format("woff2");font-weight:500 900;font-style:italic;font-display:swap}
+:root{--bg:#fff;--ink:#181716;--mute:#76726e;--rule:#e4e2de;--a:{{ page.accent }};--a20:{{ page.accent_soft }};--b:{{ page.second }}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.5 "U001",Helvetica,Arial,sans-serif;letter-spacing:.02em;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--a);text-underline-offset:3px}a:hover{color:var(--a)}
+.muted{color:var(--mute)}.small{font-size:14px}
+.al{max-width:820px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header.al{padding-top:clamp(22px,5vw,48px)}
+.hatch{--c:var(--a20);border:1px solid var(--c);background:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 7px)}
+.hatch.r{--c:rgba(24,23,22,.14);background:repeating-linear-gradient(-45deg,var(--c) 0 1px,transparent 1px 7px)}
+.intro{padding:clamp(18px,4vw,32px)}
+.logos{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:0 0 26px;font-size:14px}
+.logos .mk{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.logos .d{width:22px;height:22px;display:block}
+.logos .with{color:var(--mute)}
+.logos img{display:block;height:{{ page.logo_height | default: 26 }}px;width:auto}
+h1{margin:0 0 6px;font-size:clamp(28px,5vw,40px);line-height:1.2;font-weight:300;letter-spacing:.02em}
+h1 .sep{color:var(--a)}
+.sub{margin:0 0 22px;font-size:clamp(18px,3vw,22px);line-height:1.4;font-weight:300}
+.letter p{max-width:640px;font-size:20px;line-height:1.5}
+.cta{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+.cta:hover{background:var(--a);border-color:var(--a);color:#fff}
+main.al{padding-top:28px;padding-bottom:40px}
+.sheet{margin:6px 0 10px;border:1px solid var(--rule);position:relative}
+.sheet img{display:block;width:100%;height:auto}
+.tag{position:absolute;left:10px;top:10px;font-size:13px;color:var(--mute);border:1px dashed var(--mute);padding:3px 8px;background:rgba(255,255,255,.9)}
+h2{font-size:25px;font-weight:300;line-height:1.4;margin:52px 0 10px;padding-top:26px;border-top:1px solid var(--a)}
+.prose p{max-width:640px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:16px 0;max-width:640px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--rule)}
+.steps li::before{content:counter(s);color:var(--a)}
+.steps li:last-child{border-bottom:1px solid var(--rule)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.panel{padding:14px 14px 8px}
+.plan{list-style:none;padding:0;margin:0}
+.plan li{background:#fff;border:1px solid var(--c);padding:8px 10px;margin:0 0 6px}
+.plan b{font-weight:500;display:block;color:var(--a)}
+input{font:inherit;font-size:16px;width:100%;padding:10px;border:1px solid var(--ink);border-radius:0;margin-bottom:12px;background:#fff;color:var(--ink)}
+input::placeholder{color:#a59f9a}
+label{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
+.row{display:flex;align-items:stretch;margin:0 0 4px}
+.row input{margin:0;min-height:48px;flex:1}
+button{font:inherit;font-size:16px;min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:0;background:var(--ink);color:#fff;cursor:pointer;font-weight:600}
+button:hover{background:var(--a);border-color:var(--a)}
+.row button{flex:none;min-height:48px;min-width:96px;border-left:0}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+label.check{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:14px;margin:6px 0 16px}
+label.check input{width:auto;flex:none;margin:3px 0 0;accent-color:var(--a)}
+form{max-width:640px}
+#msg{min-height:1.5em}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 14px}
+@media (max-width:760px){.pick{grid-template-columns:minmax(0,1fr)}}
+.results{list-style:none;padding:0;margin:0}
+.results li{font-size:14px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.results button{all:unset;cursor:pointer;display:block;width:100%}.results button:hover{color:var(--a)}
+.chosen{display:flex;align-items:center;gap:12px;border:1px solid var(--rule);padding:10px 12px;margin:0;min-height:48px}
+.chosen .sw{width:14px;height:14px;border-radius:50%;flex:none}.chosen .sw.a{background:var(--a)}.chosen .sw.b{background:var(--b)}
+.chosen .nm{flex:1;font-size:18px}
+.chosen[hidden],#try [hidden]{display:none}
+.linkish{all:unset;cursor:pointer;font-size:14px;color:var(--mute);text-decoration:underline}
+#tsheet svg{display:block;width:100%;height:auto}
+.loading{padding:120px 16px;text-align:center;color:var(--mute)}
+.foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute)}
+.foot .logos{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+{%- capture logos -%}
+<p class="logos">
+  <a class="mk" href="https://dyski.co/"><svg class="d" viewBox="0 0 512 512" aria-hidden="true"><path d="M62 61H255A194 194 0 0 1 255 449H62Z" fill="currentColor"/></svg>Dyski</a>
+  <span class="with">with</span>
+  <a class="mk" href="{{ page.partner_url }}"><img src="{{ page.logo }}" alt="{% if page.logo_is_name %}{{ page.partner }}{% endif %}">{% unless page.logo_is_name %}{{ page.partner }}{% endunless %}</a>
+</p>
+{%- endcapture -%}
+<header class="al">
+  <div class="hatch intro">
+    {{ logos }}
+    <h1><i>Sound Maps</i> <span class="sep">|</span> <i>Duets</i></h1>
+    <p class="sub">{{ page.edition | default: page.partner }} edition</p>
+    <div class="letter">
+      <p>Two people, two places, one graphic score. Sign up and we'll pair you with {{ page.pair_with }} somewhere else in the world. You'll both get a score drawn from maps of your two places, and make a piece from it together.</p>
+      <p>It's free, and it can take as little or as much time as you like.</p>
+    </div>
+    <p><a class="cta" href="#takepart">Sign up</a></p>
+  </div>
+</header>
+
+<main class="al">
+  <div class="sheet"><img src="{{ page.score }}" alt="{{ page.score_alt }}" width="1200" height="848"><span class="tag">Example</span></div>
+  <p class="muted small">You'll get a graphic score unique to your pair, drawn from maps of where you each are.</p>
+
+  <h2>Try it with two places</h2>
+  <div class="prose">
+    <p>Put in where you'd make the music, and somewhere else in the world, to see the score the two places would make together.</p>
+  </div>
+  <div id="try" data-a="{{ page.accent }}" data-b="{{ page.second }}" data-credit="Dyski with {{ page.partner }}">
+    <div class="pick">
+      <div>
+        <label for="tq0">Your place</label>
+        <div id="tfind0"><div class="row"><input id="tq0" placeholder="Town, postcode or landmark"><button type="button" id="tf0">Find</button></div><ul class="results" id="tr0"></ul></div>
+        <p class="chosen" id="tc0" hidden><span class="sw a"></span><span class="nm"></span><button type="button" class="linkish">Change</button></p>
+      </div>
+      <div>
+        <label for="tq1">Somewhere else</label>
+        <div id="tfind1"><div class="row"><input id="tq1" placeholder="Town, postcode or landmark"><button type="button" id="tf1">Find</button></div><ul class="results" id="tr1"></ul></div>
+        <p class="chosen" id="tc1" hidden><span class="sw b"></span><span class="nm"></span><button type="button" class="linkish">Change</button></p>
+      </div>
+    </div>
+    <div class="sheet" id="tsheet"></div>
+    <p class="muted small">The marks come from the land and the sky: the hills, water, woods and roads in each map, and the sun time and daylight in each place at the moment the score is drawn.</p>
+  </div>
+
+{{ content }}
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>Sign up with your name, email and where you'll be making the music.</li>
+    <li>On pairing day we pair everyone and email each pair a link to their score.</li>
+    <li>Get in touch with each other however suits you both: email, messages or a video call. You may be a few hours apart, so agree when you'll each reply.</li>
+    <li>Before you make anything, talk about the score. What do you each see in it, how will you read it, and who does what? Then agree a rough plan: how long the piece will be, how you'll swap files, and when you want to finish.</li>
+    <li>The score is a starting point, not a rule. Print it, cut it up, draw on it, collage it, add to it or ignore parts of it. If you change it, keep a photo.</li>
+    <li>{{ page.make }}, then send it in from your score page.</li>
+    <li>Your line appears on the map.</li>
+  </ol>
+  <p class="muted small">A week after you're paired we'll check in. If your partner goes quiet, we'll pair you with someone new.</p>
+  <p class="muted small">Already have someone in mind? You can invite them by email when you sign up, and your score is made as soon as they say yes.</p>
+
+  <h2>Reading a graphic score</h2>
+  <div class="prose">
+    <p>There isn't a correct way to read it. People have drawn music for over a thousand years, and since the 1950s many composers have used drawn scores to leave more of the decisions to the people playing. A few ideas if you're not sure where to start:</p>
+  </div>
+  <div class="two">
+    <div class="panel hatch">
+      <ul class="plan">
+        <li><b>Time</b>Read it left to right, or along the long line from one of you to the other.</li>
+        <li><b>Place</b>Go to where the marks land on your map and record there.</li>
+        <li><b>Rules</b>Decide what each mark means, for example a circle is a held note and a stave is a melody. You can agree these together or each have your own.</li>
+      </ul>
+    </div>
+    <div class="panel hatch r">
+      <ul class="plan">
+        <li><b>Numbers</b>The ticks on the clock circle show the time where you are, and the size of the circle shows your hours of daylight. You could use these for tempo, length or tuning.</li>
+        <li><b>Halves</b>Each take your own half of the sheet and send recordings back and forth, or both work on all of it.</li>
+        <li><b>Leaving things out</b>You don't have to use everything on the sheet.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Why collaborate</h2>
+  <div class="prose">
+    <p>Working with someone you don't know changes how you work. You can't fall back on your usual way of starting, and you have to listen to what the other person sends back. Having a score helps, because you're both responding to the same thing.</p>
+    <p>Try to meet somewhere new, rather than falling back on how either of you usually works. And if you both make long drones, that's fine too. Anything goes.</p>
+  </div>
+
+  <h2>Your music</h2>
+  <div class="prose">
+    <p>You both keep full ownership of your piece. By sending it in, you give Dyski and {{ page.partner }} permission to share it on this site and on our channels. You're free to release your piece anywhere else too.</p>
+  </div>
+
+  <h2 id="takepart">Take part</h2>
+  <div class="prose">
+    <p>It's free and open to {{ page.open_to }}. You don't need to read music or have released anything before. On pairing day we pair everyone, and you'll get a private link to your score and the email address of the person you've been paired with.</p>
+  </div>
+  <form id="f">
+    <label for="n">Name</label><input id="n" maxlength="60" autocomplete="name">
+    <label for="e">Email</label><input id="e" type="email" maxlength="120" autocomplete="email">
+    <label for="s">Website or social handle (optional)</label><input id="s" maxlength="120">
+    <p class="muted small">We'll add it to your credits and tag you when we share your piece. It's only shown once your piece is published.</p>
+    <label for="q">Where will you make the music?</label>
+    <div class="row"><input id="q" placeholder="Town or city"><button type="button">Find</button></div>
+    <p class="muted small">Choose the place you'll be making from, even if that's not where you live. Type the town, press Find, then pick it from the list.</p>
+    <label for="p">Place name as it will appear</label><input id="p" maxlength="80" placeholder="Chosen from the search">
+    <p class="muted small">We only keep your location to within about 1 km, so your exact spot is never stored or shown.</p>
+    <label class="check"><input type="checkbox"> {{ page.check }}</label>
+    <label class="check"><input type="checkbox"> I'm 18 or over</label>
+    <label class="check"><input type="checkbox"> Keep me posted about Dyski: residencies, workshops and what comes next (the Dyski mailing list, a few emails a year)</label>
+    <label class="check"><input type="checkbox"> I'm happy for my name and email to be shared with the person I'm paired with. If we finish a piece, I agree that our names, places and piece can appear on this site.</label>
+    <button type="submit">Sign up</button>
+    <p id="msg" class="muted" aria-live="polite"></p>
+  </form>
+  <p class="muted small">We use your details only to run Sound Maps Duets, and to send Dyski news if you ticked the box. Questions to hello@dyski.co.</p>
+
+  <h2>{{ page.partner }}</h2>
+  <div class="prose">
+    <p>{{ page.about }} <a href="{{ page.partner_url }}">{{ page.partner_url | remove: "https://" | remove: "www." | remove: "/" }}</a></p>
+  </div>
+
+  <h2>Dyski</h2>
+  <div class="prose">
+    <p>Pronounced [ˈdɪski], a Cornish verb meaning to <i>learn</i>, or to <i>teach</i>. Dyski is all about place-based working, experimentation and collaboration, and creating the conditions for all of those things to happen. <a href="https://dyski.co/">dyski.co</a></p>
+  </div>
+
+  <div class="foot">
+    {{ logos }}
+    <span>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, heights from Terrain Tiles</span>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="/js/config.js?v=26"></script>
+<script src="/js/score.js?v=36"></script>
+<script src="/js/placedata.js?v=26"></script>
+<script src="/js/edition.js?v=1"></script>
+<script>
+{
+  const f=document.getElementById("f"),m=document.getElementById("msg");
+  f.addEventListener("submit",e=>{e.preventDefault();m.textContent="Sign up for this edition isn't open yet.";});
+}
+</script>
+</body>
+</html>

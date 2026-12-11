@@ -1,0 +1,57 @@
+name: Scores
+# Every two hours: asks the outreach sheet which places still need a Sound Maps score, draws them with the
+# site's own score code, publishes only the new score images to soundmaps.dyski.co, and tells the sheet, which
+# checks each image is live before linking it (and so before anyone is emailed). Runs only in the private repo.
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/score-job/places.json", ".github/score-job/go", ".github/score-job/redraw.json"]
+concurrency:
+  group: scores
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  scores:
+    if: github.repository == 'Dyski-co/soundmaps-source'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - id: todo
+        run: echo "n=$(python .github/score-job/job.py count)" >> "$GITHUB_OUTPUT"
+        env:
+          SCORE_JOB_KEY: ${{ secrets.SCORE_JOB_KEY }}
+      - if: steps.todo.outputs.n != '0'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.todo.outputs.n != '0'
+        run: pip install playwright pillow pytest && python -m playwright install --with-deps chromium
+      - if: steps.todo.outputs.n != '0'
+        run: python -m pytest .github/score-job -q
+      - if: steps.todo.outputs.n != '0'
+        run: |
+          git config user.name "Dyski"
+          git config user.email "hello@dyski.co"
+          python .github/score-job/job.py
+        env:
+          SCORE_JOB_KEY: ${{ secrets.SCORE_JOB_KEY }}
+      - name: Publish any new score images
+        id: pub
+        run: |
+          git config user.name "Dyski"
+          git config user.email "hello@dyski.co"
+          python .github/score-job/publish.py
+        env:
+          PUBLIC_TOKEN: ${{ secrets.PUBLIC_TOKEN }}
+      - name: Tell the sheet
+        if: steps.pub.outputs.published != '0'
+        run: python .github/score-job/notify.py
+        env:
+          SCORE_JOB_KEY: ${{ secrets.SCORE_JOB_KEY }}

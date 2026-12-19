@@ -1,0 +1,49 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leave Sound Maps | Duets · Sound Maps | Duets · Dyski</title>
+<meta name="description" content="Leave Sound Maps | Duets.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css?v=51">
+<style>.qwrap{max-width:640px}.qwrap fieldset{border:0;padding:0;margin:0 0 22px}.qwrap legend{padding:0;margin:0 0 8px}.qwrap label.check{margin:4px 0 6px}.qwrap label[for]{font-size:inherit;color:var(--ink);margin:0 0 8px;display:block}.qwrap textarea,.qwrap input:not([type]){width:100%;box-sizing:border-box;margin:0 0 18px}</style>
+{% include dyski-assets.html %}
+
+</head>
+<body>
+{% include dyski-head.html sm=true %}
+<header class="wrap top">
+  <a class="brand" href="./">Sound Maps</a>
+  <nav aria-label="Sound Maps"><span class="parts"><a href="{{ site.dyski_url }}/Sound-Maps-Residency">Residency</a><a href="./">Duets</a></span><span class="g more"><a href="albums.html">Albums</a><a href="archive.html">Graphic scores archive</a></span></nav>
+</header>
+
+<main class="wrap">
+  <h1>Leave Sound Maps | Duets</h1>
+  <div class="qwrap" id="leave">
+    <p>Leaving tells us straight away, so we can pair your partner with someone new.</p>
+    <form id="lform">
+      <label for="lnote">Anything you'd like to tell us? (optional, one line)</label>
+      <input id="lnote" maxlength="300">
+      <button type="submit">Leave</button> <span id="lmsg" class="muted" role="status"></span>
+    </form>
+  </div>
+</main>
+
+{% include dyski-foot.html %}
+<script src="js/config.js?v=26"></script>
+<script>(function(){
+  const C=window.SOUNDMAPS,k=(new URLSearchParams(location.search).get("k")||"").trim(),box=document.getElementById("leave");
+  if(!/^[a-f0-9]{32}$/.test(k)){box.innerHTML="<p>Please use the whole link from your email. If it doesn't open, email hello@dyski.co.</p>";return;}
+  document.getElementById("lform").addEventListener("submit",async ev=>{
+    ev.preventDefault();const msg=document.getElementById("lmsg");msg.textContent="Sending…";
+    try{const r=await(await fetch(C.API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"leave",k,note:document.getElementById("lnote").value})})).json();
+      if(!r.ok){msg.textContent=r.error||"Something went wrong";return;}
+      box.innerHTML='<div class="okbox"><span>You\'ve left Sound Maps | Duets. Thanks for letting us know. If you change your mind, email hello@dyski.co.</span></div>';
+    }catch(e){msg.textContent="Something went wrong. Please try again.";}
+  });
+})();</script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For courses · Sound Maps | Duets · Dyski</title>
+<meta name="description" content="Sound Maps | Duets as a class project: each student is paired with a musician or sound artist somewhere else in the world to make a piece from a graphic score.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dyski">
+<meta property="og:title" content="Sound Maps | Duets for courses">
+<meta property="og:description" content="Each student is paired with a musician or sound artist somewhere else in the world, and they make a piece together from a graphic score.">
+<meta property="og:url" content="https://soundmaps.dyski.co/courses.html">
+<meta property="og:image" content="https://soundmaps.dyski.co/share.png?v=4">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css?v=51">
+<style>.note-text{max-width:50ch}.note-text p{margin:0 0 14px}
+.pass{max-width:56ch;border:1px solid currentColor;padding:16px 18px;margin:8px 0 10px}
+.pass p{margin:0}
+.qr{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.qr img{width:140px;height:140px}
+.dates{list-style:none;padding:0;margin:0;max-width:56ch}
+.dates li{padding:10px 0;border-top:1px solid #ddd}
+.dates li:last-child{border-bottom:1px solid #ddd}
+.dates b{display:block;font-weight:600}
+</style>
+{% include dyski-assets.html %}
+<link rel="canonical" href="https://soundmaps.dyski.co/courses.html">
+</head>
+<body>
+{% include dyski-head.html sm=true %}
+<header class="wrap top">
+  <a class="brand" href="./">Sound Maps</a>
+  <nav aria-label="Sound Maps"><span class="parts"><a href="{{ site.dyski_url }}/Sound-Maps-Residency">Residency</a><a href="./" aria-current="page">Duets</a></span><span class="g more"><a href="albums.html">Albums</a><a href="archive.html">Graphic scores archive</a></span></nav>
+</header>
+
+<main class="wrap">
+  <h1>For courses</h1>
+  <div class="note-text">
+    <p class="lede">Sound Maps | Duets works well as a class project. Each student is paired at random with a musician or sound artist somewhere else in the world, and the two of them make a piece together from a graphic score drawn from maps of both their places.</p>
+    <p>It's free, and it's open to students at any level. Nobody needs to read music or to have released anything before.</p>
+  </div>
+
+  <h2 style="margin-top:32px">Dates</h2>
+  <ul class="dates">
+    <li><b>Now, until Sunday 3 January</b>Students sign up on their own, tick "I'm a student" and add where they study and which course.</li>
+    <li><b>Monday 4 January 2027</b>We pair everyone and email each pair a link to their score.</li>
+    <li><b>Monday 1 February 2027</b>Pieces are due. Pairs have all of January, and a piece can take as little or as much time as they like.</li>
+    <li><b>February 2027</b>All the pieces come together as an album on Bandcamp, with a listening party.</li>
+  </ul>
+
+  <h2 style="margin-top:32px">What students do</h2>
+  <div class="note-text">
+    <p>Students read a graphic score, work with someone they've never met, agree who does what, swap files and finish a piece together. We share some notes on <a href="notes.html">working well together</a> and on reading the scores.</p>
+    <p>Each student can make one piece, or two, each with a different person. A week after pairing we check in, and if a partner goes quiet we pair the student with someone new, so nobody is left without a piece.</p>
+    <p>Students keep full ownership of what they make. By sending a piece in, they give Dyski permission to share it on the album, on this site and on our channels, and they're free to release it anywhere else too. The album is a free download, and anything people choose to pay goes to Dyski Access CIC to fund free places on music residencies.</p>
+  </div>
+
+  <h2 style="margin-top:32px">Something to pass on</h2>
+  <div class="pass"><p id="passText">Sound Maps | Duets pairs you at random with a musician or sound artist somewhere else in the world. You get a graphic score unique to your pair, drawn from maps of where you each are, and the month of January to make a piece together, taking as little or as much time as you like. It's free, and you don't need to read music. Sign up by Sunday 3 January at soundmaps.dyski.co/join and tick "I'm a student". Everyone is paired on Monday 4 January, pieces are due on Monday 1 February, and in February they all come together as an album, with a listening party.</p></div>
+  <p><button type="button" id="copyPass">Copy the text</button> <span id="copied" class="muted small"></span></p>
+
+  <h2 style="margin-top:32px">Link and QR code</h2>
+  <p><a href="join.html">soundmaps.dyski.co/join</a></p>
+  <div class="qr">
+    <img src="share/qr-join.png" alt="QR code linking to soundmaps.dyski.co/join">
+    <p class="muted small">For slides, handouts and posters: <a href="share/qr-join.png" download>PNG</a> or <a href="share/qr-join.svg" download>SVG</a>.</p>
+  </div>
+
+  <div class="note-text" style="margin-top:32px">
+    <p>We can also join a session with your students online. Email <a href="mailto:hello@dyski.co?subject=Sound%20Maps%20%7C%20Duets%20for%20courses">hello@dyski.co</a>.</p>
+  </div>
+  <p><a href="./">Back to Sound Maps | Duets</a></p>
+</main>
+{% include dyski-foot.html %}
+<footer class="wrap foot"><p>Dyski, Sound Maps | Duets. Questions: <a href="mailto:hello@dyski.co">hello@dyski.co</a></p></footer>
+<script>
+document.getElementById("copyPass").onclick = async () => {
+  const t = document.getElementById("passText").textContent, m = document.getElementById("copied");
+  try { await navigator.clipboard.writeText(t); m.textContent = "Copied"; } catch (e) { m.textContent = "Select the text above and copy it"; }
+};
+</script>
+</body>
+</html>

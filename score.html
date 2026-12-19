@@ -1,0 +1,86 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your score · Sound Maps | Duets · Dyski</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A private page for one Sound Maps | Duets pair.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="stylesheet" href="css/style.css?v=51">
+<link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com">
+<style>
+/* a page of its own, like the alumni page: no site header or footer, one black frame around everything */
+body{background:#fff}
+.frame{border:36px solid #111;min-height:100vh;box-sizing:border-box}
+@media (max-width:600px){.frame{border-width:20px}}
+.pv{max-width:1040px;margin:0 auto;padding:clamp(22px,5vw,56px) clamp(16px,4vw,40px) 40px}
+.pv .kick{font-size:14px;color:var(--mute);margin:0 0 10px;letter-spacing:.01em}
+.pv h1{margin:0 0 4px;font-size:25px;line-height:1.45;font-weight:400}
+.pv .who{margin:0 0 14px;color:var(--mute)}
+.pv .lead{max-width:640px;font-size:20px;line-height:1.45}
+.pv .sheet{margin:22px 0 10px;border:1px solid var(--rule)}
+.pv .sheet svg{display:block;width:100%;height:auto}
+.pv .loading{padding:120px 16px;text-align:center;color:var(--mute)}
+.pv .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
+.pv h2{font-size:25px;font-weight:400;line-height:1.45;margin:52px 0 10px;padding-top:26px;border-top:1px solid #111}
+.pv .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media (max-width:760px){.pv .cols{grid-template-columns:1fr}}
+.pv .panel{--c:rgba(36,51,214,.17);border:1px solid var(--c);background:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 7px);padding:10px}
+.pv .panel p{background:#fff;border:1px solid var(--c);padding:12px 14px;margin:0 0 8px}.pv .panel p:last-child{margin:0}
+.pv #private form{max-width:640px}
+.pv .back{margin:56px 0 0}
+.pv .credit{font-size:14px;line-height:1.45;color:#b5b5b5;margin:18px 0 8px}.pv .credit a{color:inherit}
+</style>
+</head>
+<body>
+<div class="frame">
+<main class="pv" id="pv">
+  <p class="muted" id="pvload">Opening your score…</p>
+
+  <section id="mine" hidden>
+    <p class="kick">Dyski · Sound Maps <span class="sep">|</span> Duets</p>
+    <h1 id="scoreTitle">Your score</h1>
+    <p class="who" id="scoreSub"></p>
+    <p class="lead">This is the score for your piece, drawn from maps of both your places. Only the two of you can see this page.</p>
+
+    <div class="sheet" id="sheet"><div class="loading" id="sload">Drawing your score</div></div>
+    <div class="tools"><button type="button" id="downloadPng">Download score (PNG)</button><button type="button" id="downloadSvg">Download SVG</button><button type="button" id="copySvg">Copy SVG</button></div>
+    <details class="readings"><summary>What drew this score</summary><table id="readings"></table></details>
+
+    <div class="cols">
+      <div>
+        <h2>Working with it</h2>
+        <div class="panel">
+          <p>The score is a starting point, not a rule. Print it, cut it up, draw on it, collage it, add to it or ignore parts of it. If you change it, keep a photo.</p>
+          <p>Talk it through first: how do you each read it, and who does what? Then agree a rough plan, how you'll swap files and when you'd like to finish.</p>
+          <p><a href="notes.html">Some notes on working well together</a></p>
+        </div>
+      </div>
+      <div>
+        <h2>Send your piece</h2>
+        <div id="private"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bad" hidden>
+    <h1>This link isn't working</h1>
+    <p>Please check you've used the whole link from your email. If it still doesn't open, email <a href="mailto:hello@dyski.co">hello@dyski.co</a> and we'll sort it out.</p>
+  </section>
+
+  <p class="back"><a class="btn" href="./">Back to Sound Maps | Duets</a></p>
+  <p class="credit">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, heights from Terrain Tiles</p>
+</main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="js/config.js?v=26"></script>
+<script src="js/score.js?v=36"></script>
+<script src="js/placedata.js?v=26"></script>
+<script src="js/png.js?v=1"></script>
+<script src="js/private.js?v=2"></script>
+</body>
+</html>

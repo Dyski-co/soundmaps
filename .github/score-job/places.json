@@ -1,0 +1,3690 @@
+[
+ {
+  "name": "Conservatorio di Musica Luigi Cherubini",
+  "city": "Firenze",
+  "lat": 43.7696,
+  "lon": 11.2558,
+  "slug": "conservatorio-di-musica-luigi-cherubini",
+  "row": 1039
+ },
+ {
+  "name": "Conservatorio Alfredo Casella",
+  "city": "L'Aquila",
+  "lat": 42.3498,
+  "lon": 13.3995,
+  "slug": "conservatorio-alfredo-casella",
+  "row": 1040
+ },
+ {
+  "name": "Conservatorio Francesco Morlacchi",
+  "city": "Perugia",
+  "lat": 43.1107,
+  "lon": 12.3908,
+  "slug": "conservatorio-francesco-morlacchi",
+  "row": 1041
+ },
+ {
+  "name": "Conservatorio Giorgio Federico Ghedini",
+  "city": "Cuneo",
+  "lat": 44.3845,
+  "lon": 7.5427,
+  "slug": "conservatorio-giorgio-federico-ghedini",
+  "row": 1042
+ },
+ {
+  "name": "Conservatorio Nicola Sala",
+  "city": "Benevento",
+  "lat": 41.1298,
+  "lon": 14.7826,
+  "slug": "conservatorio-nicola-sala",
+  "row": 1043
+ },
+ {
+  "name": "Hellenic Mediterranean University, Department of Music Technology and Acoustics",
+  "city": "Rethymno",
+  "lat": 35.366,
+  "lon": 24.474,
+  "slug": "hellenic-mediterranean-university-department-of-music-technology-and-acoustics",
+  "row": 1044
+ },
+ {
+  "name": "National and Kapodistrian University of Athens, Department of Music Studies",
+  "city": "Athens",
+  "lat": 37.984,
+  "lon": 23.728,
+  "slug": "national-and-kapodistrian-university-of-athens-department-of-music-studies",
+  "row": 1045
+ },
+ {
+  "name": "Aristotle University of Thessaloniki, School of Music Studies",
+  "city": "Thessaloniki",
+  "lat": 40.63,
+  "lon": 22.959,
+  "slug": "aristotle-university-of-thessaloniki-school-of-music-studies",
+  "row": 1046
+ },
+ {
+  "name": "École supérieure d'art d'Aix-en-Provence (ESAAix, Locus Sonus)",
+  "city": "Aix-en-Provence",
+  "lat": 43.526,
+  "lon": 5.447,
+  "slug": "ecole-superieure-d-art-d-aix-en-provence-esaaix-locus-sonus",
+  "row": 1047
+ },
+ {
+  "name": "Université Jean Monnet Saint-Étienne",
+  "city": "Saint-Étienne",
+  "lat": 45.434,
+  "lon": 4.39,
+  "slug": "universite-jean-monnet-saint-etienne",
+  "row": 1048
+ },
+ {
+  "name": "Université Toulouse Jean Jaurès (ESAV)",
+  "city": "Toulouse",
+  "lat": 43.578,
+  "lon": 1.403,
+  "slug": "universite-toulouse-jean-jaures-esav",
+  "row": 1049
+ },
+ {
+  "name": "Conservatorio Giuseppe Verdi di Como",
+  "city": "Como",
+  "lat": 45.8081,
+  "lon": 9.0852,
+  "slug": "conservatorio-giuseppe-verdi-di-como",
+  "row": 1050
+ },
+ {
+  "name": "Conservatorio Giuseppe Tartini",
+  "city": "Trieste",
+  "lat": 45.6495,
+  "lon": 13.7768,
+  "slug": "conservatorio-giuseppe-tartini",
+  "row": 1051
+ },
+ {
+  "name": "Conservatorio Niccolò Piccinni",
+  "city": "Bari",
+  "lat": 41.1171,
+  "lon": 16.8719,
+  "slug": "conservatorio-niccolo-piccinni",
+  "row": 1052
+ },
+ {
+  "name": "Conservatorio Alessandro Scarlatti",
+  "city": "Palermo",
+  "lat": 38.1157,
+  "lon": 13.3615,
+  "slug": "conservatorio-alessandro-scarlatti",
+  "row": 1053
+ },
+ {
+  "name": "Conservatorio Umberto Giordano",
+  "city": "Foggia",
+  "lat": 41.4622,
+  "lon": 15.5446,
+  "slug": "conservatorio-umberto-giordano",
+  "row": 1054
+ },
+ {
+  "name": "Conservatorio Domenico Cimarosa",
+  "city": "Avellino",
+  "lat": 40.9146,
+  "lon": 14.7906,
+  "slug": "conservatorio-domenico-cimarosa",
+  "row": 1055
+ },
+ {
+  "name": "Conservatorio Giuseppe Martucci",
+  "city": "Salerno",
+  "lat": 40.6824,
+  "lon": 14.7681,
+  "slug": "conservatorio-giuseppe-martucci",
+  "row": 1056
+ },
+ {
+  "name": "Conservatorio Superior de Música de Castilla y León (COSCYL)",
+  "city": "Salamanca",
+  "lat": 40.965,
+  "lon": -5.664,
+  "slug": "conservatorio-superior-de-musica-de-castilla-y-leon-coscyl",
+  "row": 1057
+ },
+ {
+  "name": "Centro Superior Música Creativa",
+  "city": "Madrid",
+  "lat": 40.417,
+  "lon": -3.704,
+  "slug": "centro-superior-musica-creativa",
+  "row": 1058
+ },
+ {
+  "name": "Conservatorio Superior de Música Rafael Orozco de Córdoba",
+  "city": "Córdoba",
+  "lat": 37.888,
+  "lon": -4.779,
+  "slug": "conservatorio-superior-de-musica-rafael-orozco-de-cordoba",
+  "row": 1059
+ },
+ {
+  "name": "Conservatorio Superior de Música de Vigo",
+  "city": "Vigo",
+  "lat": 42.24,
+  "lon": -8.72,
+  "slug": "conservatorio-superior-de-musica-de-vigo",
+  "row": 1060
+ },
+ {
+  "name": "Conservatorio Superior de Música Bonifacio Gil de Badajoz",
+  "city": "Badajoz",
+  "lat": 38.879,
+  "lon": -6.97,
+  "slug": "conservatorio-superior-de-musica-bonifacio-gil-de-badajoz",
+  "row": 1061
+ },
+ {
+  "name": "National and Kapodistrian University of Athens, Department of Digital Arts and Cinema",
+  "city": "Psachna",
+  "lat": 38.58,
+  "lon": 23.635,
+  "slug": "national-and-kapodistrian-university-of-athens-department-of-digital-arts-and-ci",
+  "row": 1062
+ },
+ {
+  "name": "Athens School of Fine Arts",
+  "city": "Athens",
+  "lat": 37.984,
+  "lon": 23.728,
+  "slug": "athens-school-of-fine-arts",
+  "row": 1063
+ },
+ {
+  "name": "University of West Attica",
+  "city": "Athens",
+  "lat": 37.997,
+  "lon": 23.676,
+  "slug": "university-of-west-attica",
+  "row": 1064
+ },
+ {
+  "name": "isdaT, Institut supérieur des arts et du design de Toulouse",
+  "city": "Toulouse",
+  "lat": 43.6,
+  "lon": 1.441,
+  "slug": "isdat-institut-superieur-des-arts-et-du-design-de-toulouse",
+  "row": 1065
+ },
+ {
+  "name": "Pôle Sup'93",
+  "city": "Aubervilliers",
+  "lat": 48.914,
+  "lon": 2.382,
+  "slug": "pole-sup-93",
+  "row": 1066
+ },
+ {
+  "name": "EESI, École européenne supérieure de l'image (Angoulême)",
+  "city": "Angoulême",
+  "lat": 45.649,
+  "lon": 0.156,
+  "slug": "eesi-ecole-europeenne-superieure-de-l-image-angouleme",
+  "row": 1067
+ },
+ {
+  "name": "EESI, École européenne supérieure de l'image (Poitiers)",
+  "city": "Poitiers",
+  "lat": 46.58,
+  "lon": 0.34,
+  "slug": "eesi-ecole-europeenne-superieure-de-l-image-poitiers",
+  "row": 1068
+ },
+ {
+  "name": "PRISM, CNRS and Aix-Marseille Université",
+  "city": "Marseille",
+  "lat": 43.296,
+  "lon": 5.37,
+  "slug": "prism-cnrs-and-aix-marseille-universite",
+  "row": 1069
+ },
+ {
+  "name": "Aix-Marseille Université (PRISM)",
+  "city": "Aix-en-Provence",
+  "lat": 43.526,
+  "lon": 5.447,
+  "slug": "aix-marseille-universite-prism",
+  "row": 1070
+ },
+ {
+  "name": "Universidad de Granada",
+  "city": "Granada",
+  "lat": 37.177,
+  "lon": -3.599,
+  "slug": "universidad-de-granada",
+  "row": 1071
+ },
+ {
+  "name": "Conservatorio Superior de Música de Málaga",
+  "city": "Málaga",
+  "lat": 36.721,
+  "lon": -4.421,
+  "slug": "conservatorio-superior-de-musica-de-malaga",
+  "row": 1072
+ },
+ {
+  "name": "Université Paris 1 Panthéon-Sorbonne (École des arts de la Sorbonne)",
+  "city": "Paris",
+  "lat": 48.847,
+  "lon": 2.343,
+  "slug": "universite-paris-1-pantheon-sorbonne-ecole-des-arts-de-la-sorbonne",
+  "row": 1073
+ },
+ {
+  "name": "Université Côte d'Azur",
+  "city": "Nice",
+  "lat": 43.7,
+  "lon": 7.266,
+  "slug": "universite-cote-d-azur",
+  "row": 1074
+ },
+ {
+  "name": "Kookmin University",
+  "city": "Seoul",
+  "lat": 37.611,
+  "lon": 126.997,
+  "slug": "kookmin-university",
+  "row": 1075
+ },
+ {
+  "name": "Sangmyung University",
+  "city": "Seoul",
+  "lat": 37.6026,
+  "lon": 126.9553,
+  "slug": "sangmyung-university",
+  "row": 1076
+ },
+ {
+  "name": "Myongji University",
+  "city": "Yongin",
+  "lat": 37.222,
+  "lon": 127.188,
+  "slug": "myongji-university",
+  "row": 1077
+ },
+ {
+  "name": "Hankyong National University",
+  "city": "Pyeongtaek",
+  "lat": 36.99,
+  "lon": 127.085,
+  "slug": "hankyong-national-university",
+  "row": 1078
+ },
+ {
+  "name": "University of the Chinese Academy of Sciences (UCAS)",
+  "city": "Beijing",
+  "lat": 39.907,
+  "lon": 116.245,
+  "slug": "university-of-the-chinese-academy-of-sciences-ucas",
+  "row": 1079
+ },
+ {
+  "name": "Yonsei University",
+  "city": "Seoul",
+  "lat": 37.5658,
+  "lon": 126.9386,
+  "slug": "yonsei-university",
+  "row": 1080
+ },
+ {
+  "name": "Xi'an Jiaotong-Liverpool University (XJTLU)",
+  "city": "Suzhou",
+  "lat": 31.2741,
+  "lon": 120.7383,
+  "slug": "xi-an-jiaotong-liverpool-university-xjtlu",
+  "row": 1081
+ },
+ {
+  "name": "CIRM, Centre national de création musicale",
+  "city": "Nice",
+  "lat": 43.7023,
+  "lon": 7.2667,
+  "slug": "cirm-centre-national-de-creation-musicale",
+  "row": 1082
+ },
+ {
+  "name": "GMEA, Centre national de création musicale",
+  "city": "Albi",
+  "lat": 43.9293,
+  "lon": 2.1459,
+  "slug": "gmea-centre-national-de-creation-musicale",
+  "row": 1083
+ },
+ {
+  "name": "Ici l'onde, Centre national de création musicale",
+  "city": "Dijon",
+  "lat": 47.3201,
+  "lon": 5.0304,
+  "slug": "ici-l-onde-centre-national-de-creation-musicale",
+  "row": 1084
+ },
+ {
+  "name": "Centre de création musicale Voce",
+  "city": "Pigna",
+  "lat": 42.5991,
+  "lon": 8.9026,
+  "slug": "centre-de-creation-musicale-voce",
+  "row": 1085
+ },
+ {
+  "name": "Château Éphémère",
+  "city": "Carrières-sous-Poissy",
+  "lat": 48.9444,
+  "lon": 2.0203,
+  "slug": "chateau-ephemere",
+  "row": 1086
+ },
+ {
+  "name": "Les Siestes Électroniques",
+  "city": "Toulouse",
+  "lat": 43.6048,
+  "lon": 1.4428,
+  "slug": "les-siestes-electroniques",
+  "row": 1087
+ },
+ {
+  "name": "AMI, Aide aux Musiques Innovatrices",
+  "city": "Marseille",
+  "lat": 43.3113,
+  "lon": 5.3907,
+  "slug": "ami-aide-aux-musiques-innovatrices",
+  "row": 1088
+ },
+ {
+  "name": "Festival Météo",
+  "city": "Mulhouse",
+  "lat": 47.7536,
+  "lon": 7.3495,
+  "slug": "festival-meteo",
+  "row": 1089
+ },
+ {
+  "name": "Radio Grenouille and Euphonia",
+  "city": "Marseille",
+  "lat": 43.3026,
+  "lon": 5.3691,
+  "slug": "radio-grenouille-and-euphonia",
+  "row": 1090
+ },
+ {
+  "name": "Radio Grenouille",
+  "city": "Marseille",
+  "lat": 43.3104,
+  "lon": 5.3905,
+  "slug": "radio-grenouille",
+  "row": 1091
+ },
+ {
+  "name": "Shelter Press",
+  "city": "Paris",
+  "lat": 48.8585,
+  "lon": 2.3824,
+  "slug": "shelter-press",
+  "row": 1092
+ },
+ {
+  "name": "Mains d'Œuvres",
+  "city": "Saint-Ouen",
+  "lat": 48.9051,
+  "lon": 2.3389,
+  "slug": "mains-d-uvres",
+  "row": 1093
+ },
+ {
+  "name": "Ideologic Organ (Editions Mego)",
+  "city": "Vienna",
+  "lat": 48.2081,
+  "lon": 16.3713,
+  "slug": "ideologic-organ-editions-mego",
+  "row": 1094
+ },
+ {
+  "name": "Outdoor Sound Sculpture ONKAI",
+  "city": "Totsukawa",
+  "lat": 33.8779,
+  "lon": 135.8647,
+  "slug": "outdoor-sound-sculpture-onkai",
+  "row": 1095
+ },
+ {
+  "name": "PARADISE AIR",
+  "city": "Matsudo",
+  "lat": 35.7849,
+  "lon": 139.8987,
+  "slug": "paradise-air",
+  "row": 1096
+ },
+ {
+  "name": "Artist in Residence KOBE (AiRK)",
+  "city": "Kobe",
+  "lat": 34.6989,
+  "lon": 135.1866,
+  "slug": "artist-in-residence-kobe-airk",
+  "row": 1097
+ },
+ {
+  "name": "Sado Island Artist in Residence",
+  "city": "Sado",
+  "lat": 38.0411,
+  "lon": 138.3387,
+  "slug": "sado-island-artist-in-residence",
+  "row": 1098
+ },
+ {
+  "name": "Akita City Cultural Creation Center",
+  "city": "Akita",
+  "lat": 39.7192,
+  "lon": 140.1228,
+  "slug": "akita-city-cultural-creation-center",
+  "row": 1099
+ },
+ {
+  "name": "Super Studio Kitakagaya (SSK), Chishima Foundation",
+  "city": "Osaka",
+  "lat": 34.6248,
+  "lon": 135.4736,
+  "slug": "super-studio-kitakagaya-ssk-chishima-foundation",
+  "row": 1100
+ },
+ {
+  "name": "Assembridge NAGOYA",
+  "city": "Nagoya",
+  "lat": 35.182,
+  "lon": 136.9054,
+  "slug": "assembridge-nagoya",
+  "row": 1101
+ },
+ {
+  "name": "Fukuoka Asian Art Museum, Artist in Residence Program",
+  "city": "Fukuoka",
+  "lat": 33.5952,
+  "lon": 130.4058,
+  "slug": "fukuoka-asian-art-museum-artist-in-residence-program",
+  "row": 1102
+ },
+ {
+  "name": "YUI-PORT, Niigata City Center for Creative Arts",
+  "city": "Niigata",
+  "lat": 37.9294,
+  "lon": 139.0385,
+  "slug": "yui-port-niigata-city-center-for-creative-arts",
+  "row": 1103
+ },
+ {
+  "name": "Fujisawa City Art Space (FAS)",
+  "city": "Fujisawa",
+  "lat": 35.3406,
+  "lon": 139.4477,
+  "slug": "fujisawa-city-art-space-fas",
+  "row": 1104
+ },
+ {
+  "name": "SAIKONEON",
+  "city": "Fujikawaguchiko",
+  "lat": 35.4965,
+  "lon": 138.6969,
+  "slug": "saikoneon",
+  "row": 1105
+ },
+ {
+  "name": "Open Art Laboratory HAISEN",
+  "city": "Otsu",
+  "lat": 35.0178,
+  "lon": 135.8552,
+  "slug": "open-art-laboratory-haisen",
+  "row": 1106
+ },
+ {
+  "name": "Katsurao AIR (Katsurao Collective)",
+  "city": "Katsurao",
+  "lat": 37.499,
+  "lon": 140.7636,
+  "slug": "katsurao-air-katsurao-collective",
+  "row": 1107
+ },
+ {
+  "name": "DANCE BOX",
+  "city": "Kobe",
+  "lat": 34.691,
+  "lon": 135.1955,
+  "slug": "dance-box",
+  "row": 1108
+ },
+ {
+  "name": "Awaji Art Circus",
+  "city": "Awaji",
+  "lat": 34.5897,
+  "lon": 135.0204,
+  "slug": "awaji-art-circus",
+  "row": 1109
+ },
+ {
+  "name": "Kamiyama Artist in Residence",
+  "city": "Kamiyama",
+  "lat": 33.9583,
+  "lon": 134.3042,
+  "slug": "kamiyama-artist-in-residence",
+  "row": 1110
+ },
+ {
+  "name": "Takamatsu Artist In Residence",
+  "city": "Takamatsu",
+  "lat": 34.3425,
+  "lon": 134.0465,
+  "slug": "takamatsu-artist-in-residence",
+  "row": 1111
+ },
+ {
+  "name": "BankART1929",
+  "city": "Yokohama",
+  "lat": 35.4467,
+  "lon": 139.6378,
+  "slug": "bankart1929",
+  "row": 1112
+ },
+ {
+  "name": "Koganecho Area Management Center (Koganecho AIR)",
+  "city": "Yokohama",
+  "lat": 35.4417,
+  "lon": 139.6254,
+  "slug": "koganecho-area-management-center-koganecho-air",
+  "row": 1113
+ },
+ {
+  "name": "Kapo Creator in Residence",
+  "city": "Kanazawa",
+  "lat": 36.5597,
+  "lon": 136.652,
+  "slug": "kapo-creator-in-residence",
+  "row": 1114
+ },
+ {
+  "name": "Artist In Residence Yamanashi (AIRY)",
+  "city": "Kofu",
+  "lat": 35.6631,
+  "lon": 138.5643,
+  "slug": "artist-in-residence-yamanashi-airy",
+  "row": 1115
+ },
+ {
+  "name": "S-AIR",
+  "city": "Sapporo",
+  "lat": 43.0618,
+  "lon": 141.3545,
+  "slug": "s-air",
+  "row": 1116
+ },
+ {
+  "name": "Arts Network Japan, Performance Residence in Museum (with Setagaya Art Museum)",
+  "city": "Tokyo",
+  "lat": 35.6314,
+  "lon": 139.6221,
+  "slug": "arts-network-japan-performance-residence-in-museum-with-setagaya-art-museum",
+  "row": 1117
+ },
+ {
+  "name": "21st Century Museum of Contemporary Art, Kanazawa",
+  "city": "Kanazawa",
+  "lat": 36.5608,
+  "lon": 136.6588,
+  "slug": "21st-century-museum-of-contemporary-art-kanazawa",
+  "row": 1118
+ },
+ {
+  "name": "Hachinohe Portal Museum hacchi",
+  "city": "Hachinohe",
+  "lat": 40.51,
+  "lon": 141.4907,
+  "slug": "hachinohe-portal-museum-hacchi",
+  "row": 1119
+ },
+ {
+  "name": "AIT (Arts Initiative Tokyo)",
+  "city": "Tokyo",
+  "lat": 35.6469,
+  "lon": 139.7019,
+  "slug": "ait-arts-initiative-tokyo",
+  "row": 1120
+ },
+ {
+  "name": "Kamoe Art Center Hamamatsu",
+  "city": "Hamamatsu",
+  "lat": 34.705,
+  "lon": 137.7246,
+  "slug": "kamoe-art-center-hamamatsu",
+  "row": 1121
+ },
+ {
+  "name": "The Saison Foundation, SAISON Artist in Residence",
+  "city": "Tokyo",
+  "lat": 35.6871,
+  "lon": 139.8013,
+  "slug": "the-saison-foundation-saison-artist-in-residence",
+  "row": 1122
+ },
+ {
+  "name": "Center / Alternative Space and Hostel",
+  "city": "Kanuma",
+  "lat": 36.567,
+  "lon": 139.7451,
+  "slug": "center-alternative-space-and-hostel",
+  "row": 1123
+ },
+ {
+  "name": "Shiro Oni Studio",
+  "city": "Fujioka",
+  "lat": 36.1562,
+  "lon": 139.0583,
+  "slug": "shiro-oni-studio",
+  "row": 1124
+ },
+ {
+  "name": "artcenter NAZUKARI WAREHOUSE",
+  "city": "Nagareyama",
+  "lat": 35.8433,
+  "lon": 139.9438,
+  "slug": "artcenter-nazukari-warehouse",
+  "row": 1125
+ },
+ {
+  "name": "SPACE DEPARTMENT",
+  "city": "Nara",
+  "lat": 34.6805,
+  "lon": 135.7767,
+  "slug": "space-department",
+  "row": 1126
+ },
+ {
+  "name": "Kamishihoro AIR",
+  "city": "Kamishihoro",
+  "lat": 43.238,
+  "lon": 143.2776,
+  "slug": "kamishihoro-air",
+  "row": 1127
+ },
+ {
+  "name": "Token Art Center",
+  "city": "Tokyo",
+  "lat": 35.7231,
+  "lon": 139.8137,
+  "slug": "token-art-center",
+  "row": 1128
+ },
+ {
+  "name": "Youkobo Art Space",
+  "city": "Tokyo",
+  "lat": 35.7173,
+  "lon": 139.594,
+  "slug": "youkobo-art-space",
+  "row": 1129
+ },
+ {
+  "name": "Akiyoshidai International Art Village",
+  "city": "Mine",
+  "lat": 34.2242,
+  "lon": 131.3231,
+  "slug": "akiyoshidai-international-art-village",
+  "row": 1130
+ },
+ {
+  "name": "Kinosaki International Arts Center (KIAC)",
+  "city": "Toyooka",
+  "lat": 35.6291,
+  "lon": 134.7995,
+  "slug": "kinosaki-international-arts-center-kiac",
+  "row": 1131
+ },
+ {
+  "name": "Meditations",
+  "city": "Kyoto",
+  "lat": 35.0195,
+  "lon": 135.7692,
+  "slug": "meditations",
+  "row": 1132
+ },
+ {
+  "name": "doubtmusic",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "doubtmusic",
+  "row": 1133
+ },
+ {
+  "name": "A Bunch of Noise",
+  "city": "Shanghai",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "slug": "a-bunch-of-noise",
+  "row": 1134
+ },
+ {
+  "name": "Zoomin' Night",
+  "city": "Beijing",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "slug": "zoomin-night",
+  "row": 1135
+ },
+ {
+  "name": "A4 Residency Art Center",
+  "city": "Chengdu",
+  "lat": 30.5723,
+  "lon": 104.0665,
+  "slug": "a4-residency-art-center",
+  "row": 1136
+ },
+ {
+  "name": "IN-SONORA",
+  "city": "Madrid",
+  "lat": 40.4384,
+  "lon": -3.6941,
+  "slug": "in-sonora",
+  "row": 1137
+ },
+ {
+  "name": "L.E.V. Festival (Laboratorio de Electrónica Visual)",
+  "city": "Gijón",
+  "lat": 43.528,
+  "lon": -5.7135,
+  "slug": "l-e-v-festival-laboratorio-de-electronica-visual",
+  "row": 1138
+ },
+ {
+  "name": "LABoral Centro de Arte y Creación Industrial",
+  "city": "Gijón",
+  "lat": 43.5246,
+  "lon": -5.6117,
+  "slug": "laboral-centro-de-arte-y-creacion-industrial",
+  "row": 1139
+ },
+ {
+  "name": "Nau Côclea",
+  "city": "Camallera",
+  "lat": 42.1254,
+  "lon": 2.974,
+  "slug": "nau-coclea",
+  "row": 1140
+ },
+ {
+  "name": "Ràdio Web MACBA",
+  "city": "Barcelona",
+  "lat": 41.3832,
+  "lon": 2.1669,
+  "slug": "radio-web-macba",
+  "row": 1141
+ },
+ {
+  "name": "Eufònic",
+  "city": "Terres de l'Ebre",
+  "lat": 40.7288,
+  "lon": 0.5911,
+  "slug": "eufonic",
+  "row": 1142
+ },
+ {
+  "name": "Lo Pati, Centre d'Art Terres de l'Ebre",
+  "city": "Amposta",
+  "lat": 40.7091,
+  "lon": 0.5766,
+  "slug": "lo-pati-centre-d-art-terres-de-l-ebre",
+  "row": 1143
+ },
+ {
+  "name": "MUTEK Barcelona",
+  "city": "Barcelona",
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "slug": "mutek-barcelona",
+  "row": 1144
+ },
+ {
+  "name": "Taller Sonoro",
+  "city": "Sevilla",
+  "lat": 37.3891,
+  "lon": -5.9845,
+  "slug": "taller-sonoro",
+  "row": 1145
+ },
+ {
+  "name": "Konvent",
+  "city": "Cal Rosal",
+  "lat": 42.075,
+  "lon": 1.8701,
+  "slug": "konvent",
+  "row": 1146
+ },
+ {
+  "name": "Vertixe Sonora Ensemble",
+  "city": "Santiago de Compostela",
+  "lat": 42.8819,
+  "lon": -8.5424,
+  "slug": "vertixe-sonora-ensemble",
+  "row": 1147
+ },
+ {
+  "name": "Athens Digital Arts Festival (ADAF)",
+  "city": "Athens",
+  "lat": 38.0507,
+  "lon": 23.7429,
+  "slug": "athens-digital-arts-festival-adaf",
+  "row": 1148
+ },
+ {
+  "name": "Medea Electronique",
+  "city": "Athens",
+  "lat": 38.0015,
+  "lon": 23.7275,
+  "slug": "medea-electronique",
+  "row": 1149
+ },
+ {
+  "name": "Onassis Stegi",
+  "city": "Athens",
+  "lat": 37.9579,
+  "lon": 23.7192,
+  "slug": "onassis-stegi",
+  "row": 1150
+ },
+ {
+  "name": "TOPLAP Athens",
+  "city": "Athens",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "slug": "toplap-athens",
+  "row": 1151
+ },
+ {
+  "name": "noise:muse",
+  "city": "Thessaloniki",
+  "lat": 40.643,
+  "lon": 22.9148,
+  "slug": "noise-muse",
+  "row": 1152
+ },
+ {
+  "name": "Art Sonje Center",
+  "city": "Seoul",
+  "lat": 37.5794,
+  "lon": 126.9818,
+  "slug": "art-sonje-center",
+  "row": 1153
+ },
+ {
+  "name": "Collectif MU",
+  "city": "Paris",
+  "lat": 48.9011,
+  "lon": 2.3698,
+  "slug": "collectif-mu",
+  "row": 1154
+ },
+ {
+  "name": "ACROE",
+  "city": "Grenoble",
+  "lat": 45.1885,
+  "lon": 5.7245,
+  "slug": "acroe",
+  "row": 1155
+ },
+ {
+  "name": "MEM, Musica Ex Machina festival",
+  "city": "Bilbao",
+  "lat": 43.2634,
+  "lon": -2.9348,
+  "slug": "mem-musica-ex-machina-festival",
+  "row": 1156
+ },
+ {
+  "name": "Area Sismica",
+  "city": "Forlì",
+  "lat": 44.222,
+  "lon": 12.0409,
+  "slug": "area-sismica",
+  "row": 1157
+ },
+ {
+  "name": "Radio Papesse",
+  "city": "Firenze",
+  "lat": 43.77,
+  "lon": 11.2577,
+  "slug": "radio-papesse",
+  "row": 1158
+ },
+ {
+  "name": "Boring Machines",
+  "city": "Treviso",
+  "lat": 45.6669,
+  "lon": 12.2431,
+  "slug": "boring-machines",
+  "row": 1159
+ },
+ {
+  "name": "Club To Club",
+  "city": "Torino",
+  "lat": 45.0289,
+  "lon": 7.6636,
+  "slug": "club-to-club",
+  "row": 1160
+ },
+ {
+  "name": "Terraforma",
+  "city": "Milano",
+  "lat": 45.4685,
+  "lon": 9.1824,
+  "slug": "terraforma",
+  "row": 1161
+ },
+ {
+  "name": "Milano Musica",
+  "city": "Milano",
+  "lat": 45.4857,
+  "lon": 9.2075,
+  "slug": "milano-musica",
+  "row": 1162
+ },
+ {
+  "name": "Black Sweat Records",
+  "city": "Milano",
+  "lat": 45.4685,
+  "lon": 9.1824,
+  "slug": "black-sweat-records",
+  "row": 1163
+ },
+ {
+  "name": "SaMPL, Sound and Music Processing Lab (Conservatorio Pollini)",
+  "city": "Padova",
+  "lat": 45.4096,
+  "lon": 11.8791,
+  "slug": "sampl-sound-and-music-processing-lab-conservatorio-pollini",
+  "row": 1164
+ },
+ {
+  "name": "Centrale Fies",
+  "city": "Dro",
+  "lat": 45.9613,
+  "lon": 10.9108,
+  "slug": "centrale-fies",
+  "row": 1165
+ },
+ {
+  "name": "Nextones (Tones Teatro Natura)",
+  "city": "Oira",
+  "lat": 46.1787,
+  "lon": 8.3222,
+  "slug": "nextones-tones-teatro-natura",
+  "row": 1166
+ },
+ {
+  "name": "Curva Minore",
+  "city": "Palermo",
+  "lat": 38.1506,
+  "lon": 13.3279,
+  "slug": "curva-minore",
+  "row": 1167
+ },
+ {
+  "name": "Electroni[k]",
+  "city": "Rennes",
+  "lat": 48.0985,
+  "lon": -1.7009,
+  "slug": "electroni-k",
+  "row": 1168
+ },
+ {
+  "name": "The Japan Foundation, Performing Arts Section (Performing Arts Network Japan)",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "the-japan-foundation-performing-arts-section-performing-arts-network-japan",
+  "row": 1169
+ },
+ {
+  "name": "Japan Society for Contemporary Music (JSCM, ISCM Japan section)",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "japan-society-for-contemporary-music-jscm-iscm-japan-section",
+  "row": 1170
+ },
+ {
+  "name": "Polymorphous Space (Tetsuo Kogawa)",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "polymorphous-space-tetsuo-kogawa",
+  "row": 1171
+ },
+ {
+  "name": "Nanahari (七針, .ftftftf.)",
+  "city": "Tokyo",
+  "lat": 35.6763,
+  "lon": 139.7807,
+  "slug": "nanahari-ftftftf",
+  "row": 1172
+ },
+ {
+  "name": "SCOOL",
+  "city": "Mitaka",
+  "lat": 35.6994,
+  "lon": 139.561,
+  "slug": "scool",
+  "row": 1173
+ },
+ {
+  "name": "Sapporo International Art Festival (SIAF)",
+  "city": "Sapporo",
+  "lat": 43.0002,
+  "lon": 141.4267,
+  "slug": "sapporo-international-art-festival-siaf",
+  "row": 1174
+ },
+ {
+  "name": "KITCHEN. LABEL",
+  "city": "Tokyo",
+  "lat": 1.3521,
+  "lon": 103.8198,
+  "slug": "kitchen-label",
+  "row": 1175
+ },
+ {
+  "name": "AiR @7artscafe (Edeiken International Arts Foundation)",
+  "city": "Yokohama",
+  "lat": 35.4435,
+  "lon": 139.6278,
+  "slug": "air-7artscafe-edeiken-international-arts-foundation",
+  "row": 1176
+ },
+ {
+  "name": "VIPO, Project to Support Emerging Media Arts Creators",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "vipo-project-to-support-emerging-media-arts-creators",
+  "row": 1177
+ },
+ {
+  "name": "Tokonomato",
+  "city": "Nagano",
+  "lat": 36.6485,
+  "lon": 138.195,
+  "slug": "tokonomato",
+  "row": 1178
+ },
+ {
+  "name": "Togatta Residence 044 (Maruyoshi)",
+  "city": "Zao",
+  "lat": 38.1225,
+  "lon": 140.5808,
+  "slug": "togatta-residence-044-maruyoshi",
+  "row": 1179
+ },
+ {
+  "name": "NIJIRI (Asuka Fujiwara DAO)",
+  "city": "Kashihara",
+  "lat": 34.508,
+  "lon": 135.8104,
+  "slug": "nijiri-asuka-fujiwara-dao",
+  "row": 1180
+ },
+ {
+  "name": "Cross Play Higashimatsuyama",
+  "city": "Higashimatsuyama",
+  "lat": 36.0422,
+  "lon": 139.4,
+  "slug": "cross-play-higashimatsuyama",
+  "row": 1181
+ },
+ {
+  "name": "6okken",
+  "city": "Fujikawaguchiko",
+  "lat": 35.5311,
+  "lon": 138.7386,
+  "slug": "6okken",
+  "row": 1182
+ },
+ {
+  "name": "MOYA Creative Residence",
+  "city": "Kaneyama",
+  "lat": 38.8834,
+  "lon": 140.3393,
+  "slug": "moya-creative-residence",
+  "row": 1183
+ },
+ {
+  "name": "ARKO, Artist in Residence Kurashiki, Ohara",
+  "city": "Kurashiki",
+  "lat": 34.6044,
+  "lon": 133.7621,
+  "slug": "arko-artist-in-residence-kurashiki-ohara",
+  "row": 1184
+ },
+ {
+  "name": "The Museum of Art, Kochi",
+  "city": "Kochi",
+  "lat": 33.5613,
+  "lon": 133.5732,
+  "slug": "the-museum-of-art-kochi",
+  "row": 1185
+ },
+ {
+  "name": "Shinano Omachi Artist in Residence",
+  "city": "Omachi",
+  "lat": 36.4999,
+  "lon": 137.8613,
+  "slug": "shinano-omachi-artist-in-residence",
+  "row": 1186
+ },
+ {
+  "name": "FAIR: Fuwari no Mori International Artist in Residence",
+  "city": "Narita",
+  "lat": 35.7767,
+  "lon": 140.3187,
+  "slug": "fair-fuwari-no-mori-international-artist-in-residence",
+  "row": 1187
+ },
+ {
+  "name": "Oishida AIR",
+  "city": "Oishida",
+  "lat": 38.5994,
+  "lon": 140.3718,
+  "slug": "oishida-air",
+  "row": 1188
+ },
+ {
+  "name": "Bridge Studio",
+  "city": "Kyoto",
+  "lat": 35.0264,
+  "lon": 135.7926,
+  "slug": "bridge-studio",
+  "row": 1189
+ },
+ {
+  "name": "Extreme Cold Art Festival eastern Hokkaido AIR",
+  "city": "Teshikaga",
+  "lat": 43.4853,
+  "lon": 144.4593,
+  "slug": "extreme-cold-art-festival-eastern-hokkaido-air",
+  "row": 1190
+ },
+ {
+  "name": "iki base artist in residence",
+  "city": "Iki",
+  "lat": 33.7485,
+  "lon": 129.7814,
+  "slug": "iki-base-artist-in-residence",
+  "row": 1191
+ },
+ {
+  "name": "ONVO STUDIO INAMACHI",
+  "city": "Ina",
+  "lat": 35.9891,
+  "lon": 139.6362,
+  "slug": "onvo-studio-inamachi",
+  "row": 1192
+ },
+ {
+  "name": "BEPPU PROJECT (KIYOSHIMA Apartment)",
+  "city": "Beppu",
+  "lat": 33.2815,
+  "lon": 131.501,
+  "slug": "beppu-project-kiyoshima-apartment",
+  "row": 1193
+ },
+ {
+  "name": "HUB Lab. AIR",
+  "city": "Okayama",
+  "lat": 34.6562,
+  "lon": 133.9194,
+  "slug": "hub-lab-air",
+  "row": 1194
+ },
+ {
+  "name": "MISHIMA MANGAN ART FESTIVAL AIR",
+  "city": "Mishima",
+  "lat": 35.1263,
+  "lon": 138.9111,
+  "slug": "mishima-mangan-art-festival-air",
+  "row": 1195
+ },
+ {
+  "name": "Platform-L Contemporary Art Center",
+  "city": "Seoul",
+  "lat": 37.5161,
+  "lon": 127.0343,
+  "slug": "platform-l-contemporary-art-center",
+  "row": 1196
+ },
+ {
+  "name": "Not in Catalog (不在话下)",
+  "city": "Beijing",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "slug": "not-in-catalog",
+  "row": 1197
+ },
+ {
+  "name": "Conservatorio Luca Marenzio",
+  "city": "Brescia",
+  "lat": 45.5416,
+  "lon": 10.2118,
+  "slug": "conservatorio-luca-marenzio",
+  "row": 1198
+ },
+ {
+  "name": "Conservatorio Girolamo Frescobaldi",
+  "city": "Ferrara",
+  "lat": 44.8381,
+  "lon": 11.6198,
+  "slug": "conservatorio-girolamo-frescobaldi",
+  "row": 1199
+ },
+ {
+  "name": "Conservatorio Antonio Buzzolla",
+  "city": "Adria",
+  "lat": 45.0546,
+  "lon": 12.0566,
+  "slug": "conservatorio-antonio-buzzolla",
+  "row": 1200
+ },
+ {
+  "name": "Conservatorio Antonio Vivaldi",
+  "city": "Alessandria",
+  "lat": 44.9133,
+  "lon": 8.615,
+  "slug": "conservatorio-antonio-vivaldi",
+  "row": 1201
+ },
+ {
+  "name": "Conservatorio Egidio Romualdo Duni",
+  "city": "Matera",
+  "lat": 40.6664,
+  "lon": 16.6043,
+  "slug": "conservatorio-egidio-romualdo-duni",
+  "row": 1202
+ },
+ {
+  "name": "Conservatorio Vincenzo Bellini",
+  "city": "Catania",
+  "lat": 37.5079,
+  "lon": 15.083,
+  "slug": "conservatorio-vincenzo-bellini",
+  "row": 1203
+ },
+ {
+  "name": "Conservatorio Arrigo Boito",
+  "city": "Parma",
+  "lat": 44.8015,
+  "lon": 10.3279,
+  "slug": "conservatorio-arrigo-boito",
+  "row": 1204
+ },
+ {
+  "name": "Politecnico di Milano",
+  "city": "Milano",
+  "lat": 45.4781,
+  "lon": 9.2273,
+  "slug": "politecnico-di-milano",
+  "row": 1205
+ },
+ {
+  "name": "Conservatorio Tito Schipa",
+  "city": "Lecce",
+  "lat": 40.3515,
+  "lon": 18.175,
+  "slug": "conservatorio-tito-schipa",
+  "row": 1206
+ },
+ {
+  "name": "Conservatorio Francesco Venezze",
+  "city": "Rovigo",
+  "lat": 45.0703,
+  "lon": 11.79,
+  "slug": "conservatorio-francesco-venezze",
+  "row": 1207
+ },
+ {
+  "name": "Conservatorio Giuseppe Verdi di Torino",
+  "city": "Torino",
+  "lat": 45.0627,
+  "lon": 7.6823,
+  "slug": "conservatorio-giuseppe-verdi-di-torino",
+  "row": 1208
+ },
+ {
+  "name": "Conservatorio Lucio Campiani",
+  "city": "Mantova",
+  "lat": 45.1564,
+  "lon": 10.7914,
+  "slug": "conservatorio-lucio-campiani",
+  "row": 1209
+ },
+ {
+  "name": "Università degli Studi di Milano, LIM Laboratorio di Informatica Musicale",
+  "city": "Milano",
+  "lat": 45.4766,
+  "lon": 9.2306,
+  "slug": "universita-degli-studi-di-milano-lim-laboratorio-di-informatica-musicale",
+  "row": 1210
+ },
+ {
+  "name": "Accademia Nazionale di Santa Cecilia",
+  "city": "Roma",
+  "lat": 41.9294,
+  "lon": 12.4746,
+  "slug": "accademia-nazionale-di-santa-cecilia",
+  "row": 1211
+ },
+ {
+  "name": "Università Ca' Foscari Venezia",
+  "city": "Venezia",
+  "lat": 45.4343,
+  "lon": 12.3266,
+  "slug": "universita-ca-foscari-venezia",
+  "row": 1212
+ },
+ {
+  "name": "Accademia di Belle Arti G. Carrara, Bergamo",
+  "city": "Bergamo",
+  "lat": 45.7039,
+  "lon": 9.6726,
+  "slug": "accademia-di-belle-arti-g-carrara-bergamo",
+  "row": 1213
+ },
+ {
+  "name": "Università di Bologna",
+  "city": "Bologna",
+  "lat": 44.4963,
+  "lon": 11.3527,
+  "slug": "universita-di-bologna",
+  "row": 1214
+ },
+ {
+  "name": "Università di Bologna, DAMS",
+  "city": "Bologna",
+  "lat": 44.4963,
+  "lon": 11.3527,
+  "slug": "universita-di-bologna-dams",
+  "row": 1215
+ },
+ {
+  "name": "Università Iuav di Venezia, SSH! Sound Studies Hub",
+  "city": "Venezia",
+  "lat": 45.4373,
+  "lon": 12.3214,
+  "slug": "universita-iuav-di-venezia-ssh-sound-studies-hub",
+  "row": 1216
+ },
+ {
+  "name": "Conservatorio Stanislao Giacomantonio",
+  "city": "Cosenza",
+  "lat": 39.2983,
+  "lon": 16.2537,
+  "slug": "conservatorio-stanislao-giacomantonio",
+  "row": 1217
+ },
+ {
+  "name": "Conservatorio Claudio Monteverdi",
+  "city": "Bolzano",
+  "lat": 46.4983,
+  "lon": 11.3548,
+  "slug": "conservatorio-claudio-monteverdi",
+  "row": 1218
+ },
+ {
+  "name": "Conservatorio F. A. Bonporti",
+  "city": "Trento",
+  "lat": 46.0679,
+  "lon": 11.1211,
+  "slug": "conservatorio-f-a-bonporti",
+  "row": 1219
+ },
+ {
+  "name": "Conservatorio Gaetano Braga",
+  "city": "Teramo",
+  "lat": 42.6589,
+  "lon": 13.7044,
+  "slug": "conservatorio-gaetano-braga",
+  "row": 1220
+ },
+ {
+  "name": "Università di Genova, Casa Paganini InfoMus",
+  "city": "Genova",
+  "lat": 44.4125,
+  "lon": 8.9284,
+  "slug": "universita-di-genova-casa-paganini-infomus",
+  "row": 1221
+ },
+ {
+  "name": "Atomi University, Atomi Information Science and Arts Center (AISAC)",
+  "city": "Tokyo",
+  "lat": 35.7178,
+  "lon": 139.7409,
+  "slug": "atomi-university-atomi-information-science-and-arts-center-aisac",
+  "row": 1222
+ },
+ {
+  "name": "Tokyo University of the Arts, Graduate School of Film and New Media",
+  "city": "Yokohama",
+  "lat": 35.4497,
+  "lon": 139.6364,
+  "slug": "tokyo-university-of-the-arts-graduate-school-of-film-and-new-media",
+  "row": 1223
+ },
+ {
+  "name": "Tokyo",
+  "city": "Tokyo",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "slug": "tokyo",
+  "row": 1224
+ },
+ {
+  "name": "Kobe University",
+  "city": "Kobe",
+  "lat": 34.7255,
+  "lon": 135.2367,
+  "slug": "kobe-university",
+  "row": 1225
+ },
+ {
+  "name": "Yokohama National University",
+  "city": "Yokohama",
+  "lat": 35.4741,
+  "lon": 139.591,
+  "slug": "yokohama-national-university",
+  "row": 1226
+ },
+ {
+  "name": "Tokyo University of the Arts, Art Media Center",
+  "city": "Tokyo",
+  "lat": 35.7194,
+  "lon": 139.773,
+  "slug": "tokyo-university-of-the-arts-art-media-center",
+  "row": 1227
+ },
+ {
+  "name": "Tokyo University of Foreign Studies",
+  "city": "Fuchu, Tokyo",
+  "lat": 35.6644,
+  "lon": 139.4799,
+  "slug": "tokyo-university-of-foreign-studies",
+  "row": 1228
+ },
+ {
+  "name": "Temple University, Japan Campus",
+  "city": "Tokyo",
+  "lat": 35.6436,
+  "lon": 139.6694,
+  "slug": "temple-university-japan-campus",
+  "row": 1229
+ },
+ {
+  "name": "play rec (co founder Wang Changcun)",
+  "city": "Shanghai and Hangzhou",
+  "lat": 30.2741,
+  "lon": 120.1552,
+  "slug": "play-rec-co-founder-wang-changcun",
+  "row": 1230
+ },
+ {
+  "name": "Cittadellarte, Fondazione Pistoletto",
+  "city": "Biella",
+  "lat": 45.5726,
+  "lon": 8.0556,
+  "slug": "cittadellarte-fondazione-pistoletto",
+  "row": 1231
+ },
+ {
+  "name": "Fondazione Archivio Luigi Nono",
+  "city": "Venezia",
+  "lat": 45.4256,
+  "lon": 12.3239,
+  "slug": "fondazione-archivio-luigi-nono",
+  "row": 1232
+ },
+ {
+  "name": "Spekk",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "spekk",
+  "row": 1233
+ },
+ {
+  "name": "FLAU",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "flau",
+  "row": 1234
+ },
+ {
+  "name": "Design and Creative Center Kobe (KIITO)",
+  "city": "Kobe",
+  "lat": 34.6851,
+  "lon": 135.1992,
+  "slug": "design-and-creative-center-kobe-kiito",
+  "row": 1235
+ },
+ {
+  "name": "Sendai Mediatheque (せんだいメディアテーク)",
+  "city": "Sendai",
+  "lat": 38.2654,
+  "lon": 140.8657,
+  "slug": "sendai-mediatheque",
+  "row": 1236
+ },
+ {
+  "name": "Civic Creative Base Tokyo (CCBT)",
+  "city": "Tokyo",
+  "lat": 35.6711,
+  "lon": 139.7038,
+  "slug": "civic-creative-base-tokyo-ccbt",
+  "row": 1237
+ },
+ {
+  "name": "Namba Bears (難波BEARS)",
+  "city": "Osaka",
+  "lat": 34.6596,
+  "lon": 135.5,
+  "slug": "namba-bears-bears",
+  "row": 1238
+ },
+ {
+  "name": "Akihabara Club Goodman (秋葉原クラブグッドマン)",
+  "city": "Tokyo",
+  "lat": 35.6972,
+  "lon": 139.7764,
+  "slug": "akihabara-club-goodman",
+  "row": 1239
+ },
+ {
+  "name": "MagaYura",
+  "city": "Osaka",
+  "lat": 34.6952,
+  "lon": 135.5012,
+  "slug": "magayura",
+  "row": 1240
+ },
+ {
+  "name": "Tobira Records",
+  "city": "Kasai",
+  "lat": 34.9287,
+  "lon": 134.8308,
+  "slug": "tobira-records",
+  "row": 1241
+ },
+ {
+  "name": "Nakanojo Biennale (中之条ビエンナーレ)",
+  "city": "Nakanojo",
+  "lat": 36.6216,
+  "lon": 138.8369,
+  "slug": "nakanojo-biennale",
+  "row": 1242
+ },
+ {
+  "name": "Oku-Noto Triennale (奥能登国際芸術祭)",
+  "city": "Suzu",
+  "lat": 37.4369,
+  "lon": 137.2607,
+  "slug": "oku-noto-triennale",
+  "row": 1243
+ },
+ {
+  "name": "MSCTY (Music City)",
+  "city": "Tokyo",
+  "lat": 35.6965,
+  "lon": 139.7004,
+  "slug": "mscty-music-city",
+  "row": 1244
+ },
+ {
+  "name": "Book More Women",
+  "city": "North Andover",
+  "lat": 42.6987,
+  "lon": -71.1351,
+  "slug": "book-more-women",
+  "row": 1245
+ },
+ {
+  "name": "Tokyo Gig Guide",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "tokyo-gig-guide",
+  "row": 1246
+ },
+ {
+  "name": "Napoli Totale Elettronica (napoliGROUND, Marginale festival)",
+  "city": "Napoli",
+  "lat": 40.8518,
+  "lon": 14.2681,
+  "slug": "napoli-totale-elettronica-napoliground-marginale-festival",
+  "row": 1247
+ },
+ {
+  "name": "Fondazione Isabella Scelsi",
+  "city": "Roma",
+  "lat": 41.8911,
+  "lon": 12.4846,
+  "slug": "fondazione-isabella-scelsi",
+  "row": 1248
+ },
+ {
+  "name": "Electropark",
+  "city": "Genova",
+  "lat": 44.4071,
+  "lon": 8.9347,
+  "slug": "electropark",
+  "row": 1249
+ },
+ {
+  "name": "Centro d'Arte dell'Università di Padova",
+  "city": "Padova",
+  "lat": 45.4359,
+  "lon": 11.8872,
+  "slug": "centro-d-arte-dell-universita-di-padova",
+  "row": 1250
+ },
+ {
+  "name": "Ramdom (Kora Centro del Contemporaneo)",
+  "city": "Castrignano de' Greci",
+  "lat": 40.1746,
+  "lon": 18.2956,
+  "slug": "ramdom-kora-centro-del-contemporaneo",
+  "row": 1251
+ },
+ {
+  "name": "Fondazione Romaeuropa",
+  "city": "Roma",
+  "lat": 41.8719,
+  "lon": 12.477,
+  "slug": "fondazione-romaeuropa",
+  "row": 1252
+ },
+ {
+  "name": "Villa Filanda Antonini",
+  "city": "Villorba",
+  "lat": 45.7212,
+  "lon": 12.2814,
+  "slug": "villa-filanda-antonini",
+  "row": 1253
+ },
+ {
+  "name": "Nocefresca Artist Residency",
+  "city": "Milis",
+  "lat": 40.0503,
+  "lon": 8.6379,
+  "slug": "nocefresca-artist-residency",
+  "row": 1254
+ },
+ {
+  "name": "Centro Musica Modena (71MusicHub)",
+  "city": "Modena",
+  "lat": 44.6486,
+  "lon": 10.946,
+  "slug": "centro-musica-modena-71musichub",
+  "row": 1255
+ },
+ {
+  "name": "Sotterranea APS (Piedicavallo Festival, Lüria)",
+  "city": "Piedicavallo",
+  "lat": 45.6893,
+  "lon": 7.9529,
+  "slug": "sotterranea-aps-piedicavallo-festival-luria",
+  "row": 1256
+ },
+ {
+  "name": "Open Sound Festival (Multietnica)",
+  "city": "Matera and Miglionico",
+  "lat": 40.5691,
+  "lon": 16.5013,
+  "slug": "open-sound-festival-multietnica",
+  "row": 1257
+ },
+ {
+  "name": "Bonambi",
+  "city": "Brussels",
+  "lat": 50.8477,
+  "lon": 4.3572,
+  "slug": "bonambi",
+  "row": 1258
+ },
+ {
+  "name": "Kolgruvan",
+  "city": "Gothenburg",
+  "lat": 57.7227,
+  "lon": 11.9692,
+  "slug": "kolgruvan",
+  "row": 1259
+ },
+ {
+  "name": "Daegu International Computer Music Festival (DICMF)",
+  "city": "Daegu",
+  "lat": 35.8991,
+  "lon": 128.6392,
+  "slug": "daegu-international-computer-music-festival-dicmf",
+  "row": 1260
+ },
+ {
+  "name": "Art Korea Lab (Korea Arts Management Service)",
+  "city": "Seoul",
+  "lat": 37.5947,
+  "lon": 126.9633,
+  "slug": "art-korea-lab-korea-arts-management-service",
+  "row": 1261
+ },
+ {
+  "name": "Music Research Center, Hanyang University",
+  "city": "Seoul",
+  "lat": 37.5572,
+  "lon": 127.0454,
+  "slug": "music-research-center-hanyang-university",
+  "row": 1262
+ },
+ {
+  "name": "Université Bordeaux Montaigne",
+  "city": "Pessac",
+  "lat": 44.7967,
+  "lon": -0.6178,
+  "slug": "universite-bordeaux-montaigne",
+  "row": 1263
+ },
+ {
+  "name": "Université de Rouen Normandie",
+  "city": "Mont-Saint-Aignan",
+  "lat": 49.4597,
+  "lon": 1.0667,
+  "slug": "universite-de-rouen-normandie",
+  "row": 1264
+ },
+ {
+  "name": "Université de Strasbourg (INSPÉ, ACCRA)",
+  "city": "Strasbourg",
+  "lat": 48.58,
+  "lon": 7.765,
+  "slug": "universite-de-strasbourg-inspe-accra",
+  "row": 1265
+ },
+ {
+  "name": "Bordeaux INP (ENSEIRB-MATMECA), LaBRI and SCRIME",
+  "city": "Talence",
+  "lat": 44.8066,
+  "lon": -0.6056,
+  "slug": "bordeaux-inp-enseirb-matmeca-labri-and-scrime",
+  "row": 1266
+ },
+ {
+  "name": "Beaux-Arts de Paris",
+  "city": "Paris",
+  "lat": 48.8566,
+  "lon": 2.3334,
+  "slug": "beaux-arts-de-paris",
+  "row": 1267
+ },
+ {
+  "name": "École Supérieure de Musique Bourgogne-Franche-Comté (ESM BFC)",
+  "city": "Dijon",
+  "lat": 47.322,
+  "lon": 5.0415,
+  "slug": "ecole-superieure-de-musique-bourgogne-franche-comte-esm-bfc",
+  "row": 1268
+ },
+ {
+  "name": "Universitat Politècnica de València",
+  "city": "Valencia",
+  "lat": 39.481,
+  "lon": -0.341,
+  "slug": "universitat-politecnica-de-valencia",
+  "row": 1269
+ },
+ {
+  "name": "Universidad Complutense de Madrid",
+  "city": "Madrid",
+  "lat": 40.447,
+  "lon": -3.729,
+  "slug": "universidad-complutense-de-madrid",
+  "row": 1270
+ },
+ {
+  "name": "University of Macedonia, Department of Music Science and Art",
+  "city": "Thessaloniki",
+  "lat": 40.625,
+  "lon": 22.96,
+  "slug": "university-of-macedonia-department-of-music-science-and-art",
+  "row": 1271
+ },
+ {
+  "name": "University of Ioannina, Department of Music Studies",
+  "city": "Arta",
+  "lat": 39.16,
+  "lon": 20.985,
+  "slug": "university-of-ioannina-department-of-music-studies",
+  "row": 1272
+ },
+ {
+  "name": "University of the Peloponnese, Department of Performing and Digital Arts",
+  "city": "Nafplio",
+  "lat": 37.568,
+  "lon": 22.806,
+  "slug": "university-of-the-peloponnese-department-of-performing-and-digital-arts",
+  "row": 1273
+ },
+ {
+  "name": "University of Thessaly, Department of Culture and Creative Media and Industries",
+  "city": "Volos",
+  "lat": 39.362,
+  "lon": 22.942,
+  "slug": "university-of-thessaly-department-of-culture-and-creative-media-and-industries",
+  "row": 1274
+ },
+ {
+  "name": "Aristotle University of Thessaloniki, School of Film",
+  "city": "Thessaloniki",
+  "lat": 40.63,
+  "lon": 22.959,
+  "slug": "aristotle-university-of-thessaloniki-school-of-film",
+  "row": 1275
+ },
+ {
+  "name": "University of the Aegean, Department of Cultural Technology and Communication",
+  "city": "Mytilene",
+  "lat": 39.104,
+  "lon": 26.555,
+  "slug": "university-of-the-aegean-department-of-cultural-technology-and-communication",
+  "row": 1276
+ },
+ {
+  "name": "Zhejiang University",
+  "city": "Hangzhou",
+  "lat": 30.264,
+  "lon": 120.124,
+  "slug": "zhejiang-university",
+  "row": 1277
+ },
+ {
+  "name": "Tsinghua University, Academy of Arts and Design",
+  "city": "Beijing",
+  "lat": 40.0,
+  "lon": 116.326,
+  "slug": "tsinghua-university-academy-of-arts-and-design",
+  "row": 1278
+ },
+ {
+  "name": "Lieu multiple (Espace Mendès France)",
+  "city": "Poitiers",
+  "lat": 46.5803,
+  "lon": 0.3485,
+  "slug": "lieu-multiple-espace-mendes-france",
+  "row": 1279
+ },
+ {
+  "name": "Futurs Composés",
+  "city": "Paris",
+  "lat": 48.857,
+  "lon": 2.4332,
+  "slug": "futurs-composes",
+  "row": 1280
+ },
+ {
+  "name": "Fondation Royaumont",
+  "city": "Asnières-sur-Oise",
+  "lat": 49.1475,
+  "lon": 2.3846,
+  "slug": "fondation-royaumont",
+  "row": 1281
+ },
+ {
+  "name": "Chroniques (Seconde Nature and ZINC)",
+  "city": "Marseille and Aix-en-Provence",
+  "lat": 43.5323,
+  "lon": 5.451,
+  "slug": "chroniques-seconde-nature-and-zinc",
+  "row": 1282
+ },
+ {
+  "name": "GMVL, Groupe de Musiques Vivantes de Lyon",
+  "city": "Lyon",
+  "lat": 45.7556,
+  "lon": 4.826,
+  "slug": "gmvl-groupe-de-musiques-vivantes-de-lyon",
+  "row": 1283
+ },
+ {
+  "name": "Stereolux (Laboratoire Arts et Technologies)",
+  "city": "Nantes",
+  "lat": 47.2051,
+  "lon": -1.5635,
+  "slug": "stereolux-laboratoire-arts-et-technologies",
+  "row": 1284
+ },
+ {
+  "name": "Longueur d'Ondes",
+  "city": "Brest",
+  "lat": 48.3929,
+  "lon": -4.4722,
+  "slug": "longueur-d-ondes",
+  "row": 1285
+ },
+ {
+  "name": "Communauté de communes Vallée du Lot et du Vignoble",
+  "city": "Puy-l'Évêque",
+  "lat": 44.5008,
+  "lon": 1.1322,
+  "slug": "communaute-de-communes-vallee-du-lot-et-du-vignoble",
+  "row": 1286
+ },
+ {
+  "name": "Joya: arte + ecología (Joya: AiR)",
+  "city": "Vélez Blanco",
+  "lat": 37.7633,
+  "lon": -2.0702,
+  "slug": "joya-arte-ecologia-joya-air",
+  "row": 1287
+ },
+ {
+  "name": "Centre d'Art i Natura de Farrera (CAN)",
+  "city": "Farrera",
+  "lat": 42.4971,
+  "lon": 1.2716,
+  "slug": "centre-d-art-i-natura-de-farrera-can",
+  "row": 1288
+ },
+ {
+  "name": "BilbaoArte Fundazioa",
+  "city": "Bilbao",
+  "lat": 43.2529,
+  "lon": -2.9231,
+  "slug": "bilbaoarte-fundazioa",
+  "row": 1289
+ },
+ {
+  "name": "Azkuna Zentroa Alhóndiga Bilbao",
+  "city": "Bilbao",
+  "lat": 43.2599,
+  "lon": -2.9365,
+  "slug": "azkuna-zentroa-alhondiga-bilbao",
+  "row": 1290
+ },
+ {
+  "name": "Tabakalera",
+  "city": "Donostia San Sebastián",
+  "lat": 43.3167,
+  "lon": -1.9758,
+  "slug": "tabakalera",
+  "row": 1291
+ },
+ {
+  "name": "O Castro Art Village",
+  "city": "Ribeira Sacra",
+  "lat": 42.5541,
+  "lon": -8.9922,
+  "slug": "o-castro-art-village",
+  "row": 1292
+ },
+ {
+  "name": "SOLO Castanedo Residency (SOLO Contemporary)",
+  "city": "Castanedo",
+  "lat": 43.4522,
+  "lon": -3.6985,
+  "slug": "solo-castanedo-residency-solo-contemporary",
+  "row": 1293
+ },
+ {
+  "name": "Modulartec, Encontro de Síntese Modular da Coruña",
+  "city": "A Coruña",
+  "lat": 43.1835,
+  "lon": -7.9292,
+  "slug": "modulartec-encontro-de-sintese-modular-da-coruna",
+  "row": 1294
+ },
+ {
+  "name": "Aizkora",
+  "city": "Barcelona",
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "slug": "aizkora",
+  "row": 1295
+ },
+ {
+  "name": "Institute for Provocation (IFP)",
+  "city": "Beijing",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "slug": "institute-for-provocation-ifp",
+  "row": 1296
+ },
+ {
+  "name": "Sonic Seed (Synso modular)",
+  "city": "Hangzhou",
+  "lat": 30.2741,
+  "lon": 120.1552,
+  "slug": "sonic-seed-synso-modular",
+  "row": 1297
+ },
+ {
+  "name": "UCCA Lab",
+  "city": "Beijing and Shanghai",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "slug": "ucca-lab",
+  "row": 1298
+ },
+ {
+  "name": "Iannis Xenakis International Electroacoustic Music Competition (Aristotle University of Thessaloniki)",
+  "city": "Thessaloniki",
+  "lat": 40.6327,
+  "lon": 22.9573,
+  "slug": "iannis-xenakis-international-electroacoustic-music-competition-aristotle-univers",
+  "row": 1299
+ },
+ {
+  "name": "Greek National Opera, Alternative Stage",
+  "city": "Athens",
+  "lat": 37.9393,
+  "lon": 23.6914,
+  "slug": "greek-national-opera-alternative-stage",
+  "row": 1300
+ },
+ {
+  "name": "Pomegranate Arts",
+  "city": "New York",
+  "lat": 40.6206,
+  "lon": -73.964,
+  "slug": "pomegranate-arts",
+  "row": 1301
+ },
+ {
+  "name": "WVR Hastings",
+  "city": "Hastings",
+  "lat": 50.8543,
+  "lon": 0.5735,
+  "slug": "wvr-hastings",
+  "row": 1302
+ },
+ {
+  "name": "LOM",
+  "city": "Bratislava",
+  "lat": 48.1266,
+  "lon": 17.1195,
+  "slug": "lom",
+  "row": 1303
+ },
+ {
+  "name": "New Media Contemporary",
+  "city": "Dallas",
+  "lat": 32.7826,
+  "lon": -96.7671,
+  "slug": "new-media-contemporary",
+  "row": 1304
+ },
+ {
+  "name": "Conservatorio Luisa D'Annunzio",
+  "city": "Pescara",
+  "lat": 42.462,
+  "lon": 14.216,
+  "slug": "conservatorio-luisa-d-annunzio",
+  "row": 1305
+ },
+ {
+  "name": "Università di Padova, CSC Centro di Sonologia Computazionale",
+  "city": "Padova",
+  "lat": 45.408,
+  "lon": 11.887,
+  "slug": "universita-di-padova-csc-centro-di-sonologia-computazionale",
+  "row": 1306
+ },
+ {
+  "name": "Free University of Bozen-Bolzano",
+  "city": "Bolzano",
+  "lat": 46.498,
+  "lon": 11.354,
+  "slug": "free-university-of-bozen-bolzano",
+  "row": 1307
+ },
+ {
+  "name": "Accademia di Belle Arti di Venezia",
+  "city": "Venezia",
+  "lat": 45.431,
+  "lon": 12.327,
+  "slug": "accademia-di-belle-arti-di-venezia",
+  "row": 1308
+ },
+ {
+  "name": "Accademia di Belle Arti di Catania",
+  "city": "Catania",
+  "lat": 37.502,
+  "lon": 15.087,
+  "slug": "accademia-di-belle-arti-di-catania",
+  "row": 1309
+ },
+ {
+  "name": "Conservatorio San Pietro a Majella",
+  "city": "Napoli",
+  "lat": 40.852,
+  "lon": 14.268,
+  "slug": "conservatorio-san-pietro-a-majella",
+  "row": 1310
+ },
+ {
+  "name": "Conservatorio Agostino Steffani",
+  "city": "Castelfranco Veneto",
+  "lat": 45.672,
+  "lon": 11.927,
+  "slug": "conservatorio-agostino-steffani",
+  "row": 1311
+ },
+ {
+  "name": "Cyprus University of Technology, Department of Multimedia and Graphic Arts",
+  "city": "Limassol",
+  "lat": 34.675,
+  "lon": 33.044,
+  "slug": "cyprus-university-of-technology-department-of-multimedia-and-graphic-arts",
+  "row": 1312
+ },
+ {
+  "name": "Cyprus University of Technology, Department of Fine Arts",
+  "city": "Limassol",
+  "lat": 34.675,
+  "lon": 33.044,
+  "slug": "cyprus-university-of-technology-department-of-fine-arts",
+  "row": 1313
+ },
+ {
+  "name": "European University Cyprus, Department of Arts and Humanities",
+  "city": "Nicosia",
+  "lat": 35.157,
+  "lon": 33.379,
+  "slug": "european-university-cyprus-department-of-arts-and-humanities",
+  "row": 1314
+ },
+ {
+  "name": "European University Cyprus, School of Humanities, Social and Education Sciences",
+  "city": "Nicosia",
+  "lat": 35.157,
+  "lon": 33.379,
+  "slug": "european-university-cyprus-school-of-humanities-social-and-education-sciences",
+  "row": 1315
+ },
+ {
+  "name": "Jukan Tateisi (立石従寛)",
+  "city": "Tokyo",
+  "lat": 35.7407,
+  "lon": 139.8483,
+  "slug": "jukan-tateisi",
+  "row": 1316
+ },
+ {
+  "name": "Echigo-Tsumari Art Field (Echigo-Tsumari Art Triennale), NPO Echigo-Tsumari Satoyama Collaborative Organisation",
+  "city": "Tokamachi",
+  "lat": 37.1316,
+  "lon": 138.6151,
+  "slug": "echigo-tsumari-art-field-echigo-tsumari-art-triennale-npo-echigo-tsumari-satoyam",
+  "row": 1317
+ },
+ {
+  "name": "Shuta Hasunuma (蓮沼執太)",
+  "city": "Tokyo",
+  "lat": 35.7718,
+  "lon": 139.7026,
+  "slug": "shuta-hasunuma",
+  "row": 1318
+ },
+ {
+  "name": "Syo Yoshihama (吉濱翔)",
+  "city": "Japan",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "syo-yoshihama",
+  "row": 1319
+ },
+ {
+  "name": "CONTE",
+  "city": "Shuri",
+  "lat": 26.2171,
+  "lon": 127.723,
+  "slug": "conte",
+  "row": 1320
+ },
+ {
+  "name": "Spatial Gathering",
+  "city": "Cardiff",
+  "lat": 51.4837,
+  "lon": -3.1681,
+  "slug": "spatial-gathering",
+  "row": 1321
+ },
+ {
+  "name": "Andrea Peluso",
+  "city": "Udine",
+  "lat": 46.0653,
+  "lon": 13.2373,
+  "slug": "andrea-peluso",
+  "row": 1322
+ },
+ {
+  "name": "Aeson festival (Associazione Ecopark ETS)",
+  "city": "Fiumicello",
+  "lat": 45.8003,
+  "lon": 13.4302,
+  "slug": "aeson-festival-associazione-ecopark-ets",
+  "row": 1323
+ },
+ {
+  "name": "Time in Jazz",
+  "city": "Berchidda",
+  "lat": 40.7863,
+  "lon": 9.1643,
+  "slug": "time-in-jazz",
+  "row": 1324
+ },
+ {
+  "name": "Bronson Produzioni (Transmissions festival)",
+  "city": "Ravenna",
+  "lat": 44.3821,
+  "lon": 12.2009,
+  "slug": "bronson-produzioni-transmissions-festival",
+  "row": 1325
+ },
+ {
+  "name": "Sentieri Selvaggi",
+  "city": "Milano",
+  "lat": 45.5026,
+  "lon": 9.2214,
+  "slug": "sentieri-selvaggi",
+  "row": 1326
+ },
+ {
+  "name": "Festival 5 Giornate",
+  "city": "Milano",
+  "lat": 45.4621,
+  "lon": 9.2071,
+  "slug": "festival-5-giornate",
+  "row": 1327
+ },
+ {
+  "name": "Musicamorfosi",
+  "city": "Seveso",
+  "lat": 45.6501,
+  "lon": 9.1439,
+  "slug": "musicamorfosi",
+  "row": 1328
+ },
+ {
+  "name": "VacuaMoenia",
+  "city": "Sicily",
+  "lat": 37.6292,
+  "lon": 13.7536,
+  "slug": "vacuamoenia",
+  "row": 1329
+ },
+ {
+  "name": "Francesco Fonassi",
+  "city": "Brescia",
+  "lat": 45.5416,
+  "lon": 10.2118,
+  "slug": "francesco-fonassi",
+  "row": 1330
+ },
+ {
+  "name": "Giulio Aldinucci",
+  "city": "Siena",
+  "lat": 43.3247,
+  "lon": 11.3215,
+  "slug": "giulio-aldinucci",
+  "row": 1331
+ },
+ {
+  "name": "Haco (ハコ)",
+  "city": "Kobe",
+  "lat": 34.691,
+  "lon": 135.1955,
+  "slug": "haco",
+  "row": 1332
+ },
+ {
+  "name": "Nami Sato (佐藤那美)",
+  "city": "Sendai",
+  "lat": 38.2682,
+  "lon": 140.8694,
+  "slug": "nami-sato",
+  "row": 1333
+ },
+ {
+  "name": "Kazumichi Komatsu (madegg)",
+  "city": "Kyoto",
+  "lat": 35.0183,
+  "lon": 135.7394,
+  "slug": "kazumichi-komatsu-madegg",
+  "row": 1334
+ },
+ {
+  "name": "Yutaka Hirasaka",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "yutaka-hirasaka",
+  "row": 1335
+ },
+ {
+  "name": "Elico Suzuki (suzueri, 鈴木英倫子)",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "elico-suzuki-suzueri",
+  "row": 1336
+ },
+ {
+  "name": "Geinoh Yamashirogumi (芸能山城組)",
+  "city": "Nakano",
+  "lat": 35.7035,
+  "lon": 139.6864,
+  "slug": "geinoh-yamashirogumi",
+  "row": 1337
+ },
+ {
+  "name": "Kanazawa International Experimental Music Festival (KEMF), Naya Collective",
+  "city": "Kanazawa",
+  "lat": 36.5805,
+  "lon": 136.6504,
+  "slug": "kanazawa-international-experimental-music-festival-kemf-naya-collective",
+  "row": 1338
+ },
+ {
+  "name": "Tomomi Adachi (足立智美)",
+  "city": "Kanazawa",
+  "lat": 36.5597,
+  "lon": 136.652,
+  "slug": "tomomi-adachi",
+  "row": 1339
+ },
+ {
+  "name": "Hideaki Shimada (Agencement)",
+  "city": "Kanazawa",
+  "lat": 36.5597,
+  "lon": 136.652,
+  "slug": "hideaki-shimada-agencement",
+  "row": 1340
+ },
+ {
+  "name": "Kebko Music (Akiko Kiyama)",
+  "city": "Tokyo",
+  "lat": 35.6764,
+  "lon": 139.65,
+  "slug": "kebko-music-akiko-kiyama",
+  "row": 1341
+ },
+ {
+  "name": "night cruising (NC LLC)",
+  "city": "Kyoto",
+  "lat": 35.0116,
+  "lon": 135.7681,
+  "slug": "night-cruising-nc-llc",
+  "row": 1342
+ },
+ {
+  "name": "daborabo (Miho Yamazaki)",
+  "city": "Matsumoto",
+  "lat": 36.224,
+  "lon": 137.961,
+  "slug": "daborabo-miho-yamazaki",
+  "row": 1343
+ },
+ {
+  "name": "Radio Città Fujiko",
+  "city": "Bologna",
+  "lat": 44.5316,
+  "lon": 11.3147,
+  "slug": "radio-citta-fujiko",
+  "row": 1344
+ },
+ {
+  "name": "Kawol SamarQandi (PLAKA for EARDRUM)",
+  "city": "Yokohama and Hayama",
+  "lat": 35.272,
+  "lon": 139.5862,
+  "slug": "kawol-samarqandi-plaka-for-eardrum",
+  "row": 1345
+ },
+ {
+  "name": "Tsukuba DTM Lab, University of Tsukuba",
+  "city": "Tsukuba",
+  "lat": 36.1111,
+  "lon": 140.097,
+  "slug": "tsukuba-dtm-lab-university-of-tsukuba",
+  "row": 1346
+ },
+ {
+  "name": "Agapi Zarda",
+  "city": "Athens",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "slug": "agapi-zarda",
+  "row": 1347
+ },
+ {
+  "name": "KOSTADIS (Kostadis Michail)",
+  "city": "Athens",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "slug": "kostadis-kostadis-michail",
+  "row": 1348
+ },
+ {
+  "name": "Université Lumière Lyon 2",
+  "city": "Lyon",
+  "lat": 45.749,
+  "lon": 4.868,
+  "slug": "universite-lumiere-lyon-2",
+  "row": 1349
+ },
+ {
+  "name": "Le Mans Université",
+  "city": "Le Mans",
+  "lat": 48.0156,
+  "lon": 0.1617,
+  "slug": "le-mans-universite",
+  "row": 1350
+ },
+ {
+  "name": "Université Lumière Lyon 2, CFMI de Lyon",
+  "city": "Lyon",
+  "lat": 45.749,
+  "lon": 4.868,
+  "slug": "universite-lumiere-lyon-2-cfmi-de-lyon",
+  "row": 1351
+ },
+ {
+  "name": "Andys Skordis",
+  "city": "Nicosia",
+  "lat": 35.1698,
+  "lon": 33.3571,
+  "slug": "andys-skordis",
+  "row": 1352
+ },
+ {
+  "name": "Nickos Harizanos",
+  "city": "Athens",
+  "lat": 37.9967,
+  "lon": 23.7164,
+  "slug": "nickos-harizanos",
+  "row": 1353
+ },
+ {
+  "name": "Andreas Monopolis",
+  "city": "Corfu",
+  "lat": 39.6243,
+  "lon": 19.9217,
+  "slug": "andreas-monopolis",
+  "row": 1354
+ },
+ {
+  "name": "Stelios Giannoulakis",
+  "city": "Athens",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "slug": "stelios-giannoulakis",
+  "row": 1355
+ },
+ {
+  "name": "Vassilis Roupas",
+  "city": "Athens",
+  "lat": 37.9756,
+  "lon": 23.7185,
+  "slug": "vassilis-roupas",
+  "row": 1356
+ },
+ {
+  "name": "Eleni Skarkou",
+  "city": "Athens",
+  "lat": 38.0014,
+  "lon": 23.7242,
+  "slug": "eleni-skarkou",
+  "row": 1357
+ },
+ {
+  "name": "Eli Gras",
+  "city": "Barcelona",
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "slug": "eli-gras",
+  "row": 1358
+ },
+ {
+  "name": "Clara Brea",
+  "city": "Asturias",
+  "lat": 43.2504,
+  "lon": -5.9833,
+  "slug": "clara-brea",
+  "row": 1359
+ },
+ {
+  "name": "Poupées Électriques",
+  "city": "Madrid",
+  "lat": 40.4167,
+  "lon": -3.7033,
+  "slug": "poupees-electriques",
+  "row": 1360
+ },
+ {
+  "name": "Néxodos (Colectivo de Arte Contemporáneo) and Vestíbulo label",
+  "city": "Asturias and Castilla y León",
+  "lat": 41.8357,
+  "lon": -4.3976,
+  "slug": "nexodos-colectivo-de-arte-contemporaneo-and-vestibulo-label",
+  "row": 1361
+ },
+ {
+  "name": "Granada ImproFest",
+  "city": "Granada",
+  "lat": 37.1825,
+  "lon": -3.6012,
+  "slug": "granada-improfest",
+  "row": 1362
+ },
+ {
+  "name": "Juan Matos Capote",
+  "city": "Canary Islands",
+  "lat": 28.2916,
+  "lon": -16.6291,
+  "slug": "juan-matos-capote",
+  "row": 1363
+ },
+ {
+  "name": "Edith Alonso",
+  "city": "Madrid",
+  "lat": 40.4167,
+  "lon": -3.7033,
+  "slug": "edith-alonso",
+  "row": 1364
+ },
+ {
+  "name": "Neutral Ground Contemporary Art Forum (Yvonne Niegas, Gallery Assistant)",
+  "city": "Regina",
+  "lat": 50.4452,
+  "lon": -104.6189,
+  "slug": "neutral-ground-contemporary-art-forum-yvonne-niegas-gallery-assistant",
+  "row": 1365
+ },
+ {
+  "name": "Optical Sound",
+  "city": "Paris",
+  "lat": 48.8575,
+  "lon": 2.3514,
+  "slug": "optical-sound",
+  "row": 1366
+ },
+ {
+  "name": "Kythibong",
+  "city": "Rezé",
+  "lat": 47.1783,
+  "lon": -1.5443,
+  "slug": "kythibong",
+  "row": 1367
+ },
+ {
+  "name": "Bruit Clair Records",
+  "city": "Nantes",
+  "lat": 47.2135,
+  "lon": -1.5886,
+  "slug": "bruit-clair-records",
+  "row": 1368
+ },
+ {
+  "name": "Einstein on the Beach (Yan Beigbeder)",
+  "city": "Bordeaux",
+  "lat": 44.8335,
+  "lon": -0.5734,
+  "slug": "einstein-on-the-beach-yan-beigbeder",
+  "row": 1369
+ },
+ {
+  "name": "La Malterie musiques",
+  "city": "Lille",
+  "lat": 50.6199,
+  "lon": 3.054,
+  "slug": "la-malterie-musiques",
+  "row": 1370
+ },
+ {
+  "name": "Le Périscope",
+  "city": "Lyon",
+  "lat": 45.747,
+  "lon": 4.8276,
+  "slug": "le-periscope",
+  "row": 1371
+ },
+ {
+  "name": "Jazz à Luz (Association Jazz Pyr')",
+  "city": "Luz Saint Sauveur",
+  "lat": 42.8706,
+  "lon": -0.0046,
+  "slug": "jazz-a-luz-association-jazz-pyr",
+  "row": 1372
+ },
+ {
+  "name": "Raphaël Bastide",
+  "city": "Montreuil",
+  "lat": 48.8618,
+  "lon": 2.4466,
+  "slug": "raphael-bastide",
+  "row": 1373
+ },
+ {
+  "name": "Antoine Le Dreff (René Danger, Toni Caillou)",
+  "city": "Rennes",
+  "lat": 48.1173,
+  "lon": -1.6778,
+  "slug": "antoine-le-dreff-rene-danger-toni-caillou",
+  "row": 1374
+ },
+ {
+  "name": "PiedNu",
+  "city": "Le Havre",
+  "lat": 49.5046,
+  "lon": 0.1219,
+  "slug": "piednu",
+  "row": 1375
+ },
+ {
+  "name": "*Duuu radio",
+  "city": "Paris",
+  "lat": 48.8939,
+  "lon": 2.3884,
+  "slug": "duuu-radio",
+  "row": 1376
+ },
+ {
+  "name": "Radio Primitive",
+  "city": "Reims",
+  "lat": 49.2784,
+  "lon": 4.0222,
+  "slug": "radio-primitive",
+  "row": 1377
+ },
+ {
+  "name": "]interstice[ festival (Station Mir)",
+  "city": "Caen",
+  "lat": 49.1821,
+  "lon": -0.3708,
+  "slug": "interstice-festival-station-mir",
+  "row": 1378
+ },
+ {
+  "name": "Ensemble 0",
+  "city": "Nouvelle Aquitaine",
+  "lat": 45.5991,
+  "lon": 0.6142,
+  "slug": "ensemble-0",
+  "row": 1379
+ },
+ {
+  "name": "Plages Magnétiques (Penn ar Jazz, Vanessa Caque)",
+  "city": "Brest",
+  "lat": 48.3973,
+  "lon": -4.4749,
+  "slug": "plages-magnetiques-penn-ar-jazz-vanessa-caque",
+  "row": 1380
+ },
+ {
+  "name": "Sun Wei",
+  "city": "Chengdu",
+  "lat": 30.8693,
+  "lon": 103.9168,
+  "slug": "sun-wei",
+  "row": 1381
+ },
+ {
+  "name": "bitiworkshop (Kevin Ke Wang)",
+  "city": "Chengdu",
+  "lat": 30.5723,
+  "lon": 104.0665,
+  "slug": "bitiworkshop-kevin-ke-wang",
+  "row": 1382
+ },
+ {
+  "name": "Institute of Contemporary Arts, NYU Shanghai (ICA)",
+  "city": "Shanghai",
+  "lat": 31.2259,
+  "lon": 121.5341,
+  "slug": "institute-of-contemporary-arts-nyu-shanghai-ica",
+  "row": 1383
+ },
+ {
+  "name": "ERPU (耳扑)",
+  "city": "Hangzhou",
+  "lat": 30.2741,
+  "lon": 120.1552,
+  "slug": "erpu",
+  "row": 1384
+ },
+ {
+  "name": "Jiyeon Kim (11)",
+  "city": "Seoul",
+  "lat": 37.5503,
+  "lon": 126.9971,
+  "slug": "jiyeon-kim-11",
+  "row": 1385
+ },
+ {
+  "name": "Yeong Die (Yeong Choi)",
+  "city": "Seoul",
+  "lat": 37.5503,
+  "lon": 126.9971,
+  "slug": "yeong-die-yeong-choi",
+  "row": 1386
+ },
+ {
+  "name": "GRAYCODE, jiiiiin (Taebok Cho and Jinhee Jung)",
+  "city": "Seoul",
+  "lat": 37.5601,
+  "lon": 126.996,
+  "slug": "graycode-jiiiiin-taebok-cho-and-jinhee-jung",
+  "row": 1387
+ },
+ {
+  "name": "Kim Jieun, Department of Digital Media, Ajou University",
+  "city": "Suwon",
+  "lat": 37.282,
+  "lon": 127.0463,
+  "slug": "kim-jieun-department-of-digital-media-ajou-university",
+  "row": 1388
+ },
+ {
+  "name": "Ajou University",
+  "city": "Suwon",
+  "lat": 37.2828,
+  "lon": 127.0436,
+  "slug": "ajou-university",
+  "row": 1389
+ },
+ {
+  "name": "Norberg Festival (programme)",
+  "city": "Norberg",
+  "lat": 60.065,
+  "lon": 15.9238,
+  "slug": "norberg-festival-programme",
+  "row": 1390
+ },
+ {
+  "name": "Università di Bologna, Dipartimento delle Arti",
+  "city": "Bologna",
+  "lat": 44.4917,
+  "lon": 11.3381,
+  "slug": "universita-di-bologna-dipartimento-delle-arti",
+  "row": 1392
+ },
+ {
+  "name": "Università di Cagliari",
+  "city": "Cagliari",
+  "lat": 39.2238,
+  "lon": 9.1217,
+  "slug": "universita-di-cagliari",
+  "row": 1393
+ },
+ {
+  "name": "Università degli Studi dell'Aquila, DISIM",
+  "city": "L'Aquila",
+  "lat": 42.3681,
+  "lon": 13.351,
+  "slug": "universita-degli-studi-dell-aquila-disim",
+  "row": 1394
+ },
+ {
+  "name": "Université Paris 8 (Musidanse and LLCP)",
+  "city": "Saint-Denis",
+  "lat": 48.9453,
+  "lon": 2.3633,
+  "slug": "universite-paris-8-musidanse-and-llcp",
+  "row": 1395
+ },
+ {
+  "name": "Aut Records",
+  "city": "Berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "slug": "aut-records",
+  "row": 1396
+ },
+ {
+  "name": "Dundalk Institute of Technology",
+  "city": "Dundalk",
+  "lat": 54.0167,
+  "lon": -6.4027,
+  "slug": "dundalk-institute-of-technology",
+  "row": 1397
+ },
+ {
+  "name": "University College Dublin",
+  "city": "Dublin",
+  "lat": 53.3065,
+  "lon": -6.221,
+  "slug": "university-college-dublin",
+  "row": 1398
+ },
+ {
+  "name": "Academy of Performing Arts in Bratislava (VŠMU), Faculty of Music and Dance",
+  "city": "Bratislava",
+  "lat": 48.1486,
+  "lon": 17.1077,
+  "slug": "academy-of-performing-arts-in-bratislava-vsmu-faculty-of-music-and-dance",
+  "row": 1399
+ },
+ {
+  "name": "National University of Music Bucharest (UNMB), Centre for Electroacoustic Music and Multimedia (CMeM)",
+  "city": "Bucharest",
+  "lat": 44.4268,
+  "lon": 26.1025,
+  "slug": "national-university-of-music-bucharest-unmb-centre-for-electroacoustic-music-and",
+  "row": 1400
+ },
+ {
+  "name": "Jāzeps Vītols Latvian Academy of Music",
+  "city": "Riga",
+  "lat": 56.9496,
+  "lon": 24.1052,
+  "slug": "jazeps-vitols-latvian-academy-of-music",
+  "row": 1401
+ },
+ {
+  "name": "Eugeniusz Geppert Academy of Art and Design in Wrocław",
+  "city": "Wrocław",
+  "lat": 51.11,
+  "lon": 17.032,
+  "slug": "eugeniusz-geppert-academy-of-art-and-design-in-wrocaw",
+  "row": 1402
+ },
+ {
+  "name": "Karol Szymanowski Academy of Music in Katowice",
+  "city": "Katowice",
+  "lat": 50.2649,
+  "lon": 19.0238,
+  "slug": "karol-szymanowski-academy-of-music-in-katowice",
+  "row": 1403
+ },
+ {
+  "name": "Ignacy Jan Paderewski Academy of Music in Poznań",
+  "city": "Poznań",
+  "lat": 52.4064,
+  "lon": 16.9252,
+  "slug": "ignacy-jan-paderewski-academy-of-music-in-poznan",
+  "row": 1404
+ },
+ {
+  "name": "Bauhaus-Universität Weimar",
+  "city": "Weimar",
+  "lat": 50.9745,
+  "lon": 11.329,
+  "slug": "bauhaus-universitat-weimar",
+  "row": 1405
+ },
+ {
+  "name": "Robert Schumann Hochschule Düsseldorf",
+  "city": "Düsseldorf",
+  "lat": 51.239,
+  "lon": 6.787,
+  "slug": "robert-schumann-hochschule-dusseldorf",
+  "row": 1406
+ },
+ {
+  "name": "Utrecht University",
+  "city": "Utrecht",
+  "lat": 52.0907,
+  "lon": 5.1214,
+  "slug": "utrecht-university",
+  "row": 1407
+ },
+ {
+  "name": "University of Amsterdam",
+  "city": "Amsterdam",
+  "lat": 52.37,
+  "lon": 4.895,
+  "slug": "university-of-amsterdam",
+  "row": 1408
+ },
+ {
+  "name": "Universidade de Évora",
+  "city": "Évora",
+  "lat": 38.571,
+  "lon": -7.909,
+  "slug": "universidade-de-evora",
+  "row": 1409
+ },
+ {
+  "name": "University of Ljubljana, Academy of Music",
+  "city": "Ljubljana",
+  "lat": 46.0569,
+  "lon": 14.5058,
+  "slug": "university-of-ljubljana-academy-of-music",
+  "row": 1410
+ },
+ {
+  "name": "University of Pécs, Faculty of Music and Visual Arts",
+  "city": "Pécs",
+  "lat": 46.0727,
+  "lon": 18.2323,
+  "slug": "university-of-pecs-faculty-of-music-and-visual-arts",
+  "row": 1411
+ },
+ {
+  "name": "Tbilisi State Conservatoire",
+  "city": "Tbilisi",
+  "lat": 41.7151,
+  "lon": 44.8271,
+  "slug": "tbilisi-state-conservatoire",
+  "row": 1412
+ },
+ {
+  "name": "Ilia State University",
+  "city": "Tbilisi",
+  "lat": 41.7151,
+  "lon": 44.8271,
+  "slug": "ilia-state-university",
+  "row": 1413
+ },
+ {
+  "name": "Bern Academy of the Arts (HKB)",
+  "city": "Bern",
+  "lat": 46.948,
+  "lon": 7.4474,
+  "slug": "bern-academy-of-the-arts-hkb",
+  "row": 1414
+ },
+ {
+  "name": "KlangZeitOrt (UdK Berlin and HfM Hanns Eisler)",
+  "city": "Berlin",
+  "lat": 52.509,
+  "lon": 13.326,
+  "slug": "klangzeitort-udk-berlin-and-hfm-hanns-eisler",
+  "row": 1415
+ },
+ {
+  "name": "Hochschule für Musik Hanns Eisler Berlin",
+  "city": "Berlin",
+  "lat": 52.5155,
+  "lon": 13.4013,
+  "slug": "hochschule-fur-musik-hanns-eisler-berlin",
+  "row": 1416
+ },
+ {
+  "name": "FAMU, Film and TV School of the Academy of Performing Arts in Prague",
+  "city": "Prague",
+  "lat": 50.0815,
+  "lon": 14.4136,
+  "slug": "famu-film-and-tv-school-of-the-academy-of-performing-arts-in-prague",
+  "row": 1417
+ },
+ {
+  "name": "FAMU, Centre for Audiovisual Studies (CAS)",
+  "city": "Prague",
+  "lat": 50.0815,
+  "lon": 14.4136,
+  "slug": "famu-centre-for-audiovisual-studies-cas",
+  "row": 1418
+ },
+ {
+  "name": "Universidad de las Artes (UArtes)",
+  "city": "Guayaquil",
+  "lat": -2.1955,
+  "lon": -79.8828,
+  "slug": "universidad-de-las-artes-uartes",
+  "row": 1419
+ },
+ {
+  "name": "Universidad San Francisco de Quito (USFQ)",
+  "city": "Quito (Cumbayá)",
+  "lat": -0.197,
+  "lon": -78.4357,
+  "slug": "universidad-san-francisco-de-quito-usfq",
+  "row": 1420
+ },
+ {
+  "name": "Bahçeşehir University (BAU)",
+  "city": "Istanbul",
+  "lat": 41.0422,
+  "lon": 29.0089,
+  "slug": "bahcesehir-university-bau",
+  "row": 1421
+ },
+ {
+  "name": "Kadir Has University",
+  "city": "Istanbul",
+  "lat": 41.0247,
+  "lon": 28.959,
+  "slug": "kadir-has-university",
+  "row": 1422
+ },
+ {
+  "name": "Bilkent University, Faculty of Music and Performing Arts",
+  "city": "Ankara",
+  "lat": 39.8687,
+  "lon": 32.7483,
+  "slug": "bilkent-university-faculty-of-music-and-performing-arts",
+  "row": 1423
+ },
+ {
+  "name": "Antonine University, Faculty of Music and Musicology",
+  "city": "Hadat Baabda",
+  "lat": 33.84,
+  "lon": 35.53,
+  "slug": "antonine-university-faculty-of-music-and-musicology",
+  "row": 1424
+ },
+ {
+  "name": "American University of Sharjah",
+  "city": "Sharjah",
+  "lat": 25.3115,
+  "lon": 55.489,
+  "slug": "american-university-of-sharjah",
+  "row": 1425
+ },
+ {
+  "name": "Universidad Veracruzana",
+  "city": "Xalapa",
+  "lat": 19.5296,
+  "lon": -96.9236,
+  "slug": "universidad-veracruzana",
+  "row": 1426
+ },
+ {
+  "name": "Universidad Autónoma Metropolitana, Unidad Lerma",
+  "city": "Lerma",
+  "lat": 19.2847,
+  "lon": -99.5116,
+  "slug": "universidad-autonoma-metropolitana-unidad-lerma",
+  "row": 1427
+ },
+ {
+  "name": "CENIDIM Carlos Chávez (INBAL)",
+  "city": "Mexico City",
+  "lat": 19.357,
+  "lon": -99.142,
+  "slug": "cenidim-carlos-chavez-inbal",
+  "row": 1428
+ },
+ {
+  "name": "Pontificia Universidad Católica del Perú (PUCP)",
+  "city": "Lima",
+  "lat": -12.07,
+  "lon": -77.079,
+  "slug": "pontificia-universidad-catolica-del-peru-pucp",
+  "row": 1429
+ },
+ {
+  "name": "CHRIST (Deemed to be University)",
+  "city": "Bengaluru",
+  "lat": 12.9343,
+  "lon": 77.6068,
+  "slug": "christ-deemed-to-be-university",
+  "row": 1430
+ },
+ {
+  "name": "Jamia Millia Islamia",
+  "city": "New Delhi",
+  "lat": 28.5616,
+  "lon": 77.2802,
+  "slug": "jamia-millia-islamia",
+  "row": 1431
+ },
+ {
+  "name": "Ashoka University",
+  "city": "Sonipat",
+  "lat": 28.9457,
+  "lon": 77.1018,
+  "slug": "ashoka-university",
+  "row": 1432
+ },
+ {
+  "name": "Sri Aurobindo Centre for Arts and Creativity (SACAC)",
+  "city": "New Delhi",
+  "lat": 28.5375,
+  "lon": 77.1979,
+  "slug": "sri-aurobindo-centre-for-arts-and-creativity-sacac",
+  "row": 1433
+ },
+ {
+  "name": "FLAME University",
+  "city": "Pune",
+  "lat": 18.5236,
+  "lon": 73.7393,
+  "slug": "flame-university",
+  "row": 1434
+ },
+ {
+  "name": "Ahmedabad University",
+  "city": "Ahmedabad",
+  "lat": 23.0386,
+  "lon": 72.5517,
+  "slug": "ahmedabad-university",
+  "row": 1435
+ },
+ {
+  "name": "Tecnológico de Monterrey",
+  "city": "Monterrey",
+  "lat": 25.6514,
+  "lon": -100.2895,
+  "slug": "tecnologico-de-monterrey",
+  "row": 1436
+ },
+ {
+  "name": "Universidad de Guadalajara, CUAAD",
+  "city": "Guadalajara",
+  "lat": 20.6754,
+  "lon": -103.3456,
+  "slug": "universidad-de-guadalajara-cuaad",
+  "row": 1437
+ },
+ {
+  "name": "Institut Kesenian Jakarta (IKJ)",
+  "city": "Jakarta",
+  "lat": -6.1904,
+  "lon": 106.8394,
+  "slug": "institut-kesenian-jakarta-ikj",
+  "row": 1438
+ },
+ {
+  "name": "King Mongkut's Institute of Technology Ladkrabang (KMITL)",
+  "city": "Bangkok",
+  "lat": 13.7299,
+  "lon": 100.7782,
+  "slug": "king-mongkut-s-institute-of-technology-ladkrabang-kmitl",
+  "row": 1439
+ },
+ {
+  "name": "Universiti Malaya",
+  "city": "Kuala Lumpur",
+  "lat": 3.1209,
+  "lon": 101.6538,
+  "slug": "universiti-malaya",
+  "row": 1440
+ },
+ {
+  "name": "Vietnam National Academy of Music (VNAM)",
+  "city": "Hanoi",
+  "lat": 21.0167,
+  "lon": 105.8236,
+  "slug": "vietnam-national-academy-of-music-vnam",
+  "row": 1441
+ },
+ {
+  "name": "Universidad Autónoma de Nuevo León, Facultad de Música",
+  "city": "Monterrey",
+  "lat": 25.6265,
+  "lon": -100.285,
+  "slug": "universidad-autonoma-de-nuevo-leon-facultad-de-musica",
+  "row": 1442
+ },
+ {
+  "name": "Midlands State University",
+  "city": "Gweru",
+  "lat": -19.516,
+  "lon": 29.834,
+  "slug": "midlands-state-university",
+  "row": 1443
+ },
+ {
+  "name": "Anadolu University, State Conservatory",
+  "city": "Eskişehir",
+  "lat": 39.79,
+  "lon": 30.495,
+  "slug": "anadolu-university-state-conservatory",
+  "row": 1444
+ },
+ {
+  "name": "Centro Multimedia, CENART",
+  "city": "Mexico City",
+  "lat": 19.3564,
+  "lon": -99.1399,
+  "slug": "centro-multimedia-cenart",
+  "row": 1445
+ },
+ {
+  "name": "Transferencias Aurales, Encuentro Latinoamericano de Música y Tecnología",
+  "city": "Mexico City",
+  "lat": 19.4326,
+  "lon": -99.1332,
+  "slug": "transferencias-aurales-encuentro-latinoamericano-de-musica-y-tecnologia",
+  "row": 1446
+ },
+ {
+  "name": "Contemporary Music Centre (CMC)",
+  "city": "Dublin",
+  "lat": 53.3442,
+  "lon": -6.2695,
+  "slug": "contemporary-music-centre-cmc",
+  "row": 1447
+ },
+ {
+  "name": "Contemporary Music Centre (CMC), Keith Fennell",
+  "city": "Dublin",
+  "lat": 53.3442,
+  "lon": -6.2695,
+  "slug": "contemporary-music-centre-cmc-keith-fennell",
+  "row": 1448
+ },
+ {
+  "name": "Contemporary Music Centre (CMC), Méabh Noonan",
+  "city": "Dublin",
+  "lat": 53.3442,
+  "lon": -6.2695,
+  "slug": "contemporary-music-centre-cmc-meabh-noonan",
+  "row": 1449
+ },
+ {
+  "name": "Improvised Music Company",
+  "city": "Dublin",
+  "lat": 53.3473,
+  "lon": -6.2698,
+  "slug": "improvised-music-company",
+  "row": 1450
+ },
+ {
+  "name": "New Music Dublin",
+  "city": "Dublin",
+  "lat": 53.3346,
+  "lon": -6.2588,
+  "slug": "new-music-dublin",
+  "row": 1451
+ },
+ {
+  "name": "Warsaw Autumn (Warszawska Jesień)",
+  "city": "Warsaw",
+  "lat": 52.2497,
+  "lon": 21.0116,
+  "slug": "warsaw-autumn-warszawska-jesien",
+  "row": 1452
+ },
+ {
+  "name": "Zoharum",
+  "city": "Gdańsk",
+  "lat": 54.352,
+  "lon": 18.6466,
+  "slug": "zoharum",
+  "row": 1453
+ },
+ {
+  "name": "NEXT Festival",
+  "city": "Bratislava",
+  "lat": 48.1478,
+  "lon": 17.1072,
+  "slug": "next-festival",
+  "row": 1454
+ },
+ {
+  "name": "MeetFactory (Václav Havelka III, music dramaturg)",
+  "city": "Prague",
+  "lat": 50.0529,
+  "lon": 14.4084,
+  "slug": "meetfactory-vaclav-havelka-iii-music-dramaturg",
+  "row": 1455
+ },
+ {
+  "name": "Lunchmeat Festival",
+  "city": "Prague",
+  "lat": 50.0932,
+  "lon": 14.4535,
+  "slug": "lunchmeat-festival",
+  "row": 1456
+ },
+ {
+  "name": "UH Fest",
+  "city": "Budapest",
+  "lat": 47.5005,
+  "lon": 19.0653,
+  "slug": "uh-fest",
+  "row": 1457
+ },
+ {
+  "name": "Música Estranha festival (ÁguaForte Produções e Edições)",
+  "city": "São Paulo",
+  "lat": -23.4908,
+  "lon": -46.6944,
+  "slug": "musica-estranha-festival-aguaforte-producoes-e-edicoes",
+  "row": 1458
+ },
+ {
+  "name": "Audio Rebel",
+  "city": "Rio de Janeiro",
+  "lat": -22.9576,
+  "lon": -43.1937,
+  "slug": "audio-rebel",
+  "row": 1459
+ },
+ {
+  "name": "Temporada de Arte Sonoro, MediaLab Cinemateca de Bogotá (Idartes), Sada Sánchez",
+  "city": "Bogotá",
+  "lat": 4.6032,
+  "lon": -74.0677,
+  "slug": "temporada-de-arte-sonoro-medialab-cinemateca-de-bogota-idartes-sada-sanchez",
+  "row": 1460
+ },
+ {
+  "name": "Festival Internacional de la Imagen (Universidad de Caldas)",
+  "city": "Manizales",
+  "lat": 5.056,
+  "lon": -75.4929,
+  "slug": "festival-internacional-de-la-imagen-universidad-de-caldas",
+  "row": 1461
+ },
+ {
+  "name": "Orgelpark",
+  "city": "Amsterdam",
+  "lat": 52.3599,
+  "lon": 4.8682,
+  "slug": "orgelpark",
+  "row": 1462
+ },
+ {
+  "name": "Into the Great Wide Open",
+  "city": "Vlieland",
+  "lat": 53.2394,
+  "lon": 5.0797,
+  "slug": "into-the-great-wide-open",
+  "row": 1463
+ },
+ {
+  "name": "Crónica",
+  "city": "Porto",
+  "lat": 41.1579,
+  "lon": -8.6291,
+  "slug": "cronica",
+  "row": 1464
+ },
+ {
+  "name": "Bons Sons",
+  "city": "Cem Soldos",
+  "lat": 39.5865,
+  "lon": -8.4524,
+  "slug": "bons-sons",
+  "row": 1465
+ },
+ {
+  "name": "Tremor",
+  "city": "Ponta Delgada",
+  "lat": 37.7394,
+  "lon": -25.6687,
+  "slug": "tremor",
+  "row": 1466
+ },
+ {
+  "name": "Lovers & Lollypops",
+  "city": "Porto",
+  "lat": 41.1437,
+  "lon": -8.599,
+  "slug": "lovers-and-lollypops",
+  "row": 1467
+ },
+ {
+  "name": "Associação Porta-Jazz",
+  "city": "Porto",
+  "lat": 41.1548,
+  "lon": -8.6119,
+  "slug": "associacao-porta-jazz",
+  "row": 1468
+ },
+ {
+  "name": "Kyiv Contemporary Music Days (KCMD)",
+  "city": "Kyiv",
+  "lat": 50.4504,
+  "lon": 30.5245,
+  "slug": "kyiv-contemporary-music-days-kcmd",
+  "row": 1469
+ },
+ {
+  "name": "Hayy Jameel (Art Jameel)",
+  "city": "Jeddah",
+  "lat": 21.6313,
+  "lon": 39.129,
+  "slug": "hayy-jameel-art-jameel",
+  "row": 1470
+ },
+ {
+  "name": "Mawja Radio (Radio Zaatari)",
+  "city": "Amman",
+  "lat": 31.9544,
+  "lon": 35.9106,
+  "slug": "mawja-radio-radio-zaatari",
+  "row": 1471
+ },
+ {
+  "name": "Tunefork Studios",
+  "city": "Beirut",
+  "lat": 33.895,
+  "lon": 35.5439,
+  "slug": "tunefork-studios",
+  "row": 1472
+ },
+ {
+  "name": "Sonic Jeel (VCUarts Qatar)",
+  "city": "Doha",
+  "lat": 25.3152,
+  "lon": 51.4329,
+  "slug": "sonic-jeel-vcuarts-qatar",
+  "row": 1473
+ },
+ {
+  "name": "Cairotronica",
+  "city": "Cairo",
+  "lat": 30.0444,
+  "lon": 31.2357,
+  "slug": "cairotronica",
+  "row": 1474
+ },
+ {
+  "name": "D-CAF, Downtown Contemporary Arts Festival (Orient Productions)",
+  "city": "Cairo",
+  "lat": 30.0553,
+  "lon": 31.2446,
+  "slug": "d-caf-downtown-contemporary-arts-festival-orient-productions",
+  "row": 1475
+ },
+ {
+  "name": "Visa For Music (run by Anya agency)",
+  "city": "Rabat",
+  "lat": 34.0084,
+  "lon": -6.8539,
+  "slug": "visa-for-music-run-by-anya-agency",
+  "row": 1476
+ },
+ {
+  "name": "EAC L'Boulvart (L'Boulevard festival)",
+  "city": "Casablanca",
+  "lat": 33.56,
+  "lon": -7.6469,
+  "slug": "eac-l-boulvart-l-boulevard-festival",
+  "row": 1477
+ },
+ {
+  "name": "Busara Promotions (Sauti za Busara festival)",
+  "city": "Zanzibar",
+  "lat": -6.1707,
+  "lon": 39.1939,
+  "slug": "busara-promotions-sauti-za-busara-festival",
+  "row": 1478
+ },
+ {
+  "name": "Ketebul Music",
+  "city": "Nairobi",
+  "lat": -1.2877,
+  "lon": 36.7865,
+  "slug": "ketebul-music",
+  "row": 1479
+ },
+ {
+  "name": "NewMusicSA (South African section of ISCM)",
+  "city": "Johannesburg",
+  "lat": -26.2056,
+  "lon": 28.0337,
+  "slug": "newmusicsa-south-african-section-of-iscm",
+  "row": 1480
+ },
+ {
+  "name": "Festival Amani",
+  "city": "Goma",
+  "lat": -1.641,
+  "lon": 29.1796,
+  "slug": "festival-amani",
+  "row": 1481
+ },
+ {
+  "name": "Yole!Africa",
+  "city": "Goma",
+  "lat": -1.6701,
+  "lon": 29.195,
+  "slug": "yole-africa",
+  "row": 1482
+ },
+ {
+  "name": "TaSUBa, Bagamoyo Institute of Arts and Culture",
+  "city": "Bagamoyo",
+  "lat": -6.4456,
+  "lon": 38.8989,
+  "slug": "tasuba-bagamoyo-institute-of-arts-and-culture",
+  "row": 1483
+ },
+ {
+  "name": "Indian Music Experience (IME)",
+  "city": "Bengaluru",
+  "lat": 12.8918,
+  "lon": 77.5837,
+  "slug": "indian-music-experience-ime",
+  "row": 1484
+ },
+ {
+  "name": "Archive of Indian Music",
+  "city": "Bengaluru",
+  "lat": 12.9003,
+  "lon": 77.6515,
+  "slug": "archive-of-indian-music",
+  "row": 1485
+ },
+ {
+  "name": "Archives and Research Centre for Ethnomusicology (ARCE), American Institute of Indian Studies",
+  "city": "Gurugram",
+  "lat": 28.4449,
+  "lon": 77.044,
+  "slug": "archives-and-research-centre-for-ethnomusicology-arce-american-institute-of-indi",
+  "row": 1486
+ },
+ {
+  "name": "W.I.P Labs and Dilli Improvisers Orchestra (Anirban Ghosh, Baan G)",
+  "city": "New Delhi",
+  "lat": 28.5742,
+  "lon": 77.2284,
+  "slug": "w-i-p-labs-and-dilli-improvisers-orchestra-anirban-ghosh-baan-g",
+  "row": 1487
+ },
+ {
+  "name": "MUTEK.MX",
+  "city": "Mexico City",
+  "lat": 19.4199,
+  "lon": -99.1574,
+  "slug": "mutek-mx",
+  "row": 1488
+ },
+ {
+  "name": "MUSLAB, Muestra Internacional de Música Electroacústica",
+  "city": "Mexico City",
+  "lat": 19.2975,
+  "lon": -99.1218,
+  "slug": "muslab-muestra-internacional-de-musica-electroacustica",
+  "row": 1489
+ },
+ {
+  "name": "Gruenrekorder",
+  "city": "Frankfurt",
+  "lat": 50.1109,
+  "lon": 8.6821,
+  "slug": "gruenrekorder",
+  "row": 1490
+ },
+ {
+  "name": "Exploratorium Berlin",
+  "city": "Berlin",
+  "lat": 52.4897,
+  "lon": 13.3937,
+  "slug": "exploratorium-berlin",
+  "row": 1491
+ },
+ {
+  "name": "a-Musik",
+  "city": "Cologne",
+  "lat": 50.9319,
+  "lon": 6.9484,
+  "slug": "a-musik",
+  "row": 1492
+ },
+ {
+  "name": "moers festival",
+  "city": "Moers",
+  "lat": 51.4525,
+  "lon": 6.6298,
+  "slug": "moers-festival",
+  "row": 1493
+ },
+ {
+  "name": "Unerhörte Musik",
+  "city": "Berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "slug": "unerhorte-musik",
+  "row": 1494
+ },
+ {
+  "name": "ON, Neue Musik Köln",
+  "city": "Cologne",
+  "lat": 50.9524,
+  "lon": 6.955,
+  "slug": "on-neue-musik-koln",
+  "row": 1495
+ },
+ {
+  "name": "ON, Neue Musik Köln (Anna Kampe)",
+  "city": "Cologne",
+  "lat": 50.9524,
+  "lon": 6.955,
+  "slug": "on-neue-musik-koln-anna-kampe",
+  "row": 1496
+ },
+ {
+  "name": "Raster",
+  "city": "Chemnitz",
+  "lat": 50.8282,
+  "lon": 12.9209,
+  "slug": "raster",
+  "row": 1497
+ },
+ {
+  "name": "bonn hoeren (Carsten Seiffarth)",
+  "city": "Bonn",
+  "lat": 50.7374,
+  "lon": 7.0982,
+  "slug": "bonn-hoeren-carsten-seiffarth",
+  "row": 1498
+ },
+ {
+  "name": "Bureau B",
+  "city": "Hamburg",
+  "lat": 53.5612,
+  "lon": 9.9256,
+  "slug": "bureau-b",
+  "row": 1499
+ },
+ {
+  "name": "VAMH, Verein für aktuelle Musik Hamburg (blurred edges)",
+  "city": "Hamburg",
+  "lat": 53.6017,
+  "lon": 10.0443,
+  "slug": "vamh-verein-fur-aktuelle-musik-hamburg-blurred-edges",
+  "row": 1500
+ }
+]

@@ -1,0 +1,32 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pairing questions · Sound Maps | Duets · Dyski</title>
+<meta name="description" content="Your Sound Maps | Duets pairing questions.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css?v=53">
+{% include dyski-assets.html %}
+
+</head>
+<body>
+{% include dyski-head.html sm=true %}
+<header class="wrap top">
+  <a class="brand" href="./">Sound Maps</a>
+  <nav aria-label="Sound Maps"><span class="parts"><a href="{{ site.dyski_url }}/Sound-Maps-Residency">Residency</a><a href="./">Duets</a></span><span class="g more"><a href="albums.html">Albums</a><a href="archive.html">Graphic scores archive</a></span></nav>
+</header>
+
+<main class="wrap">
+  <h1>Pairing questions</h1>
+  <div class="qwrap" id="questions"></div>
+</main>
+
+{% include dyski-foot.html %}
+<script src="js/config.js?v=26"></script>
+<script src="js/questions.js?v=8"></script>
+<script>(function(){const k=(new URLSearchParams(location.search).get("k")||"").trim();const el=document.getElementById("questions");if(!k){el.innerHTML="<p>Please use the whole link from your email. If it doesn't open, email hello@dyski.co.</p>";return;}DuetsQuestions.render(el,k);})();</script>
+</body>
+</html>

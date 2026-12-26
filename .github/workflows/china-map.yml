@@ -1,0 +1,46 @@
+name: China map
+# Once a day: takes a picture of the live Duets world map for the China page (china.html) and remakes share.png
+# (the thumbnail when the Duets page is shared) from it. The China page can't load the
+# live map in China, and publishes only those two pictures to soundmaps.dyski.co. Runs only in the private repo.
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/china-map/go"]
+concurrency:
+  group: china-map
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  map:
+    if: github.repository == 'Dyski-co/soundmaps-source'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow playwright pytest && python -m playwright install --with-deps chromium
+      - run: python -m pytest .github/china-map -q
+      - name: Take the picture
+        run: python .github/china-map/snap.py
+      - name: Make the share picture from it
+        run: python .github/china-map/share_card.py
+      - name: Keep it in the private repo
+        run: |
+          git config user.name "Dyski"
+          git config user.email "hello@dyski.co"
+          git add images/china/map.png share.png
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -q -m "China page map"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Publish the picture
+        run: python .github/china-map/publish_map.py
+        env:
+          PUBLIC_TOKEN: ${{ secrets.PUBLIC_TOKEN }}

@@ -1,0 +1,56 @@
+name: Duets script
+# When apps-script/ changes on main: run every test, then put the script live as a new version of the same
+# web app (same address). Stops without changing anything if a test fails or the live script was edited by hand.
+# Runs only in the private repo. Switched on by the CLASPRC_JSON repository secret; until then it tests and skips.
+on:
+  push:
+    branches: [main]
+    paths: ["apps-script/**", ".github/apps-script/**", ".github/workflows/apps-script.yml"]
+  workflow_dispatch:
+concurrency:
+  group: apps-script
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  deploy:
+    if: github.repository == 'Dyski-co/soundmaps-source'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Script tests
+        run: node --test tests/*.test.js
+      - name: Deploy script tests
+        run: python3 .github/apps-script/test_deploy.py
+      - name: What was last deployed
+        run: |
+          mkdir -p /tmp/last
+          if git fetch -q --depth=1 origin script-deployed; then
+            git show FETCH_HEAD:apps-script/Code.gs > /tmp/last/Code.gs
+            git show FETCH_HEAD:apps-script/appsscript.json > /tmp/last/appsscript.json
+          fi
+      - name: Install clasp
+        run: npm install -g @google/clasp@2.4.2
+      - name: Deploy
+        env:
+          CLASPRC_JSON: ${{ secrets.CLASPRC_JSON }}
+          SCRIPT_ID: 1QgwVACfRKm6dqnvlzfmgDJwfUs09Tml2N8N2wV5DifKy6fIKtn-LyDlV
+          DEPLOYMENT_ID: AKfycbxBUC5Yc12bLglLq6JNjQYHJZmyC9pev7zUZiz4nFno0TdRfAO8ibn3YQdh0tLueKW5
+          LAST_DEPLOYED_DIR: /tmp/last
+          DEPLOYED_FLAG: /tmp/deployed
+          DESC: ${{ github.event.head_commit.message || 'Deploy from GitHub' }}
+        run: |
+          export DESC="$(printf '%s' "$DESC" | head -n1 | cut -c1-90)"
+          bash .github/apps-script/deploy.sh
+      - name: Remember what is live
+        run: |
+          if [ -f /tmp/deployed ]; then git push -f origin HEAD:refs/heads/script-deployed; fi
+      - name: Forget the login
+        if: always()
+        run: rm -f ~/.clasprc.json

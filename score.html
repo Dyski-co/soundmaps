@@ -1,0 +1,145 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your score · Sound Maps | Duets · Dyski</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A private page for one Sound Maps | Duets pair.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="stylesheet" href="css/style.css?v=51">
+<link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com">
+<style>
+/* a page of its own, like the alumni page: no site header or footer, one black frame around everything */
+body{background:#fff}
+.frame{border:36px solid #111;min-height:100vh;box-sizing:border-box}
+@media (max-width:600px){.frame{border-width:20px}}
+.pv{max-width:1040px;margin:0 auto;padding:clamp(22px,5vw,56px) clamp(16px,4vw,40px) 40px}
+.pv .kick{font-size:14px;color:var(--mute);margin:0 0 10px;letter-spacing:.01em}
+.pv h1{margin:0 0 4px;font-size:25px;line-height:1.45;font-weight:400}
+.pv .who{margin:0 0 14px;color:var(--mute)}
+.pv .lead{max-width:640px;font-size:20px;line-height:1.45}
+.pv .sheet{margin:22px 0 10px;border:1px solid var(--rule)}
+.pv .sheet svg{display:block;width:100%;height:auto}
+.pv .loading{padding:120px 16px;text-align:center;color:var(--mute)}
+.pv .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
+.pv h2{font-size:25px;font-weight:400;line-height:1.45;margin:52px 0 10px;padding-top:26px;border-top:1px solid #111}
+.pv .panel{--c:rgba(36,51,214,.17);border:1px solid var(--c);background:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 7px);padding:10px}
+.pv .panel p{background:#fff;border:1px solid var(--c);padding:12px 14px;margin:0 0 8px}.pv .panel p:last-child{margin:0}
+.pv #private form{max-width:640px}
+.pv h2.step{display:flex;gap:14px;align-items:baseline}
+.pv h2.step span{color:var(--mute);font-weight:300;min-width:1.2em}
+.pv .stepbody{max-width:640px}
+.pv .ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 0}
+@media (max-width:760px){.pv .ways{grid-template-columns:1fr}}
+.pv .way{--c:rgba(36,51,214,.28);border:1px solid var(--c);background:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 7px);padding:10px}
+.pv .way>div{background:#fff;border:1px solid var(--c);padding:14px 16px;height:100%;box-sizing:border-box}
+.pv .way h3{font-size:20px;font-weight:400;margin:0 0 6px;line-height:1.3}
+.pv .way p{margin:0 0 10px}
+.pv .way ol{margin:0;padding-left:20px}.pv .way ol li{margin:0 0 3px}
+.pv .way.c1{--c:rgba(36,51,214,.28)}.pv .way.c1 h3{color:#2433d6}
+.pv .way.c2{--c:rgba(232,101,10,.32)}.pv .way.c2 h3{color:#c4520a}
+.pv .way.c3{--c:rgba(15,138,95,.32)}.pv .way.c3 h3{color:#0f7a54}
+.pv .way.c4{--c:rgba(128,48,178,.30)}.pv .way.c4 h3{color:#7a2db0}
+.pv .reads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin:18px 0}
+@media (max-width:860px){.pv .reads{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.pv .reads{grid-template-columns:1fr}}
+.pv .reads div{border-top:1px solid var(--rule);padding:10px 0 18px;font-size:15px;line-height:1.45}
+.pv .reads h3{font-size:17px;font-weight:500;margin:0 0 4px}
+.pv .reads p{margin:0}
+.pv .reads p.eg{color:var(--mute);font-size:14px;margin:6px 0 0;font-style:italic}
+.pv .reads p.eg a{color:inherit}
+.pv form.send{max-width:640px;margin:14px 0 0}
+.pv form.send label{display:block;margin:12px 0 4px}
+.pv form.send input[type=text],.pv form.send input[type=url],.pv form.send textarea,.pv form.send select{width:100%;box-sizing:border-box}
+.pv form.send label.check{display:flex;gap:8px;align-items:flex-start}
+.pv .nowrap{white-space:nowrap}
+.pv .top{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:32px;align-items:start}
+@media (max-width:860px){.pv .top{grid-template-columns:1fr;gap:12px}}
+.pv .top .lead{margin-top:0}
+.pv .pairmap svg{display:block;width:100%;height:auto;max-width:360px;margin-left:auto;border:1px solid var(--ink);box-sizing:border-box}
+@media (max-width:860px){.pv .pairmap svg{margin:0}}
+.pv .who .person{display:block}
+.pv .who .mail{overflow-wrap:anywhere}
+.pv form.send select{font:inherit;font-size:16px;padding:10px;border:1px solid var(--ink);border-radius:0;margin-bottom:12px;background:#fff;color:var(--ink)}
+.pv form.send input[type=checkbox]{width:auto;margin:4px 0 0}
+.pv .back{margin:56px 0 0}
+.pv .credit{font-size:14px;line-height:1.45;color:#b5b5b5;margin:18px 0 8px}.pv .credit a{color:inherit}
+</style>
+</head>
+<body>
+<div class="frame">
+<main class="pv" id="pv">
+  <p class="muted" id="pvload">Opening your score…</p>
+
+  <section id="mine" hidden>
+    <p class="kick">Dyski · Sound Maps <span class="sep">|</span> Duets</p>
+    <h1 id="scoreTitle">Your score</h1>
+    <p class="who" id="scoreSub"></p>
+    <div class="top">
+      <p class="lead">This is the score for your piece, drawn from maps of both your places.<span id="dueLead"></span> Only the two of you can see this&nbsp;page.</p>
+      <div class="pairmap" id="pairmap" aria-hidden="true"></div>
+    </div>
+
+    <div class="sheet" id="sheet"><div class="loading" id="sload">Drawing your score</div></div>
+    <div class="tools"><button type="button" id="downloadPng">Download score</button></div>
+    <details class="readings"><summary>What drew this score</summary><table id="readings"></table></details>
+
+    <h2 class="step"><span>1</span>Say hello</h2>
+    <p class="stepbody">Read this page first, then email each other to say hello: who and where you are, what you make, what you notice in the score, and how you'd like to keep in touch. You may be a few hours apart, so say when you're likely to reply. Then use steps 2 and 3 to agree how you'll&nbsp;start.</p>
+    <p class="stepbody">Write first, don't wait for the other. If you haven't heard back after five days, email <a href="mailto:hello@dyski.co">hello@dyski.co</a> and we'll pair you with someone&nbsp;new.
+
+    <h2 class="step"><span>2</span>Choose an approach</h2>
+    <p class="stepbody">These are starting points, there to get you making something rather than waiting. Each sets a different balance between working together and working apart. Pick one to begin with, and if it leads you somewhere different, great: follow&nbsp;that.</p>
+    <div class="ways">
+      <div class="way c1"><div><h3>Back and forth</h3><p>One piece, built up in layers. Each time you share it, the other adds a new layer on&nbsp;top.</p>
+        <ol><li>Agree who starts, and how long the piece will&nbsp;be.</li><li>Each time, add one layer across the piece. Change what's there, but don't delete&nbsp;it.</li><li>After a few rounds, shape what you have&nbsp;together.</li></ol></div></div>
+      <div class="way c2"><div><h3>Each making half</h3><p>You each make your part on your own, then put them together and hear what&nbsp;happens.</p>
+        <ol><li>Agree a length, and a tempo or key if you want&nbsp;one.</li><li>Make your part without hearing the other's. Leave space for theirs: don't fill it&nbsp;up.</li><li>Put the two together, listen to where they clash and where they fit, and shape&nbsp;it.</li></ol></div></div>
+      <div class="way c3"><div><h3>Passing it on</h3><p>The piece grows in order. One of you makes a section, the other adds the next one after&nbsp;it.</p>
+        <ol><li>Agree how long each section will be, say a&nbsp;minute.</li><li>Send your section. The other picks up from its last few seconds and carries&nbsp;on.</li><li>Keep passing it on, then join the sections into one&nbsp;piece.</li></ol></div></div>
+      <div class="way c4"><div><h3>Starting from one sound</h3><p>You each send one sound, and the piece grows out of those&nbsp;two.</p>
+        <ol><li>Each record one sound from your place, under a&nbsp;minute.</li><li>Send it to each&nbsp;other.</li><li>Build the piece from there: stretch them, slice them, layer them, and bring in whatever they lead you&nbsp;to.</li></ol></div></div>
+    </div>
+
+    <h2 class="step"><span>3</span>Decide how to read the score</h2>
+    <p class="stepbody">A graphic score is a prompt rather than a hard and fast rule, and there are many ways to read one. Print it, cut it up, draw on it or ignore parts of it, and if you change it, keep a photo. You can read it the same way or each your own&nbsp;way.</p>
+    <p class="stepbody">Your score is two real maps, one of each of your places, joined along the line between you. Your marks are in your colour, the colour of your name at the top. Your clock circle sits where you are: its ticks show the time by the sun, and its size shows your hours of daylight. The lines, stars, loops, zigzags and dots are drawn from your land. Your place chose the symbols in the key on the right, each with a meaning in mind, but what they mean is for you to&nbsp;decide.</p>
+    <p class="stepbody">Here are four ways in, each with an example from our <a href="archive.html">graphic scores&nbsp;archive</a>.</p>
+    <div class="reads">
+      <div><h3>As sounds</h3><p>Treat each mark as a sound: a set of lines as a melody, a row of dots as short notes, a loop as something that circles back. Choose your own path through them, perhaps following the dotted lines out from your clock&nbsp;circle.</p><p class="eg">Like Morton Feldman's <a href="archive.html#morton-feldman-projection-1">Projection&nbsp;1</a>, where you choose the&nbsp;notes.</p></div>
+      <div><h3>As a map</h3><p>Go to where your marks land, and listen or record&nbsp;there.</p><p class="eg">Like Hildegard Westerkamp's <a href="archive.html#hildegard-westerkamp-soundwalking">Soundwalking</a>, a hand drawn map of places to stop and&nbsp;listen.</p></div>
+      <div><h3>As a conversation</h3><p>Your marks and your partner's are two voices. Where one is busy, the other might answer, or stay&nbsp;quiet.</p><p class="eg">Like Christian Wolff's <a href="archive.html#christian-wolff-duet-i">Duet&nbsp;I</a>, where you play when you hear the other&nbsp;person.</p></div>
+      <div><h3>As a picture</h3><p>Play how it looks and feels: busy or empty, rough or smooth, bold or&nbsp;faint.</p><p class="eg">As Cornelius Cardew put it, "The sound should be a picture of the score, not vice&nbsp;versa."</p></div>
+    </div>
+    <p class="stepbody"><b>Let your reading lead.</b> How you read the score can shape how you work together. If your reading suggests its own way of making the piece, go with it, even if it's nothing like the approaches above. That's exactly what we hope&nbsp;for.</p>
+
+    <h2 class="step"><span>4</span>Make it</h2>
+    <p class="stepbody">Agree who does what, which of you will send it in, and where you'll share files: Google Drive or Dropbox work well. Send the finished piece as a WAV file (44.1&nbsp;kHz), up to 5 minutes long. If yours really needs to be longer, email <a href="mailto:hello@dyski.co">hello@dyski.co</a>. Spend as little or as much time on it as you like<span id="dueMake">, as long as it's in by the deadline</span>.<span id="checkinLine"></span> And if life gets in the way, say so. A short message is better than&nbsp;silence.</p>
+
+    <div id="private"></div>
+
+    <h2>Working together safely</h2>
+    <p class="stepbody">You don't need to share your address or phone number. If anything feels wrong, email <a href="mailto:hello@dyski.co">hello@dyski.co</a> and we'll pair you with someone&nbsp;new.</p>
+  </section>
+
+  <section id="bad" hidden>
+    <h1>This link isn't working</h1>
+    <p>Please check you've used the whole link from your email. If it still doesn't open, email <a href="mailto:hello@dyski.co">hello@dyski.co</a> and we'll sort it out.</p>
+  </section>
+
+  <p class="back"><a class="btn" href="./">Back to Sound Maps | Duets</a></p>
+  <p class="credit">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, heights from Terrain Tiles</p>
+</main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="js/config.js?v=26"></script>
+<script src="js/score.js?v=36"></script>
+<script src="js/placedata.js?v=26"></script>
+<script src="js/png.js?v=1"></script>
+<script src="js/private.js?v=3"></script>
+</body>
+</html>

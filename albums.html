@@ -1,0 +1,77 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Albums · Sound Maps · Dyski</title>
+<meta name="description" content="Every Sound Maps album in one place, from the residencies and from Sound Maps | Duets.">
+<link rel="stylesheet" href="css/style.css?v=51">
+<style>
+.album{border-top:1px solid var(--ink);padding:22px 0 40px}
+.album .top{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px}
+.album .cover{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#f3f2ef}
+.album .lab{font-size:14px;color:var(--mute);margin:0 0 4px}
+.album h2{font-size:25px;margin:0 0 4px;font-weight:400}
+.album .meta{color:var(--mute);font-size:16px;margin:0 0 14px}
+.album p{margin:0 0 12px;max-width:50ch}
+.album dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:14px;margin:16px 0;max-width:50ch}
+.album dt{color:var(--mute)}.album dd{margin:0}
+.album iframe{border:0;width:100%;height:420px;display:block;margin-top:16px}
+.album .soon{aspect-ratio:1;display:flex;align-items:flex-end;padding:20px;color:var(--ink);font-size:16px;--c:rgba(36,51,214,.17);border:1px solid var(--c);background:repeating-linear-gradient(-35deg,var(--c) 0 1px,transparent 1px 7px)}
+.album .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:22px}
+.album .photos img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.album .ph{all:unset;cursor:zoom-in;display:block}
+.album .ph:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.lightbox{position:fixed;inset:0;background:rgba(255,255,255,.96);display:flex;align-items:center;justify-content:center;z-index:50;cursor:zoom-out;padding:4vw}
+.lightbox img{max-width:100%;max-height:100%;object-fit:contain;border:1px solid var(--ink);background:#fff}
+.lightbox[hidden]{display:none}
+@media (max-width:760px){.album .top{grid-template-columns:1fr;gap:16px}}
+</style>
+{% include dyski-assets.html %}
+<link rel="canonical" href="https://soundmaps.dyski.co/albums.html">
+</head>
+<body>
+{% include dyski-head.html sm=true %}
+<header class="wrap top">
+  <a class="brand" href="./">Sound Maps</a>
+  <nav aria-label="Sound Maps"><span class="parts"><a href="{{ site.dyski_url }}/Sound-Maps-Residency">Residency</a><a href="./">Duets</a></span><span class="g more"><a href="albums.html" aria-current="page">Albums</a><a href="archive.html">Graphic scores archive</a></span></nav>
+</header>
+
+<main class="wrap">
+  <h1>Albums</h1>
+  <p class="lede">Every Sound Maps album in one place, newest first, with all the tracks in order. Every penny from Dyski's Bandcamp goes straight to Dyski Access CIC, to fund free places on music residencies for people who otherwise couldn't come.</p>
+  <div id="albums"></div>
+  <p class="muted small">Music © the artists.</p>
+</main>
+{% include dyski-foot.html %}
+
+<script src="js/albums-data.js?v=29"></script>
+<script>
+const F2=(id)=>`images/albums/${id.slice(0,8)}-${id.split('/').pop()}`;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.getElementById("albums").innerHTML=ALBUMS.map(a=>`<section class="album">
+ <div class="top">
+  <div>${a.cover?`<img class="cover" src="${a.cover}" alt="${esc(a.title)} album cover" loading="lazy">`:""}
+   ${a.id?`<iframe title="${esc(a.title)}" loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=${a.id}/size=large/bgcol=ffffff/linkcol=2433d6/artwork=none/tracklist=true/transparent=true/"></iframe>`:`<div class="soon">${esc(a.soon||"")}</div>`}</div>
+  <div>
+   ${a.label!==a.title?`<p class="lab">${esc(a.label)}</p>`:""}<h2>${esc(a.title)}</h2>
+   <p class="meta">${a.place?esc(a.place)+"<br>":""}${esc(a.dates)}</p>
+   ${a.text.map(t=>`<p>${esc(t)}</p>`).join("")}
+   ${a.credits?`<dl>${a.credits.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`:""}
+   ${a.also?`<p class="small">Also made that week: ${a.also.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)}<span class="ext" aria-hidden="true"></span></a>`).join(" and ")}</p>`:""}
+   <p>${a.link?`<a href="${a.link}">${esc(a.linkText)}</a>`:`<a href="${a.url}" target="_blank" rel="noopener">Buy or download on Bandcamp<span class="ext" aria-hidden="true"></span></a>`}</p>
+  </div>
+ </div>
+ ${a.photos?`<div class="photos">${a.photos.map(p=>`<button type="button" class="ph" data-big="${F2(p)}" aria-label="View photo"><img src="${F2(p)}" alt="" loading="lazy"></button>`).join("")}</div>`:""}
+</section>`).join("");
+</script>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script>
+const lb=document.getElementById("lightbox"),lbi=lb.querySelector("img");
+document.addEventListener("click",e=>{const b=e.target.closest(".ph");if(b){lbi.src=b.dataset.big;lb.hidden=false;return}if(e.target.closest("#lightbox"))lb.hidden=true});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.hidden=true});
+</script>
+</body>
+</html>

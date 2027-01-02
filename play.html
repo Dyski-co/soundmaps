@@ -1,0 +1,76 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make a score · Sound Maps · Dyski</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Draw a Sound Maps graphic score from up to five places.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="stylesheet" href="css/style.css?v=51">
+<link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com">
+<style>
+body{background:#fff}
+.frame{border:36px solid #111;min-height:100vh;box-sizing:border-box}
+.al{max-width:820px;margin:0 auto;padding:clamp(22px,5vw,56px) clamp(16px,4vw,40px) 40px}
+.al .kick{font-size:14px;color:var(--mute);margin:0 0 10px;letter-spacing:.01em}
+.al h1{margin:0 0 14px;font-size:25px;line-height:1.45;font-weight:400}
+.al .letter p{max-width:640px;font-size:20px;line-height:1.45}
+.al .sheet{margin:22px 0 10px;border:1px solid var(--rule)}
+.al .sheet svg{display:block;width:100%;height:auto}
+.al .loading{padding:120px 16px;text-align:center;color:var(--mute)}
+.al .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
+.al .linkish{background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;font:inherit;cursor:pointer;margin:0}
+.al .row{display:flex;gap:8px;align-items:stretch;margin:0 0 12px}.al .row input{margin:0;min-height:44px;box-sizing:border-box}.al .row button{margin:0;white-space:nowrap}
+.al .places{list-style:none;padding:0;margin:16px 0 8px;max-width:640px}
+.al .places li{display:flex;align-items:center;gap:12px;border:1px solid var(--rule);padding:10px 12px;margin:0 0 6px}
+.al .places .sw{width:14px;height:14px;border-radius:50%;flex:none}
+.al .places .nm{flex:1;font-size:18px}
+.al .places .linkish{font-size:14px;color:var(--mute)}
+.al .addbox{max-width:640px}
+.al .note{font-size:14px;color:var(--mute);margin:0 0 6px}
+.credit{font-size:14px;line-height:1.45;color:#b5b5b5;margin:56px 0 8px}.credit a{color:inherit}
+@media (max-width:600px){.frame{border-width:20px}}
+</style>
+</head>
+<body>
+<div class="frame">
+<main class="al">
+  <p class="kick">Sound Maps · Dyski</p>
+  <h1>Make a score from your places</h1>
+  <div class="letter">
+    <p>Add up to five places that mean something to you: where you live, where you grew up, somewhere you go back to. Each one becomes a real map, about 2 km across, and the sheet is split between them along the compass angles that join them.</p>
+  </div>
+
+  <ol class="places" id="plist"></ol>
+  <div class="addbox" id="addbox">
+    <label for="q">Add a place: a town, a postcode or a landmark</label>
+    <div class="row"><input id="q" placeholder="For example: Penzance, or TR18 4AA"><button type="button" id="find">Find</button></div>
+    <ul id="res" class="results"></ul>
+  </div>
+  <p class="note" id="count"></p>
+
+  <div class="sheet" id="sheet"><div class="loading">Add two places or more to draw a score</div></div>
+  <div class="tools" id="tools" hidden>
+    <button type="button" id="dpng">Download PNG</button>
+    <button type="button" id="dsvg">Download SVG</button>
+    <button type="button" id="share">Copy a link to this score</button>
+    <button type="button" class="linkish" id="redraw">Draw it for this moment</button>
+  </div>
+  <p class="note" id="shared" aria-live="polite"></p>
+  <p class="note">The marks come from the land and the sky: the hills, water, woods and roads in each map, and the sun time and daylight in each place at the moment the score is drawn. Draw it again later and the marks change with the sun.</p>
+
+  <p class="credit">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, heights from Terrain Tiles</p>
+</main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="js/config.js?v=26"></script>
+<script src="js/score.js?v=36"></script>
+<script src="js/placedata.js?v=26"></script>
+<script src="js/png.js?v=1"></script>
+<script src="js/play.js?v=1"></script>
+</body>
+</html>

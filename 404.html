@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Not found | Sound Maps</title>
+<script>(function () {
+  /* A full size score address with no file of its own shows the email copy: the same picture. */
+  var m = location.pathname.match(/^\/scores\/([^\/]+\.png)$/i);
+  if (m) location.replace('/scores/email/' + m[1] + location.search);
+})();</script>
+<style>
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #222; background: #fff; }
+  main { max-width: 36rem; margin: 18vh auto 0; padding: 0 1.5rem; }
+  h1 { font-size: 1.6rem; font-weight: 400; margin: 0 0 .5rem; }
+  a { color: #1f40e6; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p>This page isn't here. Go to <a href="/">Sound Maps</a>.</p>
+</main>
+</body>
+</html>
